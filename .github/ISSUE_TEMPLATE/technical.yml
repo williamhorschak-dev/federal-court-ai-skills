@@ -1,0 +1,28 @@
+name: Report a software or documentation problem
+description: Use an invented example to report a reproducible problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the software. Use fictional names and details. Keep case numbers,
+        filings, correspondence and personal contact information out of the report.
+        The maintainer does not review individual matters.
+  - type: input
+    id: version
+    attributes:
+      label: Which skill, file or version were you using?
+      description: Include the commit or Actions run if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone reproduce the problem with an invented example?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect to see?
+    validations:
+      required: true

@@ -1,0 +1,3738 @@
+{
+  "schema_version": 1,
+  "basis": "Published contact details for lawyer referral services, read on the day each entry gives. No number was called. An entry does not show that any lawyer takes a kind of case, is admitted to any court, or offers free help.",
+  "decision": "Maintainer's decision 32 of 2026-11-18: bar association, bar-run or bar-certified referral service, court, state government and American Bar Association referral directory pages may be read for lawyer referral contacts only.",
+  "read_on": "2026-11-18",
+  "call_tested": false,
+  "fallback": {
+    "name": "American Bar Association, Lawyer Referral Directory",
+    "url": "https://www.americanbar.org/groups/lawyer_referral/resources/lawyer-referral-directory/",
+    "note": "Use the directory to look for a referral service by location. Follow the listed service's own published instructions.",
+    "read_by": [
+      "final reviewer"
+    ],
+    "read_on": "2026-11-18"
+  },
+  "recheck_trigger": "Read an operator's page again before changing its entry. An entry whose page no longer shows its number is set to held, and the skill then gives the page without the number.",
+  "jurisdictions": [
+    {
+      "name": "Alabama",
+      "kind": "state",
+      "first": {
+        "name": "Alabama State Bar, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8003925660",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.alabar.org/for-the-public/get-legal-help/",
+        "sources": [
+          "https://www.alabar.org/for-the-public/get-legal-help/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "Alabama State Bar, Lawyer Referral Service online form",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.alabar.org/lrs-form/",
+          "sources": [
+            "https://www.alabar.org/for-the-public/get-legal-help/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.alabar.org/for-the-public/get-legal-help/"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Alaska",
+      "kind": "state",
+      "first": {
+        "name": "Alaska Bar Association, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8007709999",
+        "option": null,
+        "hours": null,
+        "note": "The bar's page labels this number toll-free in Alaska.",
+        "costs": [],
+        "url": "https://alaskabar.org/for-lawyers/lawyer-referral-service/",
+        "sources": [
+          "https://alaskabar.org/for-lawyers/lawyer-referral-service/",
+          "https://courts.alaska.gov/shc/lawyer.htm"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Alaska Bar Association, Lawyer Referral Service",
+          "kind": "referral_line",
+          "phone": "9072720352",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://alaskabar.org/for-lawyers/lawyer-referral-service/",
+          "sources": [
+            "https://alaskabar.org/for-lawyers/lawyer-referral-service/",
+            "https://courts.alaska.gov/shc/lawyer.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "American Samoa",
+      "kind": "territory",
+      "first": {
+        "name": "American Samoa Bar Association, member list",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "A member list, not a referral service. Most entries are names only.",
+        "costs": [],
+        "url": "https://asbar.org/member-list/",
+        "sources": [
+          "https://asbar.org/member-list/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Arizona",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Arizona, member directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The State Bar's page says it cannot provide referrals. Its directory can be searched by county.",
+        "costs": [],
+        "url": "https://www.azbar.org/for-legal-professionals/practice-tools-management/member-directory",
+        "sources": [
+          "https://www.azbar.org/for-legal-professionals/practice-tools-management/member-directory",
+          "https://www.azbar.org/for-the-public/public-service-center-self-help-education/faqs"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Maricopa County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "6022574434",
+          "option": "x1, as the bar's page writes it",
+          "hours": null,
+          "note": "Maricopa County.",
+          "costs": [],
+          "url": "https://maricopabar.org/?pg=LRSHome",
+          "sources": [
+            "https://maricopabar.org/",
+            "https://maricopabar.org/?pg=LRSHome",
+            "https://www.azbar.org/for-the-public/public-service-center-self-help-education/faqs"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Pima County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "5206234625",
+          "option": null,
+          "hours": null,
+          "note": "Pima County.",
+          "costs": [],
+          "url": "https://pimacountybar.org/?pg=lawyer-referral-services",
+          "sources": [
+            "https://pimacountybar.org",
+            "https://pimacountybar.org/?pg=lawyer-referral-services",
+            "https://www.azbar.org/for-the-public/public-service-center-self-help-education/faqs"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Arkansas",
+      "kind": "state",
+      "first": {
+        "name": "Arkansas Bar Association, Arkansas Find-A-Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.arkbar.com/?pg=Arkansas-Find-a-Lawyer",
+        "sources": [
+          "https://www.arkbar.com/?pg=Arkansas-Find-a-Lawyer"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "5013754606",
+          "what": "Arkansas Bar Association office"
+        }
+      ]
+    },
+    {
+      "name": "California",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of California, directory of certified lawyer referral services",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Searchable by county. The certified local service makes the referral, not the State Bar.",
+        "costs": [],
+        "url": "https://www.calbar.ca.gov/public/find-legal-professionals/find-lawyer-referral-service",
+        "sources": [
+          "https://www.calbar.ca.gov/help-center",
+          "https://www.calbar.ca.gov/public/find-legal-professionals/find-lawyer-referral-service"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "State Bar of California, lawyer referral information line",
+          "kind": "locator_line",
+          "phone": "8664422529",
+          "option": null,
+          "hours": null,
+          "note": "An information line. It points callers to a certified local referral service.",
+          "costs": [],
+          "url": "https://www.calbar.ca.gov/help-center",
+          "sources": [
+            "https://www.calbar.ca.gov/help-center"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "State Bar of California, lawyer referral information line",
+          "kind": "locator_line",
+          "phone": "4155382250",
+          "option": null,
+          "hours": null,
+          "note": "The same information line, for callers outside California.",
+          "costs": [],
+          "url": "https://www.calbar.ca.gov/help-center",
+          "sources": [
+            "https://www.calbar.ca.gov/help-center"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Colorado",
+      "kind": "state",
+      "first": {
+        "name": "Colorado Bar Association, Find-a-Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar's page says it does not offer referrals.",
+        "costs": [],
+        "url": "https://www.cobar.org/Find-A-Lawyer",
+        "sources": [
+          "https://www.cobar.org/Find-A-Lawyer",
+          "https://www.cobar.org/For-the-Public/FAQs-For-the-Public"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Connecticut",
+      "kind": "state",
+      "first": {
+        "name": "Connecticut Bar Association, Find a Lawyer search",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.ctbar.org/public/find-a-lawyer-ct",
+        "sources": [
+          "https://members.ctbar.org/search/custom.asp?id=2968",
+          "https://www.ctbar.org/public/find-a-lawyer-ct",
+          "https://www.ctbar.org/public/pro-bono-legal-aid-services"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Hartford County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "8605256052",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.hartfordbar.org/lawyer-referral/",
+          "sources": [
+            "http://www.hartfordbar.org/lawyer-referral/",
+            "https://www.ctbar.org/public/pro-bono-legal-aid-services",
+            "https://www.hartfordbar.org/lawyer-referral/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "New Haven County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "2035625750",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.newhavenbar.org/page/lrs",
+          "sources": [
+            "https://www.ctbar.org/public/pro-bono-legal-aid-services",
+            "https://www.newhavenbar.org/page/lrs"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "8608899384",
+          "what": "New London County Bar Association office"
+        }
+      ]
+    },
+    {
+      "name": "Delaware",
+      "kind": "state",
+      "first": {
+        "name": "Delaware State Bar Association, Online Lawyer Referral Service",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar's page says this online system is the only way it can help a person find a lawyer.",
+        "costs": [],
+        "url": "https://www.dsba.org/online-lawyer-referral-service",
+        "sources": [
+          "https://www.dsba.org/contact-us/",
+          "https://www.dsba.org/online-lawyer-referral-service",
+          "https://www.dsba.org/resources/public-resources/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "District of Columbia",
+      "kind": "district",
+      "first": {
+        "name": "D.C. Bar, MyDCLawyer",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online.",
+        "costs": [],
+        "url": "https://mydclawyer.org/",
+        "sources": [
+          "https://dcbar.org/lrs",
+          "https://mydclawyer.org/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "2027374700",
+          "what": "D.C. Bar general number"
+        }
+      ]
+    },
+    {
+      "name": "Florida",
+      "kind": "state",
+      "first": {
+        "name": "The Florida Bar, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8003428011",
+        "option": null,
+        "hours": null,
+        "note": "Handles referrals for areas that have no local bar referral service.",
+        "costs": [],
+        "url": "https://www.floridabar.org/public/lrs/",
+        "sources": [
+          "https://www.floridabar.org/public/lrs/",
+          "https://www.floridabar.org/public/lrs/coverage-areas/"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Broward County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "9547648310",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.browardbar.org/lawyer-referral-and-information-service/",
+          "sources": [
+            "https://browardbar.org/",
+            "https://www.browardbar.org/about-lrs/",
+            "https://www.browardbar.org/lawyer-referral-and-information-service/",
+            "https://www.browardbar.org/lrs-language-select/",
+            "https://www.floridabar.org/public/lrs/coverage-areas/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Clearwater Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7274614880",
+          "option": null,
+          "hours": null,
+          "note": "For a matter in Pinellas County, according to the Clearwater Bar Association.",
+          "costs": [],
+          "url": "https://www.clearwaterbar.org/page/LRS",
+          "sources": [
+            "https://www.clearwaterbar.org/",
+            "https://www.clearwaterbar.org/page/LRS",
+            "https://www.floridabar.org/public/lrs/coverage-areas/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Hillsborough County Bar Association, Lawyer Referral & Information Service",
+          "kind": "local_referral_line",
+          "phone": "8132217780",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.hillsbar.com/?page=LRIS",
+          "sources": [
+            "https://www.floridabar.org/public/lrs/coverage-areas/",
+            "https://www.hillsbar.com/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.hillsbar.com/"
+        },
+        {
+          "name": "Miami-Dade Bar, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "8883055291",
+          "option": null,
+          "hours": null,
+          "note": "Miami-Dade County.",
+          "costs": [],
+          "url": "https://miamidadebar.org/lawyer-referral-service/",
+          "sources": [
+            "https://miamidadebar.org/lawyer-referral-service/",
+            "https://www.floridabar.org/public/lrs/coverage-areas/"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Orange County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "4074224537",
+          "option": null,
+          "hours": null,
+          "note": "Orange and Brevard counties, as The Florida Bar's list gives them.",
+          "costs": [],
+          "url": "https://www.orangecountybar.org/lawyer-referral-service",
+          "sources": [
+            "https://www.floridabar.org/public/lrs/coverage-areas/",
+            "https://www.orangecountybar.org/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.orangecountybar.org/"
+        },
+        {
+          "name": "Palm Beach County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "5616873266",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.palmbeachbar.org/lawyer-referral-service/",
+          "sources": [
+            "https://www.floridabar.org/public/lrs/coverage-areas/",
+            "https://www.palmbeachbar.org/lawyer-referral"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.palmbeachbar.org/lawyer-referral"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Georgia",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Georgia, Find a Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The State Bar says it cannot refer people to lawyers. The bar links to this externally hosted service.",
+        "costs": [],
+        "url": "https://gabar.reliaguide.com/home",
+        "sources": [
+          "https://www.gabar.org/public/find-a-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://www.gabar.org/public/find-a-lawyer/"
+      },
+      "lines": [
+        {
+          "name": "Atlanta Bar Association, Lawyer Referral and Information Service",
+          "kind": "local_referral_line",
+          "phone": "4045210777",
+          "option": null,
+          "hours": null,
+          "note": "The State Bar lists Cherokee, Clayton, Cobb, DeKalb, Douglas, Fayette, Forsyth, Fulton, Gwinnett, Henry, Paulding and Rockdale counties.",
+          "costs": [],
+          "url": "https://atlantabar.org/?pg=lrishome",
+          "sources": [
+            "https://atlantabar.org/?pg=lrishome",
+            "https://www.atlantabar.org",
+            "https://www.gabar.org/bar-communities/local-and-voluntary-bars"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Cobb County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7704242947",
+          "option": null,
+          "hours": null,
+          "note": "Cobb, Douglas and Paulding counties, as the State Bar's list gives them.",
+          "costs": [],
+          "url": "https://www.cobbcountybar.org/page/LawyerReferralServ",
+          "sources": [
+            "https://www.cobbcountybar.org/",
+            "https://www.cobbcountybar.org/page/LawyerReferralServ",
+            "https://www.gabar.org/bar-communities/local-and-voluntary-bars"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "State Bar of Georgia, list of local and voluntary bars",
+          "kind": "list",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Many of the bars on this list make no referrals.",
+          "costs": [],
+          "url": "https://www.gabar.org/bar-communities/local-and-voluntary-bars",
+          "sources": [
+            "https://www.gabar.org/bar-communities/local-and-voluntary-bars",
+            "https://www.gabar.org/public/find-a-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "9126752427",
+          "what": "Savannah Bar Association office"
+        },
+        {
+          "phone": "7068281893",
+          "what": "Augusta Bar Association office; it says it provides no referral service"
+        }
+      ]
+    },
+    {
+      "name": "Guam",
+      "kind": "territory",
+      "first": {
+        "name": "Guam Bar Association, Lawyer Referral Service",
+        "kind": "office_line_given_for_referrals",
+        "phone": "6719894227",
+        "option": null,
+        "hours": null,
+        "note": "For information or assistance with the referral service, call the Guam Bar Association office.",
+        "costs": [],
+        "url": "https://www.guambar.org/resources-tools/lawyer-referral-service-lrs",
+        "sources": [
+          "https://www.guambar.org/resources-tools/lawyer-referral-service-lrs"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Hawaii",
+      "kind": "state",
+      "first": {
+        "name": "Hawaii State Bar Association, Lawyer Referral & Information Service",
+        "kind": "referral_line",
+        "phone": "8085379140",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://hsba.org/find-a-lawyer/attorney-client-relations/lris",
+        "sources": [
+          "https://hsba.org/find-a-lawyer",
+          "https://hsba.org/find-a-lawyer/attorney-client-relations/lris"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Idaho",
+      "kind": "state",
+      "first": {
+        "name": "Idaho State Bar, Lawyer Referral Service online request",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online, at an address the bar's own page links to.",
+        "costs": [],
+        "url": "https://idaho.community.lawyer/",
+        "sources": [
+          "https://isb.idaho.gov/lawyer-referral-service/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://isb.idaho.gov/lawyer-referral-service/"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "2083344500",
+          "what": "Idaho State Bar, for people who already have a referral"
+        }
+      ]
+    },
+    {
+      "name": "Illinois",
+      "kind": "state",
+      "first": {
+        "name": "Illinois State Bar Association, IllinoisLawyerFinder Phone Referral Service",
+        "kind": "referral_line",
+        "phone": "2175255297",
+        "option": null,
+        "hours": null,
+        "note": "Refers to a lawyer in the area the caller asks for.",
+        "costs": [],
+        "url": "https://www.isba.org/public/phonereferral",
+        "sources": [
+          "https://www.isba.org/public/phonereferral"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Indiana",
+      "kind": "state",
+      "first": {
+        "name": "Indiana State Bar Association, Find a Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The state's public resource links to the bar, which redirects to this externally hosted member directory.",
+        "costs": [],
+        "url": "https://inbar.reliaguide.com/home",
+        "sources": [
+          "https://www.in.gov/seac/petitioner-legal-resources/",
+          "https://inbar.reliaguide.com/home"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Lake County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "2197381905",
+          "option": null,
+          "hours": null,
+          "note": "Lake County area. The bar says this program does not provide free or reduced-fee lawyers.",
+          "costs": [],
+          "url": "https://lakecountybar.com/about-us/",
+          "sources": [
+            "https://lakecountybar.com/about-us/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Indianapolis Bar Association, lawyer referral page",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.indybar.org/?pg=lawyer-referral",
+          "sources": [
+            "https://www.indybar.org/?pg=lawyer-referral",
+            "https://www.in.gov/seac/petitioner-legal-resources/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Iowa",
+      "kind": "state",
+      "first": {
+        "name": "Iowa State Bar Association, Iowa Find-A-Lawyer",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar's page says it sends phone callers to this website.",
+        "costs": [],
+        "url": "https://www.iowabar.org/?pg=Find-A-LawyerHP",
+        "sources": [
+          "https://www.iowabar.org/?pg=Find-A-LawyerHP",
+          "https://www.iowacourts.gov/for-the-public/representing-yourself"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Kansas",
+      "kind": "state",
+      "first": {
+        "name": "Kansas Bar Association, Lawyer Referral Service online request",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online. The bar says this service is for hiring a lawyer who charges fees.",
+        "costs": [],
+        "url": "https://www.ksbar.org/?pg=lrs_public",
+        "sources": [
+          "http://ksbar.org/?pg=lrs_public"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "http://ksbar.org/?pg=lrs_public"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [
+        {
+          "name": "Kansas Bar Association, Lawyer Referral Service",
+          "kind": "help_line",
+          "phone": "7858618826",
+          "option": null,
+          "hours": null,
+          "note": "For people without internet service or who need help with the online form.",
+          "costs": [],
+          "url": "https://www.ksbar.org/?pg=lrs_public",
+          "sources": [
+            "http://ksbar.org/?pg=lrs_public"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "http://ksbar.org/?pg=lrs_public"
+        }
+      ],
+      "held": [
+        {
+          "name": "Kansas Bar Lawyer Referral Service",
+          "operator": "Kansas Bar Association",
+          "phone": "8009283111",
+          "reason": "Federal court page lists 'Kansas Bar Association 1-800-928-3111'; the Kansas City Metropolitan Bar's KC Lawyer Finder page says 'Contact the Kansas Bar Lawyer Referral Service at 1-800-928-3111. Hours are 8:30 AM- 5:00 PM'. The KBA's own LRS page (operator's current page) shows no toll-free number. Fall back to the online route (record 0).",
+          "url": "https://www.ksbar.org/?pg=lrs_public"
+        },
+        {
+          "name": "not stated on the court page",
+          "operator": "Wichita Bar Association",
+          "phone": "3162632251",
+          "reason": "Digits match the federal court page, but that page does not say what the extension is for, and the operator's page refused reading, so the proposed 'online attorney search' channel and route could not be checked.",
+          "url": "https://www.wichitabar.org"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Kentucky",
+      "kind": "state",
+      "first": {
+        "name": "Kentucky Bar Association, Find a Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The Kentucky Bar Association runs no referral service of its own.",
+        "costs": [],
+        "url": "https://kybar.org/For-Public/Find-a-Lawyer",
+        "sources": [
+          "https://kybar.org/For-Public/Find-a-Lawyer"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Kentucky Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "5025831801",
+          "option": null,
+          "hours": null,
+          "note": "The Kentucky Bar Association lists the Louisville service for twelve Kentucky counties and six Indiana counties. See the bar's service-area list.",
+          "costs": [],
+          "url": "https://www.loubar.org/need-a-lawyer/",
+          "sources": [
+            "https://kybar.org/For-Public/Lawyer-Referral-Services",
+            "https://www.loubar.org/need-a-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://kybar.org/For-Public/Lawyer-Referral-Services"
+        },
+        {
+          "name": "Central Kentucky Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "8592258644",
+          "option": null,
+          "hours": null,
+          "note": "The Kentucky Bar Association lists Bourbon, Clark, Fayette, Franklin, Jessamine, Madison, Scott and Woodford counties. The service is for people who can pay attorney fees. It offers no free representation. People can request a referral using the form or email listed on its page. It reviews requests Monday through Friday, 9 a.m. to 4 p.m.",
+          "costs": [
+            {
+              "for": "referral",
+              "amount": "free"
+            },
+            {
+              "for": "first consultation of up to 30 minutes",
+              "amount": "the attorney may charge $50"
+            }
+          ],
+          "url": "https://www.fcba.com/central-kentucky-lawyer-referral-service/",
+          "sources": [
+            "https://kybar.org/For-Public/Lawyer-Referral-Services",
+            "https://www.fcba.com/central-kentucky-lawyer-referral-service/"
+          ],
+          "read_by": [
+            "independent reviewer (state bar list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Fayette County Bar Association"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Kentucky Bar Association, list of lawyer referral services",
+          "kind": "list",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://kybar.org/For-Public/Lawyer-Referral-Services",
+          "sources": [
+            "https://kybar.org/For-Public/Lawyer-Referral-Services"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Northern Kentucky Bar Association, Lawyer Referral Service",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The state bar lists Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen and Pendleton counties. The operator directs people to its online referral.",
+          "costs": [],
+          "url": "https://nkybar.com/lawyer-referral",
+          "sources": [
+            "https://kybar.org/For-Public/Lawyer-Referral-Services",
+            "https://nkybar.com/lawyer-referral"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "Northern Kentucky Bar Association, Lawyer Referral Service",
+          "kind": "help_line",
+          "phone": "8597811525",
+          "option": null,
+          "hours": null,
+          "note": "For help using Northern Kentucky's online referral system.",
+          "costs": [],
+          "url": "https://nkybar.com/lawyer-referral",
+          "sources": [
+            "https://kybar.org/For-Public/Lawyer-Referral-Services",
+            "https://nkybar.com/lawyer-referral"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Louisiana",
+      "kind": "state",
+      "first": {
+        "name": "Louisiana State Bar Association, membership directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.lsba.org/Public/FindLegalHelp/FindAttorney.aspx",
+        "sources": [
+          "https://www.lsba.org/Public/FindLegalHelp/FindAttorney.aspx",
+          "https://www.lsba.org/Public/LawyerReferral.aspx"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "Lafayette Bar Association, membership directory",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.lafayettebar.org/find-a-lawyer",
+          "sources": [
+            "https://www.lafayettebar.org/find-a-lawyer",
+            "https://www.lsba.org/Public/FindLegalHelp/FindAttorney.aspx",
+            "https://www.lsba.org/Public/LawyerReferral.aspx"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "8004215722",
+          "what": "Louisiana State Bar Association general number"
+        }
+      ]
+    },
+    {
+      "name": "Maine",
+      "kind": "state",
+      "first": {
+        "name": "Maine State Bar Association, Lawyer Referral Service",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online. The bar's page says the service does not take phone calls.",
+        "costs": [],
+        "url": "https://www.mainebar.org/page/LawyerReferralService",
+        "sources": [
+          "https://www.mainebar.org/page/LawyerReferralService"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Maryland",
+      "kind": "state",
+      "first": {
+        "name": "Maryland State Bar Association, list of county bar associations",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Referral services are organized by county. The state bar lists local associations. Some entries disagreed with the county bar's own page when checked.",
+        "costs": [],
+        "url": "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx",
+        "sources": [
+          "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Bar Association of Montgomery County, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "3012799100",
+          "option": null,
+          "hours": null,
+          "note": "Montgomery County.",
+          "costs": [],
+          "url": "https://barmont.org/page/24",
+          "sources": [
+            "https://barmont.org",
+            "https://barmont.org/page/24",
+            "https://www.montbar.org/",
+            "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Bar Association of Baltimore City, Lawyer Referral & Information Service online request",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.baltimorebar.org/?pg=clientreferrals",
+          "sources": [
+            "https://www.baltimorebar.org/?pg=clientreferrals",
+            "https://www.baltimorebar.org/for-the-public/lawyer-referral/",
+            "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "Bar Association of Baltimore City, Lawyer Referral & Information Service",
+          "kind": "help_line",
+          "phone": "4105395936",
+          "option": null,
+          "hours": null,
+          "note": "For questions or help with the service's online request form, Monday to Friday, 10:00 a.m. to 4:00 p.m.",
+          "costs": [],
+          "url": "https://www.baltimorebar.org/?pg=clientreferrals",
+          "sources": [
+            "https://www.baltimorebar.org/?pg=clientreferrals",
+            "https://www.baltimorebar.org/for-the-public/lawyer-referral/",
+            "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [
+        {
+          "name": "County bar association help finding a lawyer",
+          "operator": "Anne Arundel County bar",
+          "phone": "4102226859",
+          "reason": "The digits appear on the MSBA list, but that list has proven errors (see record 0) and the operator's own site (aacbar.org) did not respond to two attempts, so I could not tie the number to a referral service. Left unresolved; fall back to the MSBA list page.",
+          "url": "https://www.msba.org/site/site/content/Resources-and-Tools-Content/For-The-Public.aspx"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Massachusetts",
+      "kind": "state",
+      "first": {
+        "name": "Massachusetts Bar Association, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8666277577",
+        "option": null,
+        "hours": null,
+        "note": "Toll-free. The service offers referrals statewide to people who do not already have legal representation.",
+        "costs": [],
+        "url": "https://www.masslawhelp.com/",
+        "sources": [
+          "https://www.masslawhelp.com/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Massachusetts Bar Association, Lawyer Referral Service",
+          "kind": "referral_line",
+          "phone": "6176540400",
+          "option": null,
+          "hours": null,
+          "note": "The same statewide service for people who do not already have legal representation.",
+          "costs": [],
+          "url": "https://www.masslawhelp.com/",
+          "sources": [
+            "https://www.masslawhelp.com/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Massachusetts Bar Association, online referral",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The bar links to this externally hosted service.",
+          "costs": [],
+          "url": "https://massbar.intouchondemand.com/FindLawyer/index",
+          "sources": [
+            "https://www.masslawhelp.com/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.masslawhelp.com/"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Michigan",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Michigan, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8009680738",
+        "option": null,
+        "hours": null,
+        "note": "If the county has no listed local service, the bar gives this number for people who want to hire a lawyer and can pay.",
+        "costs": [],
+        "url": "https://lrs.michbar.org/LRS-Info/Legal-Information",
+        "sources": [
+          "https://lrs.michbar.org/LRS-Info/Legal-Information",
+          "https://www.michbar.org/public_resources/faq"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "State Bar of Michigan, Lawyer Referral Service online request",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://lrs.michbar.org/",
+          "sources": [
+            "https://lrs.michbar.org/LRS-Info/Legal-Information",
+            "https://www.michbar.org/public_resources/faq"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://lrs.michbar.org/LRS-Info/Legal-Information"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Minnesota",
+      "kind": "state",
+      "first": {
+        "name": "Minnesota State Bar Association, Find a Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://mnbars.org/?pg=FindALawyer",
+        "sources": [
+          "https://mnbars.org/?pg=FindALawyer"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "Minnesota Lawyer Referral",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The Hennepin and Ramsey bar program lists attorneys with offices in the metro area. Its page shows conflicting phone numbers.",
+          "costs": [],
+          "url": "https://www.mnlawyerreferral.org/",
+          "sources": [
+            "https://www.mnlawyerreferral.org/"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [
+        {
+          "name": "Minnesota Lawyer Referral",
+          "operator": "Minnesota Lawyer Referral, a non-profit public service of the Hennepin and Ramsey County Bar Associations",
+          "phone": "6127526699",
+          "reason": "The local operator shows different final digits in its text and a visible call button.",
+          "url": "https://www.mnlawyerreferral.org/"
+        },
+        {
+          "name": "Minnesota Lawyer Referral",
+          "operator": "Minnesota Lawyer Referral, a non-profit public service of the Hennepin and Ramsey County Bar Associations",
+          "phone": "6127526677",
+          "reason": "The displayed call button differs from the referral counselor number on the same page. Use the operator's page.",
+          "url": "https://www.mnlawyerreferral.org/"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Mississippi",
+      "kind": "state",
+      "first": {
+        "name": "The Mississippi Bar, membership directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "A directory, at an address the bar's own page links to.",
+        "costs": [],
+        "url": "https://msbar.reliaguide.com/home",
+        "sources": [
+          "https://msbar.org/for-the-public/how-to-select-a-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://msbar.org/for-the-public/how-to-select-a-lawyer/"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Missouri",
+      "kind": "state",
+      "first": {
+        "name": "The Missouri Bar, LawyerSearch directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://mobar.org/public/lawyersearch.aspx",
+        "sources": [
+          "https://mobar.org/public/lawyersearch.aspx",
+          "https://www.courts.mo.gov/page.jsp?id=611"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "Bar Association of Metropolitan St. Louis, lawyer search",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.bamsl.org/index.cfm?pg=clientReferrals",
+          "sources": [
+            "https://www.courts.mo.gov/page.jsp?id=611"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.courts.mo.gov/page.jsp?id=611"
+        },
+        {
+          "name": "Kansas City Metropolitan Bar Association, KC Lawyer Finder",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://kclawyerfinder.com/",
+          "sources": [
+            "https://kclawyerfinder.com/",
+            "https://www.courts.mo.gov/page.jsp?id=611"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Missouri courts, information on finding a lawyer",
+          "kind": "list",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The Missouri courts list a Springfield-area referral service.",
+          "costs": [],
+          "url": "https://www.courts.mo.gov/page.jsp?id=611",
+          "sources": [
+            "https://www.courts.mo.gov/page.jsp?id=611",
+            "https://www.greenecountycourts.org/attorney-referral"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Springfield Metropolitan Bar Association, online lawyer directory",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "For the Springfield area in southwest Missouri, choose the type of lawyer in the bar's directory and contact a listed lawyer. The stated initial rate applies if the lawyer agrees to a consultation.",
+          "costs": [
+            {
+              "for": "the first 30 minutes if a participating lawyer agrees to meet",
+              "amount": "up to $100"
+            }
+          ],
+          "url": "https://www.springfieldbar.com/page/4",
+          "sources": [
+            "https://www.springfieldbar.com/page/4",
+            "https://www.springfieldbar.com/search/custom.asp?id=2388",
+            "https://www.greenecountycourts.org/attorney-referral"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Springfield Metropolitan Bar Association"
+        }
+      ],
+      "help_lines": [],
+      "held": [
+        {
+          "name": "Springfield Metropolitan Bar Association, Lawyer Referral Service",
+          "operator": "Springfield Metropolitan Bar Association",
+          "phone": "4178312783",
+          "reason": "A court lists this number for referrals. The operator's public instructions and directory, read on 2026-11-20, direct people to search by category and do not identify a public intake phone.",
+          "url": "https://www.courts.mo.gov/page.jsp?id=611"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Montana",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Montana, Licensed Lawyer Montana",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online, at an address the bar's own page links to.",
+        "costs": [],
+        "url": "https://www.licensedlawyer.org/mt",
+        "sources": [
+          "https://www.montanabar.org/For-The-Public/Find-a-Lawyer",
+          "https://www.montanabar.org/For-the-Public/Hiring-an-Attorney-in-Montana"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://www.montanabar.org/For-The-Public/Find-a-Lawyer"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [
+        {
+          "name": "Lawyer Referral and Information Service",
+          "operator": "State Bar of Montana",
+          "phone": "4064496577",
+          "reason": "Hiring-an-Attorney page gives LRIS phone (406) 449-6577. The current Find a Lawyer page gives no phone, names Licensed Lawyer Montana as the bar's referral service, and says the bar does not make general referrals outside this service. The Find a Lawyer page is the bar's current find-a-lawyer page; the Hiring page appears older. Phone not offered while in conflict.",
+          "url": "https://www.licensedlawyer.org/mt"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Nebraska",
+      "kind": "state",
+      "first": {
+        "name": "Nebraska State Bar Association, Nebraska Find-A-Lawyer",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.nefindalawyer.com/",
+        "sources": [
+          "https://nebraskajudicial.gov/self-help/legal-resources-information",
+          "https://www.nefindalawyer.com/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Omaha Bar Association, Omaha Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "4022803603",
+          "option": null,
+          "hours": null,
+          "note": "Douglas and Sarpy counties, as the Nebraska judicial branch's page gives them.",
+          "costs": [],
+          "url": "https://www.omahalawyerreferral.com/",
+          "sources": [
+            "https://nebraskajudicial.gov/self-help/legal-resources-information",
+            "https://www.omahalawyerreferral.com/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Nevada",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Nevada, Lawyer Referral and Information Service",
+        "kind": "referral_line",
+        "phone": "8007895747",
+        "option": null,
+        "hours": null,
+        "note": "Toll-free.",
+        "costs": [],
+        "url": "https://nvbar.org/for-the-public/find-a-lawyer/lawyer-referral-process/",
+        "sources": [
+          "https://nvbar.org/for-the-public/find-a-lawyer/lawyer-referral-process/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "State Bar of Nevada, Lawyer Referral and Information Service",
+          "kind": "referral_line",
+          "phone": "7023820504",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://nvbar.org/for-the-public/find-a-lawyer/lawyer-referral-process/",
+          "sources": [
+            "https://nvbar.org/for-the-public/find-a-lawyer/lawyer-referral-process/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "New Hampshire",
+      "kind": "state",
+      "first": {
+        "name": "New Hampshire Bar Association, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "6032290002",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.nhbar.org/lawyer-referral-service/",
+        "sources": [
+          "https://www.nhbar.org/lawyer-referral-service/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "New Hampshire Bar Association, online referral",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://member.nhbar.org/referral/online",
+          "sources": [
+            "https://www.nhbar.org/lawyer-referral-service/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.nhbar.org/lawyer-referral-service/"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "New Jersey",
+      "kind": "state",
+      "first": {
+        "name": "New Jersey State Bar Association, list of county bar associations",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The route depends on the county. The state bar's page says a person must live in a county to use its service.",
+        "costs": [],
+        "url": "https://njsba.com/county-bar-associations-for-the-public/",
+        "sources": [
+          "https://njsba.com/county-bar-associations-for-the-public/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Ocean County Bar Association, Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7322403666",
+          "option": null,
+          "hours": null,
+          "note": "Ocean County.",
+          "costs": [],
+          "url": "https://www.oceancountybar.org/",
+          "sources": [
+            "http://www.oceancountybar.org/",
+            "https://njsba.com/county-bar-associations-for-the-public/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "http://www.oceancountybar.org/"
+        },
+        {
+          "name": "Middlesex County Bar Association, telephone referrals",
+          "kind": "local_referral_line",
+          "phone": "7328280053",
+          "option": "extension 100",
+          "hours": null,
+          "note": "Middlesex County. The bar takes phone requests and online requests. Contact the lawyer to arrange the meeting. The bar does not accept walk-in requests. Its pages give different closing times.",
+          "costs": [
+            {
+              "for": "the phone intake interview",
+              "amount": "free"
+            },
+            {
+              "for": "the first 30 minutes with the lawyer",
+              "amount": "up to $35, sometimes free depending on the case"
+            }
+          ],
+          "url": "https://www.mcbalaw.com/page/findalawyer",
+          "sources": [
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://www.mcbalaw.com/page/findalawyer",
+            "https://mcba.community.lawyer/"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Middlesex County Bar Association"
+        },
+        {
+          "name": "Gloucester County Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "8568484589",
+          "option": null,
+          "hours": null,
+          "note": "Gloucester County. Staff refer callers to private lawyers by practice area. Additional time may be billed at the lawyer's usual rate.",
+          "costs": [
+            {
+              "for": "a 20-minute consultation",
+              "amount": "a nominal fee; the operator gives no amount"
+            }
+          ],
+          "url": "https://gcbanj.org/lawyer-referral/",
+          "sources": [
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://gcbanj.org/lawyer-referral/"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Gloucester County Bar Association"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Middlesex County Bar Association, online referral request",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Middlesex County. Request a referral online at any hour. Contact the lawyer to arrange the meeting. Later work is billed at the lawyer's regular rate.",
+          "costs": [
+            {
+              "for": "the first 30 minutes with the lawyer",
+              "amount": "up to $35, sometimes free depending on the case"
+            }
+          ],
+          "url": "https://mcba.community.lawyer/",
+          "sources": [
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://www.mcbalaw.com/page/findalawyer",
+            "https://mcba.community.lawyer/"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Middlesex County Bar Association",
+          "operator_url": "https://www.mcbalaw.com/page/findalawyer"
+        },
+        {
+          "name": "Essex County Bar Association, Lawyer Referral Service",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Essex County. The county bar offers its referral form online.",
+          "costs": [],
+          "url": "https://essexbar.com/lawyer-referral-service/",
+          "sources": [
+            "http://www.essexbar.com/",
+            "https://essexbar.com/lawyer-referral-service/",
+            "https://njsba.com/county-bar-associations-for-the-public/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Hudson County Bar Association, referral application",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Hudson County. Apply online or in person using the instructions on the bar's page. After payment, the service provides up to three names. You contact the lawyers to schedule. Discuss any retainer with the lawyer. The service does not offer sliding-scale or discounted representation.",
+          "costs": [
+            {
+              "for": "the referral service, for up to three names",
+              "amount": "$35"
+            }
+          ],
+          "url": "https://hcbalaw.com/lawyers-referral/",
+          "sources": [
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://hcbalaw.com/lawyers-referral/"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Hudson County Bar Association"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "Hudson County Bar Association, questions about the referral service",
+          "kind": "help_line",
+          "phone": "2017984708",
+          "option": null,
+          "hours": "Monday to Friday, 10 a.m. to 3 p.m.",
+          "note": "Hudson County. Call referral staff with questions. Use the application on the bar's page or apply in person to request a referral.",
+          "costs": [],
+          "url": "https://hcbalaw.com/lawyers-referral/",
+          "sources": [
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://hcbalaw.com/lawyers-referral/"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Hudson County Bar Association"
+        }
+      ],
+      "held": [
+        {
+          "name": "Essex County Bar Association, Lawyer Referral Service",
+          "operator": "Essex County Bar Association",
+          "phone": "9736226204",
+          "reason": "The state bar lists this number, but the county's request page gives an online form and a different office phone.",
+          "url": "https://essexbar.com/lawyer-referral-service/"
+        },
+        {
+          "name": "Hudson County Bar Association, lawyer referral service",
+          "operator": "Hudson County Bar Association",
+          "phone": "2017982727",
+          "reason": "A federal bankruptcy court lists this number. The operator directs applicants to its online form or office and publishes a different phone for questions.",
+          "url": "https://www.njb.uscourts.gov/content/resources-legal-assistance-newark"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "New Mexico",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of New Mexico, Find An Attorney directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Searchable by practice area and county. The State Bar says it does not provide customized lists of attorneys.",
+        "costs": [],
+        "url": "https://www.sbnm.org/cvweb/cgi-bin/utilities.dll/openpage?wrp=membersearch.htm",
+        "sources": [
+          "https://www.sbnm.org/For-Public/Find-A-Lawyer",
+          "https://www.sbnm.org/For-Public/I-Need-a-Lawyer/Online-Bar-Directory",
+          "https://www.sbnm.org/cvweb/cgi-bin/utilities.dll/openpage?wrp=membersearch.htm"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "New York",
+      "kind": "state",
+      "first": {
+        "name": "New York State Bar Association, Lawyer Referral and Information Service",
+        "kind": "service_page",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The state bar gives the online application for the counties its service covers. Other counties have local services.",
+        "costs": [],
+        "url": "https://nysba.org/new-york-state-bar-association-lawyer-referral-service/",
+        "sources": [
+          "https://nysba.org/new-york-state-bar-association-lawyer-referral-service/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Nassau County Bar Association, Lawyer Referral Information Service",
+          "kind": "local_referral_line",
+          "phone": "5167474832",
+          "option": null,
+          "hours": null,
+          "note": "The bar says lawyers on its referral panel practice throughout Long Island.",
+          "costs": [],
+          "url": "https://www.nassaubar.org/need-a-lawyer/",
+          "sources": [
+            "https://www.nassaubar.org/",
+            "https://www.nassaubar.org/need-a-lawyer/",
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "New York City Bar Legal Referral Service, English-language intake",
+          "kind": "local_referral_line",
+          "phone": "9176343609",
+          "option": null,
+          "hours": null,
+          "note": "For service in English through the New York City Bar.",
+          "costs": [
+            {
+              "for": "first consultation with a lawyer referred by the City Bar (up to 30 minutes)",
+              "amount": "$35 or free, depending on the type of case"
+            }
+          ],
+          "url": "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/",
+          "sources": [
+            "https://www.nycbar.org/get-legal-help/about-us/contact-us/",
+            "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/"
+          ],
+          "read_by": [
+            "final reviewer",
+            "second reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "New York City Bar Legal Referral Service, Spanish-language intake",
+          "kind": "local_referral_line",
+          "phone": "2126267374",
+          "option": null,
+          "hours": null,
+          "note": "For service in Spanish through the New York City Bar.",
+          "costs": [
+            {
+              "for": "first consultation with a lawyer referred by the City Bar (up to 30 minutes)",
+              "amount": "$35 or free, depending on the type of case"
+            }
+          ],
+          "url": "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/",
+          "sources": [
+            "https://www.nycbar.org/get-legal-help/about-us/contact-us/",
+            "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer",
+            "second reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "New York State Bar Association, Lawyer Referral and Information Service online application",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Applications are online only. It serves the counties that have no referral program of their own. The bar links to this externally hosted service.",
+          "costs": [],
+          "url": "https://nysba.intouchondemand.com/findlawyer/searchx",
+          "sources": [
+            "https://nysba.org/new-york-state-bar-association-lawyer-referral-service/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://nysba.org/new-york-state-bar-association-lawyer-referral-service/"
+        },
+        {
+          "name": "New York State Bar Association, list of other New York referral services",
+          "kind": "list",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Dated 2022. Check a program's number on its own page.",
+          "costs": [],
+          "url": "https://www.nysba.org/other-new-york-state-lawyer-referral-services/",
+          "sources": [
+            "https://nysba.org/new-york-state-bar-association-lawyer-referral-service/",
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "New York City Bar, Legal Referral Service request page",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [
+            {
+              "for": "first consultation with a lawyer referred by the City Bar (up to 30 minutes)",
+              "amount": "$35 or free, depending on the type of case"
+            }
+          ],
+          "url": "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/",
+          "sources": [
+            "https://www.nycbar.org/get-legal-help/about-us/contact-us/",
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/",
+            "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer",
+            "second reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Suffolk County Bar Association, lawyer referral page",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://scba.org/?pg=LawyerReferralLanding",
+          "sources": [
+            "https://scba.org/?pg=LawyerReferralLanding",
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/",
+            "https://www.scba.org/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Westchester County Bar Association, lawyer referral page",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.wcbany.org/?pg=LawyerReferral",
+          "sources": [
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/",
+            "https://www.wcbany.org/",
+            "https://www.wcbany.org/?pg=LawyerReferral"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "New York State Bar Association, Lawyer Referral and Information Service",
+          "kind": "help_line",
+          "phone": "8003423661",
+          "option": null,
+          "hours": null,
+          "note": "For questions only; applications to the state bar's service are online only.",
+          "costs": [],
+          "url": "https://www.nysba.org/other-new-york-state-lawyer-referral-services/",
+          "sources": [
+            "https://www.nysba.org/other-new-york-state-lawyer-referral-services/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [
+        {
+          "name": "New York City Bar Legal Referral Service",
+          "operator": "New York City Bar",
+          "phone": "2126267373",
+          "reason": "On 2026-11-18, a page reader returned copies of both City Bar pages that listed this English number. Direct browser readings of both pages on the same day showed a different English intake number in the labeled text and dialing links. The reason for the difference is unknown.",
+          "url": "https://www.nycbar.org/get-legal-help/our-services/request-a-lawyer/"
+        },
+        {
+          "name": "Lawyer Referral and Information Service",
+          "operator": "Suffolk County Bar Association",
+          "phone": "6312345577",
+          "reason": "Digits appear only on NYSBA's 2022 list. The Suffolk bar's own current referral page does not show 631-234-5577; it describes a website referral and shows only the office line (631) 234-5511. Fall back to the operator's online route.",
+          "url": "https://scba.org/?pg=LawyerReferralLanding"
+        },
+        {
+          "name": "Lawyer Referral Service",
+          "operator": "Westchester County Bar Association",
+          "phone": "9147615151",
+          "reason": "Digits appear only on NYSBA's 2022 list. The Westchester bar's own current LRS page does not show 914-761-5151; it directs people to an online form and shows only the office line (914) 761-3707. Fall back to the operator's online route.",
+          "url": "https://www.wcbany.org/?pg=LawyerReferral"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "North Carolina",
+      "kind": "state",
+      "first": {
+        "name": "North Carolina Bar Association, online self-referral",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar's public page gives this online route.",
+        "costs": [],
+        "url": "https://www.ncbar.org/public-resources/find-an-nc-lawyer/find-a-lawyer/",
+        "sources": [
+          "https://www.ncbar.org/public/find-an-nc-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://www.ncbar.org/public/find-an-nc-lawyer/"
+      },
+      "lines": [
+        {
+          "name": "North Carolina Bar Association, Lawyer Referral Service",
+          "kind": "referral_line",
+          "phone": "9196778574",
+          "option": null,
+          "hours": null,
+          "note": "The bar's page for members gives this call center number to people seeking a referral.",
+          "costs": [],
+          "url": "https://www.ncbar.org/members/benefits/lawyer-referral-service/",
+          "sources": [
+            "https://www.ncbar.org/members/benefits/lawyer-referral-service/",
+            "https://www.ncbar.org/public/find-an-nc-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "North Dakota",
+      "kind": "state",
+      "first": {
+        "name": "State Bar Association of North Dakota, Lawyer Referral & Information Service",
+        "kind": "referral_line",
+        "phone": "8664509579",
+        "option": null,
+        "hours": null,
+        "note": "The service connects paying clients with lawyers for the town or county the caller chooses.",
+        "costs": [],
+        "url": "https://communities.sband.org/for-public",
+        "sources": [
+          "https://communities.sband.org/for-public",
+          "https://www.ndcourts.gov/lawyers",
+          "https://www.ndcourts.gov/legal-self-help/other-resources",
+          "https://www.sband.org/",
+          "https://www.sband.org/for-public/find-a-lawyer"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "kind": "territory",
+      "first": {
+        "name": "CNMI Bar Association, list of private, active, on-island attorneys",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "A member list in a table, not a referral service. The table may not be readable without a browser.",
+        "costs": [],
+        "url": "https://www.cnmibar.com/copy-of-member-directory",
+        "sources": [
+          "https://www.cnmibar.com/",
+          "https://www.cnmibar.com/copy-of-member-directory"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Ohio",
+      "kind": "state",
+      "first": {
+        "name": "Supreme Court of Ohio, list of registered lawyer referral services",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The route depends on the area. The court lists registered services. Its staff cannot refer you to a particular lawyer. The list includes the Cincinnati service for Butler County.",
+        "costs": [],
+        "url": "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf",
+        "sources": [
+          "https://www.supremecourt.ohio.gov/attorneys/referral-services/",
+          "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "second reviewer (rendered court list)"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Cleveland Metropolitan Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "2166963532",
+          "option": null,
+          "hours": null,
+          "note": "Northeast Ohio. The Ohio court lists the service and its operator provides a phone contact.",
+          "costs": [],
+          "url": "https://clevelandlawyers.com",
+          "sources": [
+            "https://clevelandlawyers.com",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Akron Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "3302535038",
+          "option": null,
+          "hours": null,
+          "note": "Summit, Medina, Portage and Wayne counties. Leave a request by voicemail. The bar says a callback can take up to a week. You can use the online request at any hour. For an eviction, the bar directs landlords and tenants to the Summit County landlord-tenant hotline on its page first. It offers no free advice or free representation. The bar lists a fee waiver for disability benefits, torts, malpractice, bankruptcy and veterans' benefits cases.",
+          "costs": [
+            {
+              "for": "the service fee, including up to 30 minutes with a participating attorney",
+              "amount": "$30, non-refundable"
+            }
+          ],
+          "url": "https://www.akronbar.org/?pg=LRS",
+          "sources": [
+            "https://www.akronbar.org/?pg=LRS",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Akron Bar Association"
+        },
+        {
+          "name": "Cincinnati Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "5133818359",
+          "option": null,
+          "hours": null,
+          "note": "Use the bar's request page for Greater Cincinnati. The bar gives this number for help, including when the service you need is missing from the form. The court lists Hamilton, Butler, Warren and Clermont counties.",
+          "costs": [
+            {
+              "for": "the first half-hour of a consultation with an attorney on the service",
+              "amount": "$50"
+            }
+          ],
+          "url": "https://www.cincybar.org/LRS/Request-Form",
+          "sources": [
+            "https://www.cincybar.org/LRS/Request-Form",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Cincinnati Bar Association"
+        },
+        {
+          "name": "Medina County Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "3307259794",
+          "option": null,
+          "hours": "Monday to Friday, 8:30 a.m. to 4:30 p.m.",
+          "note": "The court lists Medina County. Call for a referral to private attorneys. The service does not arrange free or reduced-fee work.",
+          "costs": [
+            {
+              "for": "a 30-minute consultation with an attorney, due at the consultation",
+              "amount": "$25"
+            }
+          ],
+          "url": "https://www.medinabar.org/Page/?Page=Referrals",
+          "sources": [
+            "https://www.medinabar.org/Page/?Page=Referrals",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Medina County Bar Association"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Dayton Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Use the bar's online referral form. The court lists Montgomery County. Private attorneys charge their full fees for work they do. The page gives no dollar amount.",
+          "costs": [],
+          "url": "https://www.daybar.org/?pg=clientReferrals",
+          "sources": [
+            "https://www.daybar.org/?pg=clientReferrals",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Dayton Bar Association"
+        },
+        {
+          "name": "Stark County Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Use the online request form. The published numbers differ. The court lists Stark County, limited parts of Summit and Tuscarawas, and very limited parts of Carroll, Holmes, Medina, Portage and Wayne. The bar refers to private attorneys at regular fees and does not arrange free or reduced-fee work. You and the lawyer discuss any later fees.",
+          "costs": [
+            {
+              "for": "a half-hour consultation with an attorney, due at the consultation",
+              "amount": "$30"
+            }
+          ],
+          "url": "https://starkctybar.com/attorney-referral/",
+          "sources": [
+            "https://starkctybar.com/attorney-referral/",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Stark County Bar Association"
+        },
+        {
+          "name": "Mahoning County Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Use the referral email listed on the bar's page. The court lists Mahoning and Trumbull counties. Ask the service about other areas.",
+          "costs": [],
+          "url": "https://www.mahoningbar.org/?pg=lrs-home",
+          "sources": [
+            "https://www.mahoningbar.org/?pg=lrs-home",
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Mahoning County Bar Association"
+        },
+        {
+          "name": "Toledo Bar Association, online lawyer referral request",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Complete the online questionnaire. Look for the referral by email, including in your spam folder. Call the lawyer named in the email to arrange the first meeting. The bar serves northwest Ohio. The court lists Lucas County and surrounding counties without naming the others. The bar says some consultations have no fee, including for bankruptcy, personal injury, malpractice, unemployment compensation and other benefits cases. It tells you about the fee at referral.",
+          "costs": [
+            {
+              "for": "a first 30-minute office consultation, paid to the attorney",
+              "amount": "often $40"
+            }
+          ],
+          "url": "https://www.toledobar.org/?pg=Lawyer-Referral",
+          "sources": [
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf",
+            "https://www.toledobar.org/?pg=Lawyer-Referral"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Toledo Bar Association"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "Toledo Bar Association, help completing the referral form",
+          "kind": "help_line",
+          "phone": "4192429363",
+          "option": null,
+          "hours": null,
+          "note": "Call for assistance if you cannot complete the referral form because of a disability. The bar serves northwest Ohio. The court lists Lucas County and surrounding counties without naming the others.",
+          "costs": [],
+          "url": "https://www.toledobar.org/?pg=Lawyer-Referral",
+          "sources": [
+            "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf",
+            "https://www.toledobar.org/?pg=Lawyer-Referral"
+          ],
+          "read_by": [
+            "independent reviewer (court list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18",
+          "operator": "Toledo Bar Association"
+        }
+      ],
+      "held": [
+        {
+          "name": "Dayton Bar Association, lawyer referral service",
+          "operator": "Dayton Bar Association",
+          "phone": "9372227902",
+          "reason": "The Supreme Court of Ohio's list gives this number. The operator's referral page, read on 2026-11-18, offers an online form and shows this number only in the bar's contact block.",
+          "url": "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+        },
+        {
+          "name": "Stark County Bar Association, lawyer referral service",
+          "operator": "Stark County Bar Association",
+          "phone": "3304530685",
+          "reason": "The Supreme Court of Ohio's list gives this number and the operator's page shows it as the bar's own. The operator's referral page, read on 2026-11-18, gives a different final digit for its referral service.",
+          "url": "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+        },
+        {
+          "name": "Stark County Bar Association, lawyer referral service",
+          "operator": "Stark County Bar Association",
+          "phone": "3304530686",
+          "reason": "The operator's referral page, read on 2026-11-18, gives this number for its referral service. It differs by one digit from the number on the Supreme Court of Ohio's list. Use the operator's page.",
+          "url": "https://starkctybar.com/attorney-referral/"
+        },
+        {
+          "name": "Butler County Bar Association, lawyer referral service",
+          "operator": "Butler County Bar Association",
+          "phone": "5138966671",
+          "reason": "The Supreme Court of Ohio's list gives this number. The operator's own site could not be opened on 2026-11-18, so its current purpose was not verified.",
+          "url": "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+        },
+        {
+          "name": "Mahoning County Bar Association, lawyer referral service",
+          "operator": "Mahoning County Bar Association",
+          "phone": "3307462933",
+          "reason": "The Supreme Court of Ohio's list gives this number. The operator's referral page, read on 2026-11-18, says to email the bar for a referral and shows this number as the bar's own.",
+          "url": "https://www.supremecourt.ohio.gov/docs/AttySvcs/LawyerReferral/referral/LRIS.pdf"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Oklahoma",
+      "kind": "state",
+      "first": {
+        "name": "Oklahoma Bar Association, Oklahoma Find A Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar's page says it does not refer people to lawyers.",
+        "costs": [],
+        "url": "https://my.okbar.org/find-a-lawyer/",
+        "sources": [
+          "https://www.okbar.org/find-a-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://www.okbar.org/find-a-lawyer/"
+      },
+      "lines": [
+        {
+          "name": "Tulsa County Bar Association, Lawyer Referral & Legal Navigator",
+          "kind": "local_referral_line",
+          "phone": "9185876014",
+          "option": null,
+          "hours": null,
+          "note": "Tulsa County. The bar describes this service as available to people who do not already have a lawyer and can pay reasonable attorney fees.",
+          "costs": [],
+          "url": "https://www.tulsabar.com/?pg=Lawyer-Referral-Program",
+          "sources": [
+            "https://www.okbar.org/find-a-lawyer/",
+            "https://www.tulsabar.com/?pg=Lawyer-Referral-Program"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Oregon",
+      "kind": "state",
+      "first": {
+        "name": "Oregon State Bar, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8004527636",
+        "option": null,
+        "hours": null,
+        "note": "The bar's page labels this number toll-free in Oregon.",
+        "costs": [],
+        "url": "https://www.osbar.org/public/ris/",
+        "sources": [
+          "https://www.osbar.org/public/ris/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Oregon State Bar, Lawyer Referral Service",
+          "kind": "referral_line",
+          "phone": "5036843763",
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.osbar.org/public/ris/",
+          "sources": [
+            "https://www.osbar.org/public/ris/",
+            "https://www.osbar.org/public/ris/lrsform.html"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Oregon State Bar, online matching tool",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://www.osbar.org/public/ris/lrsform.html",
+          "sources": [
+            "https://www.osbar.org/public/ris/",
+            "https://www.osbar.org/public/ris/lrsform.html"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Pennsylvania",
+      "kind": "state",
+      "first": {
+        "name": "Pennsylvania Bar Association, list of the counties it serves and of the other counties' services",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The route depends on the county. This page names the 47 counties the state service covers and gives the county service for each of the other 20.",
+        "costs": [],
+        "url": "https://www.pabar.org/PBA/Legal-Professionals/Lawyer-Referral-Service/Lawyer-Referral-Service-Operations.aspx",
+        "sources": [
+          "https://www.pabar.org/PBA/Legal-Professionals/Lawyer-Referral-Service/Lawyer-Referral-Service-Operations.aspx"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Pennsylvania Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "8009320311",
+          "option": "option 2",
+          "hours": null,
+          "note": "Covers 47 of Pennsylvania's 67 counties.",
+          "costs": [],
+          "url": "https://www.pabar.org/PBA/Public-Resources/Find-a-Lawyer.aspx",
+          "sources": [
+            "https://www.pabar.org/PBA/Legal-Professionals/Lawyer-Referral-Service/Lawyer-Referral-Service-Operations.aspx",
+            "https://www.pabar.org/PBA/Public-Resources/Find-a-Lawyer.aspx"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Puerto Rico",
+      "kind": "territory",
+      "first": {
+        "name": "Poder Judicial de Puerto Rico, Directorio de Abogados y Abogadas",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The judiciary's own directory of lawyers, in Spanish.",
+        "costs": [],
+        "url": "https://poderjudicial.pr/directorio-de-abogados-y-abogadas/",
+        "sources": [
+          "https://poderjudicial.pr/directorio-de-abogados-y-abogadas/",
+          "https://poderjudicial.pr/servicios-legales-gratuitos/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Rhode Island",
+      "kind": "state",
+      "first": {
+        "name": "Rhode Island Bar Association, Lawyer Referral Service online request",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online.",
+        "costs": [],
+        "url": "https://ribar.com/?pg=ClientReferrals",
+        "sources": [
+          "https://ribar.com",
+          "https://ribar.com/?pg=ClientReferrals"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [
+        {
+          "name": "Rhode Island Bar Association, Lawyer Referral Service",
+          "kind": "help_line",
+          "phone": "4014217799",
+          "option": null,
+          "hours": null,
+          "note": "For questions about the referral service; the bar's route for a referral is its online form.",
+          "costs": [],
+          "url": "https://ribar.com/?pg=ClientReferrals",
+          "sources": [
+            "https://ribar.com",
+            "https://ribar.com/?pg=ClientReferrals",
+            "https://ribar.com/?pg=lawyerreferralservice",
+            "https://ribar.prod.membercentral.com/?pg=lawyerreferralservice"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "4014215740",
+          "what": "Rhode Island Bar Association main office"
+        }
+      ]
+    },
+    {
+      "name": "South Carolina",
+      "kind": "state",
+      "first": {
+        "name": "South Carolina Bar, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8037997100",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.scbar.org/for-the-public/quicklinks/get-legal-help",
+        "sources": [
+          "https://www.scbar.org/for-the-public/quicklinks/get-legal-help"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "South Carolina Bar, online referral",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The bar links to this externally hosted service.",
+          "costs": [],
+          "url": "https://scbar.intouchondemand.com/findlawyer/search",
+          "sources": [
+            "https://www.scbar.org/for-the-public/quicklinks/get-legal-help"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.scbar.org/for-the-public/quicklinks/get-legal-help"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "South Dakota",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of South Dakota, South Dakota Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8009522333",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://findalawyerinsd.com/pages/areas-selecting/",
+        "sources": [
+          "https://findalawyerinsd.com/pages/areas-selecting/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "State Bar of South Dakota, online referral",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": null,
+          "costs": [],
+          "url": "https://findalawyerinsd.com/go",
+          "sources": [
+            "https://findalawyerinsd.com/pages/areas-selecting/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://findalawyerinsd.com/pages/areas-selecting/"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Tennessee",
+      "kind": "state",
+      "first": {
+        "name": "Tennessee Bar Association, list of local bar referral services",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The Tennessee Bar Association says it runs no referral service. The route depends on the area.",
+        "costs": [],
+        "url": "https://www.tba.org/?pg=find-an-attorney",
+        "sources": [
+          "https://www.tba.org/?pg=find-an-attorney"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Knoxville Bar Association, Lawyer Referral and Information Service",
+          "kind": "local_referral_line",
+          "phone": "8655227501",
+          "option": null,
+          "hours": null,
+          "note": "The listed attorneys practice primarily in Knox, Anderson, Blount and Sevier counties. The bar says it does not refer to pro bono or reduced-fee attorneys.",
+          "costs": [],
+          "url": "https://www.knoxbar.org/index.cfm?pg=hiring-a-lawyer",
+          "sources": [
+            "https://www.knoxbar.org/index.cfm?pg=hiring-a-lawyer"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [
+        {
+          "name": "Memphis Bar Association, Find a Lawyer directory",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "A directory.",
+          "costs": [],
+          "url": "https://www.memphisbar.org/?pg=FindaLawyer",
+          "sources": [
+            "https://www.memphisbar.org/?pg=FindaLawyer",
+            "https://www.tba.org/?pg=find-an-attorney"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Chattanooga Bar Association, Lawyer Referral Service",
+          "kind": "directory",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The Chattanooga bar publishes an attorney list. The bar says the listed lawyers require a retainer.",
+          "costs": [],
+          "url": "https://www.chattanoogabar.org/how-do-i-find-a-lawyer",
+          "sources": [
+            "https://www.chattanoogabar.org/how-do-i-find-a-lawyer"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [
+        {
+          "name": "Chattanooga Bar Association, Lawyer Referral Service",
+          "kind": "help_line",
+          "phone": "4236029430",
+          "option": null,
+          "hours": null,
+          "note": "For assistance with the Chattanooga bar's published list. Its listed attorneys require a retainer.",
+          "costs": [],
+          "url": "https://www.chattanoogabar.org/how-do-i-find-a-lawyer",
+          "sources": [
+            "https://www.chattanoogabar.org/how-do-i-find-a-lawyer"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "6152429272",
+          "what": "Nashville Bar Association general number; its referral program was closed when read"
+        }
+      ]
+    },
+    {
+      "name": "Texas",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Texas, Lawyer Referral & Information Service",
+        "kind": "referral_line",
+        "phone": "8002529690",
+        "option": null,
+        "hours": null,
+        "note": "Covers every county except Bexar, Dallas, Harris, Jefferson, Tarrant and Travis, which have certified local services.",
+        "costs": [],
+        "url": "https://www.texasbar.com/AM/Template.cfm?Section=Lawyer_Referral_Service_LRIS_&useYB=1",
+        "sources": [
+          "https://www.texasbar.com/AM/Template.cfm?Section=Lawyer_Referral_Service_LRIS_&useYB=1"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Lawyer Referral Service of Central Texas",
+          "kind": "local_referral_line",
+          "phone": "8663038303",
+          "option": null,
+          "hours": null,
+          "note": "On the State Bar's list of certified services.",
+          "costs": [],
+          "url": "https://www.AustinLRS.org",
+          "sources": [
+            "https://www.AustinLRS.org",
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Jefferson County Bar Association, lawyer referral service",
+          "kind": "local_referral_line",
+          "phone": "4098358438",
+          "option": null,
+          "hours": null,
+          "note": "The bar's referral page gives this number for people who need a lawyer for hire. The State Bar of Texas lists this certified service.",
+          "costs": [],
+          "url": "https://www.jcba.org/page/LawyerReferral",
+          "sources": [
+            "https://www.jcba.org/page/LawyerReferral",
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer (state bar list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Houston Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7132379429",
+          "option": null,
+          "hours": null,
+          "note": "For help finding a lawyer to hire for a legal matter in the Houston metropolitan area. The service names Harris, Montgomery, Fort Bend, Brazoria and Galveston counties among the areas it serves. Its page offers an online request and identifies the service as certified by the State Bar of Texas.",
+          "costs": [],
+          "url": "https://www.hlrs.org/",
+          "sources": [
+            "https://www.hlrs.org/",
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer (state bar list only)",
+            "final reviewer (operator page)",
+            "second reviewer (operator page)"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Texas Lawyer Referral Service, Austin call or text contact",
+          "kind": "local_referral_line",
+          "phone": "5128724400",
+          "option": null,
+          "hours": "Phone and text requests at any hour, every day.",
+          "note": "This independent service covers Texas. Its website labels this number Austin and offers other city numbers in the location selector. Call or text for a referral in English or Spanish. Discuss further fees with the lawyer.",
+          "costs": [
+            {
+              "for": "the referral",
+              "amount": "free"
+            },
+            {
+              "for": "an initial consultation, if offered by the lawyer",
+              "amount": "free"
+            }
+          ],
+          "url": "https://txlrs.org/faq",
+          "sources": [
+            "https://txlrs.org/",
+            "https://txlrs.org/faq",
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "Texas Lawyer Referral Service"
+        }
+      ],
+      "routes": [
+        {
+          "name": "San Antonio Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The State Bar of Texas lists this certified service and links to this website.",
+          "costs": [],
+          "url": "https://www.salawhelp.org",
+          "sources": [
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+        },
+        {
+          "name": "North Dallas Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The State Bar of Texas lists this certified service and links to this website.",
+          "costs": [],
+          "url": "https://www.attorneys-dallas.com",
+          "sources": [
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+        },
+        {
+          "name": "Dallas Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The State Bar of Texas lists this certified service and links to this website.",
+          "costs": [],
+          "url": "https://www.dallasbar.org/lawyerreferralservice",
+          "sources": [
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+        },
+        {
+          "name": "Tarrant County Bar Association, lawyer referral service",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The State Bar of Texas lists this certified service and links to this website.",
+          "costs": [],
+          "url": "https://www.tarrantbar.org",
+          "sources": [
+            "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.texasbar.com/Content/NavigationMenu/ForThePublic/DoYouNeedaLawyer/CertifiedLawyerReferralServices1/default.htm"
+        }
+      ],
+      "help_lines": [],
+      "held": [
+        {
+          "name": "Texas Lawyer Referral Service",
+          "operator": "Texas Lawyer Referral Service",
+          "phone": "8886356050",
+          "reason": "The State Bar's certification directory lists this number. The independent operator's home page and FAQ, read on 2026-11-20, publish city contacts and do not identify this number for intake.",
+          "url": "https://www.txlrs.org"
+        },
+        {
+          "name": "Dallas Bar Association, lawyer referral service",
+          "operator": "Dallas Bar Association",
+          "phone": "2142207444",
+          "reason": "The state bar lists the number for a certified service, but the current intake number could not be confirmed on the operator's page.",
+          "url": "https://www.dallasbar.org/lawyerreferralservice"
+        },
+        {
+          "name": "Houston Lawyer Referral Service",
+          "operator": "Houston Lawyer Referral Service",
+          "phone": "8002894577",
+          "reason": "The recorded Texas state bar list gives this toll-free number and a separate direct line. On 2026-11-18 the Houston service's home page directed callers to the direct line for referrals. The toll-free line was not confirmed there.",
+          "url": "https://www.hlrs.org"
+        },
+        {
+          "name": "Tarrant County Bar Association, lawyer referral service",
+          "operator": "Tarrant County Bar Association",
+          "phone": "8173364101",
+          "reason": "The state bar lists the number for a certified service, but the current intake number could not be confirmed on the operator's page.",
+          "url": "https://www.tarrantbar.org"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "U.S. Virgin Islands",
+      "kind": "territory",
+      "first": {
+        "name": "Virgin Islands Bar Association, Find A Lawyer directory",
+        "kind": "directory",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The bar calls this member directory its referral service.",
+        "costs": [],
+        "url": "https://www.usvibar.org/search/custom.asp?id=1924",
+        "sources": [
+          "https://www.usvibar.org/",
+          "https://www.usvibar.org/page/FAQPublic"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://www.usvibar.org/page/FAQPublic"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "3407787497",
+          "what": "Virgin Islands Bar Association office"
+        }
+      ]
+    },
+    {
+      "name": "Utah",
+      "kind": "state",
+      "first": {
+        "name": "Utah State Bar, Licensed Lawyer referral",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online. The bar's page gives no phone.",
+        "costs": [],
+        "url": "https://www.utahbar.org/find-a-lawyer/",
+        "sources": [
+          "https://www.utahbar.org/find-a-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Vermont",
+      "kind": "state",
+      "first": {
+        "name": "Vermont Bar Association, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8006397036",
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.vtbar.org/find-a-lawyer/",
+        "sources": [
+          "https://www.vtbar.org/find-a-lawyer/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Virginia",
+      "kind": "state",
+      "first": {
+        "name": "Virginia State Bar, Virginia Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8005527977",
+        "option": null,
+        "hours": null,
+        "note": "The bar's page labels this number statewide and nationwide toll-free.",
+        "costs": [],
+        "url": "https://vsb.org/Site/legal-help/vlrs.aspx",
+        "sources": [
+          "https://vsb.org/Site/legal-help/vlrs.aspx"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Virginia State Bar, Virginia Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "8047750808",
+          "option": null,
+          "hours": null,
+          "note": "Metro Richmond.",
+          "costs": [],
+          "url": "https://vsb.org/Site/legal-help/vlrs.aspx",
+          "sources": [
+            "https://vsb.org/Site/legal-help/vlrs.aspx"
+          ],
+          "read_by": [
+            "independent reviewer",
+            "final reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Fairfax Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7032463780",
+          "option": null,
+          "hours": null,
+          "note": "Listed by the Virginia State Bar for Northern Virginia.",
+          "costs": [],
+          "url": "https://www.fairfaxlawyerreferral.org/info",
+          "sources": [
+            "https://vsb.org/Site/legal-help/vlrs.aspx",
+            "https://www.fairfaxlawyerreferral.org/info"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Alexandria Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7035481106",
+          "option": null,
+          "hours": null,
+          "note": "Listed by the Virginia State Bar for Northern Virginia.",
+          "costs": [],
+          "url": "https://alexandriabarva.org/Find-a-Lawyer",
+          "sources": [
+            "https://alexandriabarva.org/Find-a-Lawyer",
+            "https://vsb.org/Site/legal-help/vlrs.aspx"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Prince William County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "7033932306",
+          "option": null,
+          "hours": null,
+          "note": "Listed by the Virginia State Bar for Northern Virginia.",
+          "costs": [],
+          "url": "https://pwcba.org/Find/referral.php",
+          "sources": [
+            "https://pwcba.org/Find/referral.php",
+            "https://vsb.org/Site/legal-help/vlrs.aspx"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": []
+    },
+    {
+      "name": "Washington",
+      "kind": "state",
+      "first": {
+        "name": "Washington State Bar Association, list of county bar associations",
+        "kind": "list",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "The state bar lists county associations and identifies some with referral programs. Check the area the local program serves.",
+        "costs": [],
+        "url": "https://www.wsba.org/connect-serve/other-bars/county-bar-associations",
+        "sources": [
+          "https://info.courts.wa.gov/support/solutions/articles/72000577955-find-an-attorney",
+          "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [
+        {
+          "name": "Tacoma-Pierce County Bar Association, Lawyer Referral Service",
+          "kind": "local_referral_line",
+          "phone": "2533833432",
+          "option": null,
+          "hours": null,
+          "note": "Pierce County.",
+          "costs": [],
+          "url": "https://www.tpcba.com/public/lawyer-referral-service/",
+          "sources": [
+            "https://www.tpcba.com/public/lawyer-referral-service/",
+            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "King County Bar Association, telephone fallback for people unable to use the form",
+          "kind": "office_line_given_for_referrals",
+          "phone": "2062677100",
+          "option": null,
+          "hours": null,
+          "note": "Use this general office line if you cannot use the online form or have no email. The operator can transfer you or direct you to voicemail. The bar asks people who leave voicemail to allow seven calendar days for a reply. The service covers King County. Some lawyers accept matters in other counties, especially Pierce and Snohomish, depending on availability.",
+          "costs": [
+            {
+              "for": "the referral",
+              "amount": "free"
+            },
+            {
+              "for": "a short initial meeting, excluding document review",
+              "amount": "free"
+            },
+            {
+              "for": "later work if the lawyer is hired",
+              "amount": "the bar lists $350 to $500 per hour; most lawyers require an advance deposit"
+            }
+          ],
+          "url": "https://www.kcba.org/?pg=Hire-a-Lawyer",
+          "sources": [
+            "https://www.kcba.org/?pg=Hire-a-Lawyer",
+            "https://www.kcba.org/?pg=ClientReferrals",
+            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations",
+            "https://info.courts.wa.gov/support/solutions/articles/72000577955-find-an-attorney"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "King County Bar Association"
+        }
+      ],
+      "routes": [
+        {
+          "name": "King County Bar Association, online referral request",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Start with the online request form. The service covers King County. Some lawyers accept matters in other counties, especially Pierce and Snohomish, depending on availability.",
+          "costs": [
+            {
+              "for": "the referral",
+              "amount": "free"
+            },
+            {
+              "for": "a short initial meeting, excluding document review",
+              "amount": "free"
+            },
+            {
+              "for": "later work if the lawyer is hired",
+              "amount": "the bar lists $350 to $500 per hour; most lawyers require an advance deposit"
+            }
+          ],
+          "url": "https://www.kcba.org/?pg=ClientReferrals",
+          "sources": [
+            "https://www.kcba.org/?pg=Hire-a-Lawyer",
+            "https://www.kcba.org/?pg=ClientReferrals",
+            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations",
+            "https://info.courts.wa.gov/support/solutions/articles/72000577955-find-an-attorney"
+          ],
+          "read_by": [
+            "referral researcher (operator page and published directory)"
+          ],
+          "read_on": "2026-11-20",
+          "operator": "King County Bar Association",
+          "operator_url": "https://www.kcba.org/?pg=Hire-a-Lawyer"
+        },
+        {
+          "name": "Snohomish County Bar Association, Lawyer Referral Service request page",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Snohomish County. Requests are made on this page.",
+          "costs": [],
+          "url": "https://www.snobar.org/lawyer-referral-service/",
+          "sources": [
+            "https://www.snobar.org/lawyer-referral-service/",
+            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        },
+        {
+          "name": "Clark County Bar Association, Southwest Washington Lawyer Referral",
+          "kind": "service_page",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "Clark County Bar Association's Southwest Washington referral page.",
+          "costs": [],
+          "url": "http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral",
+          "sources": [
+            "http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral",
+            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "help_lines": [],
+      "held": [
+        {
+          "name": "Clark County Bar Association, Southwest Washington Lawyer Referral",
+          "operator": "Clark County Bar Association",
+          "phone": "3606955975",
+          "reason": "The operator's page displays the digits as an office contact without identifying referral intake.",
+          "url": "http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral"
+        },
+        {
+          "name": "King County Bar Association, lawyer referral service",
+          "operator": "King County Bar Association",
+          "phone": "2062677010",
+          "reason": "The Washington courts page lists this number. The operator's instructions instead give its general line as a fallback for people unable to use the form or without email.",
+          "url": "https://info.courts.wa.gov/support/solutions/articles/72000577955-find-an-attorney"
+        }
+      ],
+      "not_referral_lines": []
+    },
+    {
+      "name": "West Virginia",
+      "kind": "state",
+      "first": {
+        "name": "West Virginia State Bar, West Virginia Lawyer Referral Service online request",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": "Requests are made online.",
+        "costs": [],
+        "url": "https://wvlawyerreferral.org/go",
+        "sources": [
+          "https://wvlawyerreferral.org/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18",
+        "operator_url": "https://wvlawyerreferral.org/"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "8006423617",
+          "what": "West Virginia State Bar Tuesday advice hotline"
+        }
+      ]
+    },
+    {
+      "name": "Wisconsin",
+      "kind": "state",
+      "first": {
+        "name": "State Bar of Wisconsin, Lawyer Referral Service",
+        "kind": "referral_line",
+        "phone": "8003629082",
+        "option": null,
+        "hours": "Monday to Friday, 8:00 a.m. to 5:00 p.m.",
+        "note": null,
+        "costs": [
+          {
+            "for": "speaking with a legal assistant by phone",
+            "amount": "free"
+          },
+          {
+            "for": "a first 30-minute consultation with the lawyer, when the person mentions the referral",
+            "amount": "no more than $20"
+          }
+        ],
+        "url": "https://www.wisbar.org/forpublic/ineedalawyer/pages/i-need-a-lawyer.aspx",
+        "sources": [
+          "https://www.wisbar.org/forpublic/ineedalawyer/pages/i-need-a-lawyer.aspx"
+        ],
+        "read_by": [
+          "independent reviewer",
+          "final reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [
+        {
+          "name": "State Bar of Wisconsin, Online Referral System",
+          "kind": "online_request",
+          "phone": null,
+          "option": null,
+          "hours": null,
+          "note": "The bar links to this externally hosted service.",
+          "costs": [
+            {
+              "for": "the online referral",
+              "amount": "$30, non-refundable"
+            }
+          ],
+          "url": "https://sbw.intouchondemand.com/findlawyer/index",
+          "sources": [
+            "https://www.wisbar.org/forpublic/ineedalawyer/pages/i-need-a-lawyer.aspx"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18",
+          "operator_url": "https://www.wisbar.org/forpublic/ineedalawyer/pages/i-need-a-lawyer.aspx"
+        }
+      ],
+      "help_lines": [],
+      "held": [],
+      "not_referral_lines": [
+        {
+          "phone": "8007287788",
+          "what": "State Bar of Wisconsin customer service, for people not looking for a lawyer"
+        }
+      ]
+    },
+    {
+      "name": "Wyoming",
+      "kind": "state",
+      "first": {
+        "name": "Wyoming State Bar, Lawyer Referral Service online request",
+        "kind": "online_request",
+        "phone": null,
+        "option": null,
+        "hours": null,
+        "note": null,
+        "costs": [],
+        "url": "https://www.wyomingbar.org/for-the-public/hire-a-lawyer/request-a-referral-online/",
+        "sources": [
+          "https://www.wyomingbar.org/for-the-public/hire-a-lawyer/request-a-referral-online/"
+        ],
+        "read_by": [
+          "independent reviewer"
+        ],
+        "read_on": "2026-11-18"
+      },
+      "lines": [],
+      "routes": [],
+      "help_lines": [
+        {
+          "name": "Wyoming State Bar, Lawyer Referral Service",
+          "kind": "help_line",
+          "phone": "3074322107",
+          "option": null,
+          "hours": null,
+          "note": "For questions to the Wyoming State Bar referral coordinator. The bar directs people to request a referral online.",
+          "costs": [],
+          "url": "https://www.wyomingbar.org/for-the-public/hire-a-lawyer/request-a-referral-online/",
+          "sources": [
+            "https://www.wyomingbar.org/for-the-public/hire-a-lawyer/request-a-referral-online/",
+            "https://www.wyocourts.gov/legal-help/find-a-lawyer/"
+          ],
+          "read_by": [
+            "independent reviewer"
+          ],
+          "read_on": "2026-11-18"
+        }
+      ],
+      "held": [],
+      "not_referral_lines": []
+    }
+  ]
+}

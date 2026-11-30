@@ -1,0 +1,2199 @@
+{
+  "schema_version": 1,
+  "status": "proposal only; maintainer adoption required; not attorney-reviewed",
+  "purpose": "A side-by-side inventory of what the two districts' saved non-prisoner complaint packages print: their components, the complaint form's printed words and blanks, and where the two guides' wording differs. It describes two saved files. It selects no court, form, claim or answer for anyone. A printed choice on a form is recorded as a printed choice and is not a rule.",
+  "recorded_on": "2026-11-15",
+  "recheck_trigger": "The register's SHA-256 for S-71 or S-72 changes. Read both files again before relying on this inventory.",
+  "transcription": "Printed words are quoted from the text layer of the page cited, with runs of white space collapsed. Curly quotation marks are written as straight ones, and the dashes and non-ASCII hyphens on the faces as ASCII hyphens. Bold, italic and underlining are not recorded. A quoted fragment is not always a whole sentence. Blanks, ruled lines, boxes and tags were checked on renderings. Text extraction alone does not establish their appearance or position. Section signs in the source quotations are preserved using JSON escapes.",
+  "viewing": "The recording model reports rendering all 42 pages from the kept copies on 2026-11-15 and reading every page's text layer. It viewed the ten complaint-form pages one page at a time and the other 32 pages in sheets of up to four at reduced size. It did not read the county names on the maps (S-72 pp. 11 to 13) and did not trace each callout on the example pages to its phrase (S-71 pp. 17 to 18 and S-72 pp. 23 to 24). At those viewing scales it identified no printed revision date for either package as a whole. The Eastern file's metadata title ends in (12.2015). No maintainer reading is recorded.",
+  "packages": {
+    "eastern": {
+      "source_id": "S-71",
+      "issuer": "E.D. Wis.",
+      "pages": 18,
+      "bytes": 726641,
+      "sha256": "1e275b84ec694a277873f3e5eac561ca866ee493abbb0931d221f665302b2d48",
+      "retrieved_at_utc": "2026-11-14T02:06:59Z",
+      "date_printed": null,
+      "file_metadata": {
+        "title": "Microsoft Word - Non-Prisoner Complaint Packet (12.2015)",
+        "created": "D:20151228130548-06'00'",
+        "modified": "D:20260612160936-05'00'"
+      },
+      "note": "The register's title for S-71 is the guide's title, taken from the face of p. 1."
+    },
+    "western": {
+      "source_id": "S-72",
+      "issuer": "W.D. Wis.",
+      "pages": 24,
+      "bytes": 811919,
+      "sha256": "0f940ecd31306bf389b793d853f585178e6835772f74c52df7dd5bd9f5d9d2d3",
+      "retrieved_at_utc": "2026-11-14T02:07:00Z",
+      "date_printed": null,
+      "file_metadata": {
+        "title": "",
+        "created": "D:20230717101656-05'00'",
+        "modified": "D:20230717101656-05'00'"
+      },
+      "note": "The register's title for S-72 is a link label, not a title printed on the file."
+    }
+  },
+  "components": [
+    {
+      "component": "Notice to self-represented parties",
+      "eastern": null,
+      "western": {
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "marks": [
+          {
+            "page": 1,
+            "text": "NOTICE TO SELF-REPRESENTED (\"PRO SE\") PARTIES"
+          }
+        ],
+        "footer": "No component or page-number footer. PDF p. 1 has two footnotes."
+      }
+    },
+    {
+      "component": "Filing checklist",
+      "eastern": null,
+      "western": {
+        "pages": [
+          4
+        ],
+        "marks": [
+          {
+            "page": 4,
+            "text": "FILING CHECKLIST FOR PRO SE LITIGANTS"
+          }
+        ],
+        "footer": "No component or page-number footer. PDF p. 4 has a footnote.",
+        "note": "Compare PDF p. 3, responsibilities item 4, with the privacy example on p. 4. The instructions refer to initials only for a minor's name. Both printed examples on p. 4 leave a surname visible. Those examples are not reproduced here."
+      }
+    },
+    {
+      "component": "Guide",
+      "eastern": {
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "marks": [
+          {
+            "page": 1,
+            "text": "Guide - 1"
+          },
+          {
+            "page": 5,
+            "text": "Guide - 5"
+          }
+        ],
+        "footer": "Guide - 1 to 5"
+      },
+      "western": {
+        "pages": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "marks": [
+          {
+            "page": 5,
+            "text": "Guide - 1"
+          },
+          {
+            "page": 13,
+            "text": "Guide - 9"
+          }
+        ],
+        "footer": "Guide - 1 to 9. Court addresses are on pp. 9 to 10 and maps on pp. 11 to 13."
+      }
+    },
+    {
+      "component": "Complaint form",
+      "eastern": {
+        "pages": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "marks": [
+          {
+            "page": 6,
+            "text": "Complaint - 1"
+          },
+          {
+            "page": 10,
+            "text": "Complaint - 5"
+          }
+        ],
+        "footer": "Complaint - 1 to 5"
+      },
+      "western": {
+        "pages": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "marks": [
+          {
+            "page": 14,
+            "text": "Attachment One (Complaint) - 1"
+          },
+          {
+            "page": 18,
+            "text": "Attachment One (Complaint) - 5"
+          }
+        ],
+        "footer": "Attachment One (Complaint) - 1 to 5"
+      }
+    },
+    {
+      "component": "Request to proceed without prepaying the filing fee",
+      "eastern": {
+        "pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "marks": [
+          {
+            "page": 11,
+            "text": "Fee Request - 1"
+          },
+          {
+            "page": 14,
+            "text": "Fee Request - 4"
+          }
+        ],
+        "footer": "Fee Request - 1 to 4"
+      },
+      "western": {
+        "pages": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "marks": [
+          {
+            "page": 19,
+            "text": "Attachment One (Fee Request) - 1"
+          },
+          {
+            "page": 22,
+            "text": "Attachment One (Fee Request) - 4"
+          }
+        ],
+        "footer": "Attachment One (Fee Request) - 1 to 4"
+      }
+    },
+    {
+      "component": "Registration and consent to receive notices of electronic filing",
+      "eastern": {
+        "pages": [
+          15,
+          16
+        ],
+        "marks": [
+          {
+            "page": 15,
+            "text": "REGISTRATION AND CONSENT TO RECEIVE NOTICES OF ELECTRONIC FILING"
+          },
+          {
+            "page": 16,
+            "text": "Registration & Consent to Receive NEF"
+          }
+        ],
+        "footer": "Registration & Consent to Receive NEF, Page 1 and Page 2"
+      },
+      "western": null
+    },
+    {
+      "component": "Examples of a statement of claim",
+      "eastern": {
+        "pages": [
+          17,
+          18
+        ],
+        "marks": [
+          {
+            "page": 17,
+            "text": "Sample Claims - 1"
+          },
+          {
+            "page": 18,
+            "text": "Sample Claims - 2"
+          }
+        ],
+        "footer": "Sample Claims - 1 and 2"
+      },
+      "western": {
+        "pages": [
+          23,
+          24
+        ],
+        "marks": [
+          {
+            "page": 23,
+            "text": "Attachment Two (Sample Claims) - 1"
+          },
+          {
+            "page": 24,
+            "text": "Attachment Two (Sample Claims) - 2"
+          }
+        ],
+        "footer": "Attachment Two (Sample Claims) - 1 and 2"
+      }
+    }
+  ],
+  "component_absences": [
+    {
+      "source_id": "S-71",
+      "phrase": "FILING CHECKLIST",
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "source_id": "S-71",
+      "phrase": "NOTICE TO SELF-REPRESENTED",
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "source_id": "S-72",
+      "phrase": "Notices of Electronic Filing",
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "complaint_form": [
+    {
+      "part": "Heading",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          6
+        ],
+        "printed": [
+          {
+            "page": 6,
+            "text": "COMPLAINT"
+          },
+          {
+            "page": 6,
+            "text": "(for non-prisoner filers without lawyers)"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          14
+        ],
+        "printed": [
+          {
+            "page": 14,
+            "text": "ATTACHMENT 1"
+          },
+          {
+            "page": 14,
+            "text": "COMPLAINT FORM"
+          },
+          {
+            "page": 14,
+            "text": "(for non-prisoner filers without lawyers)"
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Western form is headed as Attachment 1 and titled Complaint Form. The Eastern form is titled Complaint."
+    },
+    {
+      "part": "Court name",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          6
+        ],
+        "printed": [
+          {
+            "page": 6,
+            "text": "UNITED STATES DISTRICT COURT"
+          },
+          {
+            "page": 6,
+            "text": "EASTERN DISTRICT OF WISCONSIN"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          14
+        ],
+        "printed": [
+          {
+            "page": 14,
+            "text": "IN THE UNITED STATES DISTRICT COURT"
+          },
+          {
+            "page": 14,
+            "text": "FOR THE"
+          },
+          {
+            "page": 14,
+            "text": "DISTRICT OF"
+          }
+        ],
+        "blanks": [
+          "one blank after FOR THE",
+          "one blank after DISTRICT OF"
+        ]
+      },
+      "difference": "The Eastern form prints the district's name. The Western form leaves two blanks in the court's name."
+    },
+    {
+      "part": "Caption",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          6
+        ],
+        "printed": [
+          {
+            "page": 6,
+            "text": "(Full name of plaintiff(s))"
+          },
+          {
+            "page": 6,
+            "text": "v."
+          },
+          {
+            "page": 6,
+            "text": "(Full name of defendant(s))"
+          },
+          {
+            "page": 6,
+            "text": "Case Number:"
+          },
+          {
+            "page": 6,
+            "text": "(to be supplied by Clerk of Court)"
+          }
+        ],
+        "blanks": [
+          "three ruled lines under the plaintiff label",
+          "three ruled lines under the defendant label",
+          "one line under Case Number"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          14
+        ],
+        "printed": [
+          {
+            "page": 14,
+            "text": "(Full name of plaintiff(s))"
+          },
+          {
+            "page": 14,
+            "text": "vs"
+          },
+          {
+            "page": 14,
+            "text": "(Full name of defendant(s))"
+          },
+          {
+            "page": 14,
+            "text": "Case Number:"
+          },
+          {
+            "page": 14,
+            "text": "(to be supplied by clerk of court)"
+          }
+        ],
+        "blanks": [
+          "three ruled lines under the plaintiff label",
+          "three ruled lines under the defendant label",
+          "one line under Case Number"
+        ]
+      },
+      "difference": "The caption separator reads \"v.\" in the Eastern form and \"vs\" in the Western form. The case-number note reads \"Clerk of Court\" in the Eastern form and \"clerk of court\" in the Western form."
+    },
+    {
+      "part": "A. Parties, item 1 (plaintiff)",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          6
+        ],
+        "printed": [
+          {
+            "page": 6,
+            "text": "PARTIES"
+          },
+          {
+            "page": 6,
+            "text": "Plaintiff is a citizen of"
+          },
+          {
+            "page": 6,
+            "text": "(State)"
+          },
+          {
+            "page": 6,
+            "text": "and resides at"
+          },
+          {
+            "page": 6,
+            "text": "(Address)"
+          },
+          {
+            "page": 6,
+            "text": "(If more than one plaintiff is filing, use another piece of paper.)"
+          }
+        ],
+        "blanks": [
+          "one blank labelled (State)",
+          "one line labelled (Address)"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          14
+        ],
+        "printed": [
+          {
+            "page": 14,
+            "text": "PARTIES"
+          },
+          {
+            "page": 14,
+            "text": "Plaintiff is a citizen of"
+          },
+          {
+            "page": 14,
+            "text": "(State)"
+          },
+          {
+            "page": 14,
+            "text": "and resides at"
+          },
+          {
+            "page": 14,
+            "text": "(Address)"
+          },
+          {
+            "page": 14,
+            "text": "(If more than one plaintiff is filing, use another piece of paper)."
+          }
+        ],
+        "blanks": [
+          "one blank labelled (State)",
+          "one line labelled (Address)"
+        ]
+      },
+      "difference": "The same words. Only the punctuation that closes the last note differs."
+    },
+    {
+      "part": "A. Parties, item 2 (defendant)",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          6,
+          7
+        ],
+        "printed": [
+          {
+            "page": 6,
+            "text": "Defendant"
+          },
+          {
+            "page": 6,
+            "text": "(Name)"
+          },
+          {
+            "page": 7,
+            "text": "is (if a person or private corporation) a citizen of"
+          },
+          {
+            "page": 7,
+            "text": "(State, if known)"
+          },
+          {
+            "page": 7,
+            "text": "and (if a person) resides at"
+          },
+          {
+            "page": 7,
+            "text": "(Address, if known)"
+          },
+          {
+            "page": 7,
+            "text": "and (if the defendant harmed you while doing the defendant's job)"
+          },
+          {
+            "page": 7,
+            "text": "worked for"
+          },
+          {
+            "page": 7,
+            "text": "(Employer's name and address, if known)"
+          },
+          {
+            "page": 7,
+            "text": "(If you need to list more defendants, use another piece of paper.)"
+          }
+        ],
+        "blanks": [
+          "one blank labelled (Name)",
+          "one blank labelled (State, if known)",
+          "one blank labelled (Address, if known)",
+          "one blank labelled (Employer's name and address, if known)"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          15
+        ],
+        "printed": [
+          {
+            "page": 15,
+            "text": "Defendant"
+          },
+          {
+            "page": 15,
+            "text": "(Name)"
+          },
+          {
+            "page": 15,
+            "text": "is (if a person or private corporation) a citizen of"
+          },
+          {
+            "page": 15,
+            "text": "(State, if known)"
+          },
+          {
+            "page": 15,
+            "text": "and (if a person) resides at"
+          },
+          {
+            "page": 15,
+            "text": "(Address, if known)"
+          },
+          {
+            "page": 15,
+            "text": "and (if the defendant harmed you while doing the defendant's job)"
+          },
+          {
+            "page": 15,
+            "text": "worked for"
+          },
+          {
+            "page": 15,
+            "text": "(Employer's name and address, if known)"
+          },
+          {
+            "page": 15,
+            "text": "(If you need to list more defendants, use another piece of paper.)"
+          }
+        ],
+        "blanks": [
+          "one blank labelled (Name)",
+          "one blank labelled (State, if known)",
+          "one blank labelled (Address, if known)",
+          "one blank labelled (Employer's name and address, if known)"
+        ]
+      },
+      "difference": "The same words, with blanks for one defendant on each form. The Eastern item starts at the foot of p. 6 and continues on p. 7. The Western item is on one page."
+    },
+    {
+      "part": "B. Statement of claim",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          7,
+          8
+        ],
+        "printed": [
+          {
+            "page": 7,
+            "text": "STATEMENT OF CLAIM"
+          },
+          {
+            "page": 7,
+            "text": "On the space provided on the following pages, tell:"
+          },
+          {
+            "page": 7,
+            "text": "Who violated your rights;"
+          },
+          {
+            "page": 7,
+            "text": "What each defendant did;"
+          },
+          {
+            "page": 7,
+            "text": "When they did it;"
+          },
+          {
+            "page": 7,
+            "text": "Where it happened; and"
+          },
+          {
+            "page": 7,
+            "text": "Why they did it, if you know."
+          }
+        ],
+        "blanks": [
+          "10 ruled lines on p. 7",
+          "20 ruled lines on p. 8"
+        ],
+        "ruled_lines": 30
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          15,
+          16
+        ],
+        "printed": [
+          {
+            "page": 15,
+            "text": "STATEMENT OF CLAIM"
+          },
+          {
+            "page": 15,
+            "text": "On the space provided on the following pages, tell:"
+          },
+          {
+            "page": 15,
+            "text": "Who violated your rights;"
+          },
+          {
+            "page": 15,
+            "text": "What each defendant did;"
+          },
+          {
+            "page": 15,
+            "text": "When they did it;"
+          },
+          {
+            "page": 15,
+            "text": "Where it happened; and"
+          },
+          {
+            "page": 15,
+            "text": "Why they did it, if you know."
+          }
+        ],
+        "blanks": [
+          "9 ruled lines on p. 15",
+          "20 ruled lines on p. 16"
+        ],
+        "ruled_lines": 29
+      },
+      "difference": "The same words. The Eastern form has 30 ruled lines for the statement and the Western has 29."
+    },
+    {
+      "part": "C. Jurisdiction",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          9
+        ],
+        "printed": [
+          {
+            "page": 9,
+            "text": "JURISDICTION"
+          },
+          {
+            "page": 9,
+            "text": "I am suing for a violation of federal law under 28 U.S.C. \u00a7 1331."
+          },
+          {
+            "page": 9,
+            "text": "OR"
+          },
+          {
+            "page": 9,
+            "text": "I am suing under state law. The state citizenship of the plaintiff(s) is (are) different from the state citizenship of every defendant, and the amount of money at stake in this case (not counting interest and costs) is"
+          }
+        ],
+        "blanks": [
+          "one box before each of the two statements",
+          "one blank after a dollar sign"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          17
+        ],
+        "printed": [
+          {
+            "page": 17,
+            "text": "JURISDICTION"
+          },
+          {
+            "page": 17,
+            "text": "I am suing for a violation of federal law under 28 U.S.C. \u00a7 1331."
+          },
+          {
+            "page": 17,
+            "text": "OR"
+          },
+          {
+            "page": 17,
+            "text": "I am suing under state law. The state citizenship of the plaintiff(s) is (are) different from the state citizenship of every defendant, and the amount of money at stake in this case (not counting interest and costs) is"
+          }
+        ],
+        "blanks": [
+          "one box before each of the two statements",
+          "one blank after a dollar sign"
+        ]
+      },
+      "difference": "The same words on both forms."
+    },
+    {
+      "part": "D. Relief wanted",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          9
+        ],
+        "printed": [
+          {
+            "page": 9,
+            "text": "RELIEF WANTED"
+          },
+          {
+            "page": 9,
+            "text": "Describe what you want the Court to do if you win your lawsuit. Examples may include an award of money or an order telling defendants to do something or to stop doing something."
+          }
+        ],
+        "blanks": [
+          "12 ruled lines"
+        ],
+        "ruled_lines": 12
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          17
+        ],
+        "printed": [
+          {
+            "page": 17,
+            "text": "RELIEF WANTED"
+          },
+          {
+            "page": 17,
+            "text": "Describe what you want the court to do if you win your lawsuit. Examples may include an award of money or an order telling defendants to do something or stop doing something."
+          }
+        ],
+        "blanks": [
+          "10 ruled lines"
+        ],
+        "ruled_lines": 10
+      },
+      "difference": "The first relief sentence prints \"Court\" in the Eastern form and \"court\" in the Western form. The second sentence ends \"or to stop doing something\" in the Eastern form and \"or stop doing something\" in the Western form. The Eastern form has 12 ruled lines and the Western has 10."
+    },
+    {
+      "part": "E. Jury demand",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          10
+        ],
+        "printed": [
+          {
+            "page": 10,
+            "text": "JURY DEMAND"
+          },
+          {
+            "page": 10,
+            "text": "I want a jury to hear my case."
+          },
+          {
+            "page": 10,
+            "text": "- YES"
+          },
+          {
+            "page": 10,
+            "text": "- NO"
+          }
+        ],
+        "blanks": [
+          "one box before YES",
+          "one box before NO"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          18
+        ],
+        "printed": [
+          {
+            "page": 18,
+            "text": "JURY DEMAND"
+          },
+          {
+            "page": 18,
+            "text": "Jury Demand - I want a jury to hear my case"
+          },
+          {
+            "page": 18,
+            "text": "OR"
+          },
+          {
+            "page": 18,
+            "text": "Court Trial - I want a judge to hear my case"
+          }
+        ],
+        "blanks": [
+          "one box before each of the two statements"
+        ],
+        "absent": {
+          "phrase": "yes",
+          "pages_searched": [
+            18
+          ],
+          "note": "No \"yes\" appears in the p. 18 text layer, ignoring letter case."
+        }
+      },
+      "difference": "The Eastern form prints one statement with a YES box and a NO box. The Western form prints two statements joined by OR, each with its own box. The Western guide on p. 8 says to check \"Yes\". The Western form on p. 18 labels its two choices \"Jury Demand\" and \"Court Trial\"."
+    },
+    {
+      "part": "Declaration above the signature",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          10
+        ],
+        "printed": [
+          {
+            "page": 10,
+            "text": "I declare under penalty of perjury that the foregoing is true and correct."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [],
+        "printed": [],
+        "blanks": [],
+        "absent": {
+          "phrase": "perjury",
+          "pages_searched": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "note": "The five Western complaint pages show no perjury declaration on individual renderings. Their text layers contain no occurrence of the search word. The separate fee request labels its signature line with perjury wording on p. 22."
+        }
+      },
+      "difference": "The Eastern complaint form prints this sentence between the jury section and the date line. The Western complaint form prints no such sentence."
+    },
+    {
+      "part": "Date line",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          10
+        ],
+        "printed": [
+          {
+            "page": 10,
+            "text": "Complaint signed this"
+          },
+          {
+            "page": 10,
+            "text": "day of"
+          },
+          {
+            "page": 10,
+            "text": "20"
+          }
+        ],
+        "blanks": [
+          "one blank before \"day of\"",
+          "one blank after \"day of\"",
+          "one blank after \"20\""
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          18
+        ],
+        "printed": [
+          {
+            "page": 18,
+            "text": "Dated this"
+          },
+          {
+            "page": 18,
+            "text": "day of"
+          },
+          {
+            "page": 18,
+            "text": "20"
+          }
+        ],
+        "blanks": [
+          "one blank before \"day of\"",
+          "one blank after \"day of\"",
+          "one blank after \"20\""
+        ]
+      },
+      "difference": "The Eastern line begins \"Complaint signed this\" and the Western \"Dated this\"."
+    },
+    {
+      "part": "Signature and contact details",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          10
+        ],
+        "printed": [
+          {
+            "page": 10,
+            "text": "Respectfully Submitted,"
+          },
+          {
+            "page": 10,
+            "text": "Signature of Plaintiff"
+          },
+          {
+            "page": 10,
+            "text": "Plaintiff's Telephone Number"
+          },
+          {
+            "page": 10,
+            "text": "Plaintiff's Email Address"
+          },
+          {
+            "page": 10,
+            "text": "(Mailing Address of Plaintiff)"
+          },
+          {
+            "page": 10,
+            "text": "(If more than one plaintiff, use another piece of paper.)"
+          }
+        ],
+        "blanks": [
+          "one line above each of the signature, telephone and email labels",
+          "two lines above the mailing address label"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          18
+        ],
+        "printed": [
+          {
+            "page": 18,
+            "text": "Respectfully Submitted,"
+          },
+          {
+            "page": 18,
+            "text": "Signature of Plaintiff"
+          },
+          {
+            "page": 18,
+            "text": "Plaintiff's Telephone Number"
+          },
+          {
+            "page": 18,
+            "text": "Plaintiff's Email Address"
+          },
+          {
+            "page": 18,
+            "text": "(Mailing Address of Plaintiff)"
+          },
+          {
+            "page": 18,
+            "text": "(If more than one plaintiff, use another piece of paper)."
+          }
+        ],
+        "blanks": [
+          "one line above each of the signature, telephone and email labels",
+          "two lines above the mailing address label"
+        ]
+      },
+      "difference": "The signature and contact labels match. The period in the note about additional plaintiffs is inside the closing parenthesis in the Eastern form and outside it in the Western form. On Western p. 18 PyMuPDF displays a small SIGN tag with the signature widget; the line remains when the page is rendered without annotations."
+    },
+    {
+      "part": "Fee choice at the foot of the form",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          10
+        ],
+        "printed": [
+          {
+            "page": 10,
+            "text": "REQUEST TO PROCEED IN DISTRICT COURT WITHOUT PREPAYING THE FILING FEE"
+          },
+          {
+            "page": 10,
+            "text": "I DO request that I be allowed to file this complaint without paying the filing fee. I have completed a Request to Proceed in District Court without Prepaying the Filing Fee form and have attached it to the complaint."
+          },
+          {
+            "page": 10,
+            "text": "I DO NOT request that I be allowed to file this complaint without prepaying the filing fee under 28 U.S.C. \u00a7 1915, and I have included the full filing fee with this complaint."
+          }
+        ],
+        "blanks": [
+          "one box before each of the two statements"
+        ]
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          18
+        ],
+        "printed": [
+          {
+            "page": 18,
+            "text": "REQUEST TO PROCEED IN DISTRICT COURT WITHOUT PREPAYING THE FILING FEE"
+          },
+          {
+            "page": 18,
+            "text": "I DO request that I be allowed to file this complaint without paying the filing fee. I have completed a request to proceed in the district court without prepaying the fee and attached it to the complaint."
+          },
+          {
+            "page": 18,
+            "text": "I DO NOT request that I be allowed to file this complaint without prepaying the filing fee under 28 U.S.C. \u00a7 1915, and I have included the full filing fee with this complaint."
+          }
+        ],
+        "blanks": [
+          "one box before each of the two statements"
+        ]
+      },
+      "difference": "The first statement names the attached request in different words. The second statement is the same on both forms."
+    }
+  ],
+  "form_fields": {
+    "tool": "PyMuPDF 1.27.2.3",
+    "note": "These counts are per-page widget annotations on the five complaint pages. Each visible radio choice or check box counts once. The six Eastern radio widgets belong to three parent fields. There are 66 distinct underlying fields in the Eastern form and 68 in the Western form. No field was filled in or tested in a PDF reader.",
+    "eastern": {
+      "source_id": "S-71",
+      "by_page": [
+        {
+          "page": 6,
+          "text": 10,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 7,
+          "text": 13,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 8,
+          "text": 20,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 9,
+          "text": 13,
+          "choice": 2,
+          "signature": 0
+        },
+        {
+          "page": 10,
+          "text": 7,
+          "choice": 4,
+          "signature": 0
+        }
+      ],
+      "total": 69
+    },
+    "western": {
+      "source_id": "S-72",
+      "by_page": [
+        {
+          "page": 14,
+          "text": 10,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 15,
+          "text": 13,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 16,
+          "text": 20,
+          "choice": 0,
+          "signature": 0
+        },
+        {
+          "page": 17,
+          "text": 11,
+          "choice": 2,
+          "signature": 0
+        },
+        {
+          "page": 18,
+          "text": 7,
+          "choice": 4,
+          "signature": 1
+        }
+      ],
+      "total": 68
+    },
+    "observations": [
+      {
+        "about": "Choice fields",
+        "eastern": "Radio buttons. The two jurisdiction boxes share the name Group5, the two jury boxes Group6 and the two fee boxes Group10.",
+        "western": "Check boxes, each with its own name: Jurisdiction1 and Jurisdiction2, Jury Demand and Court Trial, Request IFP and Pay Fee."
+      },
+      {
+        "about": "Signature line",
+        "eastern": "No field is listed on the signature line of p. 10.",
+        "western": "One signature field, named Signature of Plaintiff, is listed on p. 18."
+      },
+      {
+        "about": "Case number line",
+        "eastern": "One text field, named Case Number, is listed on p. 6.",
+        "western": "No field is listed on the case number line of p. 14."
+      },
+      {
+        "about": "Field names",
+        "eastern": "Some names do not describe the blank the field sits on. By position, the field named \"and resides at\" is on the blank labelled (State) on p. 6, and the field named \"Day\" is on the blank after \"day of\" on p. 10. A field's name in this file is not evidence of what its blank asks.",
+        "western": "On p. 14 the blank after FOR THE carries the internal name \"IN THE UNITED STATES DISTRICT COURT\". The PDF also contains names such as Plaintiff State, Dollar Amount and Month. A field name alone does not establish which printed blank it occupies."
+      }
+    ]
+  },
+  "guide_parts": [
+    {
+      "topic": "Introduction",
+      "eastern": [
+        {
+          "page": 1,
+          "text": "Introduction"
+        }
+      ],
+      "western": [
+        {
+          "page": 5,
+          "text": "Introduction"
+        }
+      ]
+    },
+    {
+      "topic": "A. Caption and parties",
+      "eastern": [
+        {
+          "page": 2,
+          "text": "Caption and parties."
+        }
+      ],
+      "western": [
+        {
+          "page": 6,
+          "text": "Caption and parties."
+        }
+      ]
+    },
+    {
+      "topic": "B. Statement of claim",
+      "eastern": [
+        {
+          "page": 2,
+          "text": "Statement of Claim."
+        },
+        {
+          "page": 3,
+          "text": "Who violated your rights."
+        }
+      ],
+      "western": [
+        {
+          "page": 6,
+          "text": "Statement of Claim."
+        },
+        {
+          "page": 6,
+          "text": "Who violated your rights."
+        },
+        {
+          "page": 7,
+          "text": "Explain the \"who,\""
+        }
+      ]
+    },
+    {
+      "topic": "C. Jurisdiction",
+      "eastern": [
+        {
+          "page": 3,
+          "text": "Why your case belongs in federal court (\"Jurisdiction\")."
+        },
+        {
+          "page": 4,
+          "text": "This box refers to a federal statute,"
+        }
+      ],
+      "western": [
+        {
+          "page": 7,
+          "text": "Why your case belongs in federal court (\"Jurisdiction\")."
+        },
+        {
+          "page": 7,
+          "text": "This box refers to a federal statute,"
+        }
+      ]
+    },
+    {
+      "topic": "D. Relief wanted",
+      "eastern": [
+        {
+          "page": 4,
+          "text": "Relief Wanted."
+        }
+      ],
+      "western": [
+        {
+          "page": 8,
+          "text": "Relief Wanted."
+        }
+      ]
+    },
+    {
+      "topic": "E. Jury demand",
+      "eastern": [
+        {
+          "page": 4,
+          "text": "Jury Demand."
+        }
+      ],
+      "western": [
+        {
+          "page": 8,
+          "text": "Jury Demand."
+        }
+      ]
+    },
+    {
+      "topic": "What not to put in the complaint",
+      "eastern": [
+        {
+          "page": 4,
+          "text": "What NOT to put in your complaint"
+        },
+        {
+          "page": 5,
+          "text": "the same situation that resulted in the alleged violation of your rights."
+        }
+      ],
+      "western": [
+        {
+          "page": 8,
+          "text": "What NOT to put in your complaint"
+        }
+      ]
+    },
+    {
+      "topic": "Note to employment-discrimination plaintiffs",
+      "eastern": [
+        {
+          "page": 2,
+          "text": "Note to employment-discrimination plaintiffs:"
+        }
+      ],
+      "western": [
+        {
+          "page": 8,
+          "text": "Note to employment-discrimination plaintiffs:"
+        }
+      ]
+    },
+    {
+      "topic": "Filing the complaint",
+      "eastern": [
+        {
+          "page": 5,
+          "text": "Filing Your Complaint"
+        }
+      ],
+      "western": [
+        {
+          "page": 9,
+          "text": "Filing Your Complaint"
+        }
+      ]
+    }
+  ],
+  "guide_differences": [
+    {
+      "topic": "Title",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          1
+        ],
+        "printed": [
+          {
+            "page": 1,
+            "text": "Guide to Filing Non-Prisoner Complaints Without a Lawyer in The United States District Court for the Eastern District of Wisconsin"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "Guide to Filing Non-Prisoner Complaints Without a Lawyer In Federal District Court"
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Eastern title names its district. The Western title says Federal District Court. The titles also differ in the capitalization of in/In."
+    },
+    {
+      "topic": "Welcome line",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          1
+        ],
+        "printed": [
+          {
+            "page": 1,
+            "text": "Welcome to the federal district court."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "Welcome to the federal district courts."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "Singular in the Eastern guide, plural in the Western."
+    },
+    {
+      "topic": "What the guide says comes with it",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          1
+        ],
+        "printed": [
+          {
+            "page": 1,
+            "text": "The Guide comes with three attached documents:"
+          },
+          {
+            "page": 1,
+            "text": "a blank complaint form;"
+          },
+          {
+            "page": 1,
+            "text": "an optional blank application to proceed in court without prepaying the filing fee; and"
+          },
+          {
+            "page": 1,
+            "text": "examples of statements of a claim"
+          },
+          {
+            "page": 1,
+            "text": "In addition, the examples of statements of a claim may help you write your own claim."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          5,
+          6,
+          7
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "The Guide comes with two attachments:"
+          },
+          {
+            "page": 5,
+            "text": "Attachment 1 is a blank form for your complaint and an optional blank application to proceed in court without prepaying the filing fee."
+          },
+          {
+            "page": 5,
+            "text": "Attachment 2 contains examples of claims."
+          },
+          {
+            "page": 6,
+            "text": "that you see in the form complaint in Attachment 1."
+          },
+          {
+            "page": 7,
+            "text": "examples of statements of a claim in Attachment 2."
+          },
+          {
+            "page": 5,
+            "text": "These illustrations may help you write your own claim."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "Three listed documents against two numbered attachments. The Eastern file also holds a registration and consent for electronic notices (pp. 15 to 16) that is not among the three listed on p. 1. Later Western sentences add \"in Attachment 1\" (p. 6) and \"in Attachment 2\" (p. 7) where the Eastern guide does not. The Eastern introduction calls the examples statements of a claim. The Western introduction calls them illustrations."
+    },
+    {
+      "topic": "Where the employment note sits",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          2
+        ],
+        "printed": [
+          {
+            "page": 2,
+            "text": "Note to employment-discrimination plaintiffs:"
+          },
+          {
+            "page": 2,
+            "text": "If you do not do this, the defendants may ask the Court to dismiss your case, and the Court may do so."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          8
+        ],
+        "printed": [
+          {
+            "page": 8,
+            "text": "Note to employment-discrimination plaintiffs:"
+          },
+          {
+            "page": 8,
+            "text": "If you do not do this, the defendants may ask the court to dismiss your case and the court may do so."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The note precedes the contents section in the Eastern guide and follows the list of what not to include in the Western. Its closing sentence refers back to the paragraph's discussion of asking an agency to address the claims. The Eastern closing sentence has a comma before and the Court may do so. The Western has no comma there."
+    },
+    {
+      "topic": "Statement of claim, two phrases",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          3
+        ],
+        "printed": [
+          {
+            "page": 3,
+            "text": "quickly and move on to the next step of your case."
+          },
+          {
+            "page": 3,
+            "text": "so long as it is legible."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          7
+        ],
+        "printed": [
+          {
+            "page": 7,
+            "text": "quickly and move onto the next step of your case."
+          },
+          {
+            "page": 7,
+            "text": "so long as it's readable."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Eastern guide prints on to and it is legible. The Western prints onto and it's readable."
+    },
+    {
+      "topic": "Jurisdiction, lead-in",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          3
+        ],
+        "printed": [
+          {
+            "page": 3,
+            "text": "There are two main possibilities:"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          7
+        ],
+        "printed": [
+          {
+            "page": 7,
+            "text": "There are two main possibilities."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "A colon against a full stop."
+    },
+    {
+      "topic": "Jury demand",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          4
+        ],
+        "printed": [
+          {
+            "page": 4,
+            "text": "If you want to have your case decided by a jury, check \"Yes\" in the box provided."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          8
+        ],
+        "printed": [
+          {
+            "page": 8,
+            "text": "If you want to have your case decided by a jury, check \"Yes\" in the box provided. If you want the judge to decide it, check the other box."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Western guide adds a second sentence. Compare each guide with its own form under complaint_form, part E."
+    },
+    {
+      "topic": "What not to put in the complaint",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          4
+        ],
+        "printed": [
+          {
+            "page": 4,
+            "text": "What NOT to put in your complaint:"
+          },
+          {
+            "page": 4,
+            "text": "DO NOT include lengthy quotations from statutes, laws, regulations, or cases."
+          },
+          {
+            "page": 4,
+            "text": "DO NOT include unrelated claims against different defendants."
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          8
+        ],
+        "printed": [
+          {
+            "page": 8,
+            "text": "What NOT to put in your complaint"
+          },
+          {
+            "page": 8,
+            "text": "DO NOT include in your complaint lengthy quotations from statutes, laws, regulations, or cases."
+          },
+          {
+            "page": 8,
+            "text": "DO NOT include in your complaint unrelated claims against different defendants."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Western guide adds \"in your complaint\" twice and its heading has no colon."
+    },
+    {
+      "topic": "Paragraph on documents created with AI tools",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "documents created with the assistance of artificial intelligence (AI) tools"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [],
+        "printed": [],
+        "blanks": [],
+        "absent": {
+          "phrase": "artificial intelligence",
+          "pages_searched": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "note": "The phrase is in the text layer of none of the 24 pages of this saved file. That shows nothing about other Western District materials or orders."
+        }
+      },
+      "difference": "The Eastern guide has a three-sentence paragraph on PDF p. 5 about AI tools, the filer's responsibility for accuracy and possible sanctions. The quoted words locate the paragraph. The Western comparison concerns this saved package only."
+    },
+    {
+      "topic": "Paying the fee",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "Your check or money order should be made payable to the \"Clerk of Court.\""
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          9
+        ],
+        "printed": [
+          {
+            "page": 9,
+            "text": "You should call the clerk's office to find out the current fee."
+          },
+          {
+            "page": 9,
+            "text": "Send a check or money order in this amount, payable to \"The Clerk of the U.S. District Court.\""
+          },
+          {
+            "page": 9,
+            "text": "(The phone numbers and addresses for the clerks' offices are listed below.)"
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Eastern guide gives a fee breakdown and a sentence on timing of payment. The Western guide refers the reader to the clerk for the current fee and points to the contact list below. The payee wording differs. The following paragraphs on the same pages discuss asking to file without prepayment. The saved guides do not establish a current fee amount."
+    },
+    {
+      "topic": "Asking to file without prepaying",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "If you cannot afford the fee, you may ask the Court for permission to file your complaint without prepaying the filing fee."
+          },
+          {
+            "page": 5,
+            "text": "Request to Proceed in District Court without Prepaying the Filing Fee.\""
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          9
+        ],
+        "printed": [
+          {
+            "page": 9,
+            "text": "If you cannot afford the fee, you may ask the court for permission to file without prepaying the full fee."
+          },
+          {
+            "page": 9,
+            "text": "Use the form \"Request to Proceed in District Court without Prepaying the Filing Fee\" that is part of Attachment 1."
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "Both passages begin with a condition about ability to afford the fee. The Eastern text says file your complaint and the filing fee. The Western text says file and the full fee. The Eastern form name includes Non-Prisoner. The Western guide points to Attachment 1."
+    },
+    {
+      "topic": "Where to mail",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          5
+        ],
+        "printed": [
+          {
+            "page": 5,
+            "text": "Clerk of Court, United States District Court for the Eastern District of Wisconsin,"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "printed": [
+          {
+            "page": 9,
+            "text": "\"Clerk of the U.S. District Court\" at the appropriate address listed below. Consult the attached map for help."
+          },
+          {
+            "page": 9,
+            "text": "Northern District of Illinois"
+          },
+          {
+            "page": 9,
+            "text": "Central District of Illinois"
+          },
+          {
+            "page": 10,
+            "text": "Southern District of Illinois"
+          },
+          {
+            "page": 10,
+            "text": "Northern District of Indiana"
+          },
+          {
+            "page": 10,
+            "text": "Southern District of Indiana"
+          },
+          {
+            "page": 10,
+            "text": "Eastern District of Wisconsin"
+          },
+          {
+            "page": 10,
+            "text": "Western District of Wisconsin"
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Eastern guide gives one mailing address on PDF p. 5. The Western guide directs the reader to its list and maps. It lists addresses and telephone numbers under seven district headings on PDF pp. 9 to 10. The maps on PDF pp. 11 to 13 are labelled Illinois, Indiana and Wisconsin. These are mailing and geographic locators. No address or telephone number is reproduced here."
+    }
+  ],
+  "guide_comparison": "The text comparison covers S-71 PDF pp. 1 to 5 and S-72 PDF pp. 5 to 9 through the sentence before the directory headings. It removes guide footers, normalizes typography and whitespace, and compares punctuation-delimited text segments with and without letter case. The rows group differences by topic. They are not a transcript or a comparison of graphics, emphasis or layout. Case differences include Court/court, Clerk/clerk, this Guide/this guide and in/In in the titles.",
+  "fee_request_points": [
+    {
+      "point": "Court name",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          11
+        ],
+        "printed": [
+          {
+            "page": 11,
+            "text": "UNITED STATES DISTRICT COURT"
+          },
+          {
+            "page": 11,
+            "text": "EASTERN DISTRICT OF WISCONSIN"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          19
+        ],
+        "printed": [
+          {
+            "page": 19,
+            "text": "UNITED STATES DISTRICT COURT"
+          },
+          {
+            "page": 19,
+            "text": "FOR THE"
+          },
+          {
+            "page": 19,
+            "text": "DISTRICT OF"
+          }
+        ],
+        "blanks": [
+          "one blank after FOR THE",
+          "one blank after DISTRICT OF"
+        ]
+      },
+      "difference": "Printed on the Eastern request. Two blanks on the Western."
+    },
+    {
+      "point": "Dependents table",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          11
+        ],
+        "printed": [
+          {
+            "page": 11,
+            "text": "Relationship to You"
+          },
+          {
+            "page": 11,
+            "text": "Age"
+          }
+        ],
+        "blanks": [],
+        "absent": {
+          "phrase": "Name or initials",
+          "pages_searched": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "note": "The three printed column headings concern relationship, age and the amount of support provided per month."
+        }
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          19
+        ],
+        "printed": [
+          {
+            "page": 19,
+            "text": "Name or initials (for"
+          },
+          {
+            "page": 19,
+            "text": "minor children only)"
+          },
+          {
+            "page": 19,
+            "text": "Relationship to You"
+          }
+        ],
+        "blanks": []
+      },
+      "difference": "The Western table has a first column headed \"Name or initials (for minor children only)\". The Eastern table has no name column."
+    },
+    {
+      "point": "Household expenses",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          12
+        ],
+        "printed": [
+          {
+            "page": 12,
+            "text": "Other household expenses"
+          },
+          {
+            "page": 12,
+            "text": "(e.g., groceries, clothing, medical costs, utilities, cell phone, internet, etc.)"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          20
+        ],
+        "printed": [
+          {
+            "page": 20,
+            "text": "(When calculating household expenses, you may include groceries, clothing, medical costs, utilities that are not included in your rental payments, transportation, and insurance.)"
+          }
+        ],
+        "blanks": [],
+        "absent": {
+          "phrase": "Other household expenses",
+          "pages_searched": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "note": "The Western request has no line with this label."
+        }
+      },
+      "difference": "The Eastern request has an amount line labelled Other household expenses. The Western request puts examples in a sentence under Expenses and has no amount line with that label. Both forms also provide space for other monthly expenses on the next page."
+    },
+    {
+      "point": "Declaration and signature",
+      "eastern": {
+        "source_id": "S-71",
+        "pages": [
+          14
+        ],
+        "printed": [
+          {
+            "page": 14,
+            "text": "declare that I am the plaintiff bringing this complaint."
+          },
+          {
+            "page": 14,
+            "text": "I declare under penalty of perjury that the foregoing is true and correct."
+          },
+          {
+            "page": 14,
+            "text": "Date"
+          },
+          {
+            "page": 14,
+            "text": "Signature"
+          }
+        ],
+        "blanks": []
+      },
+      "western": {
+        "source_id": "S-72",
+        "pages": [
+          22
+        ],
+        "printed": [
+          {
+            "page": 22,
+            "text": "declare that I am the plaintiff bringing this complaint."
+          },
+          {
+            "page": 22,
+            "text": "Signature - Signed Under Penalty of Perjury"
+          },
+          {
+            "page": 22,
+            "text": "Date"
+          }
+        ],
+        "blanks": [],
+        "absent": {
+          "phrase": "I declare under penalty of perjury",
+          "pages_searched": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "note": "The Western request puts the words on the signature label, not in a sentence."
+        }
+      },
+      "difference": "The Eastern request ends its declaration with a perjury sentence. The Western request labels the signature line Signature - Signed Under Penalty of Perjury. On Western PDF p. 22, a separate SIGN tag appears above the line when the signature widget is rendered. It disappears when annotations are hidden."
+    }
+  ],
+  "fee_request_note": "The two fee requests are compared at these four points only. They are not inventoried field by field.",
+  "related_records_not_compared": [
+    {
+      "source_id": "S-151",
+      "issuer": "E.D. Wis.",
+      "read_extent": "date_only",
+      "note": "Separately listed Eastern guide, five pages. Its contents were not compared with S-71 PDF pp. 1 to 5 for this inventory."
+    },
+    {
+      "source_id": "S-148",
+      "issuer": "E.D. Wis.",
+      "read_extent": "date_only",
+      "note": "The Eastern amended complaint form. Not compared with S-71 pp. 6 to 10."
+    },
+    {
+      "source_id": "S-154",
+      "issuer": "E.D. Wis.",
+      "read_extent": "date_only",
+      "note": "Separately listed Eastern fee request, four pages. Its contents were not compared with S-71 PDF pp. 11 to 14 for this inventory."
+    },
+    {
+      "source_id": "S-76",
+      "issuer": "E.D. Wis.",
+      "read_extent": "keyword",
+      "note": "Separately listed Eastern registration and consent PDF, two pages. Its contents were not compared with S-71 PDF pp. 15 to 16 for this inventory."
+    },
+    {
+      "source_id": "S-51",
+      "issuer": "W.D. Wis.",
+      "read_extent": "full",
+      "note": "Separately listed four-page Western notice and checklist. S-72's notice covers PDF pp. 1 to 3, followed by the checklist on p. 4. The PR 20 reviewer found the same notice headings and a wording difference on p. 3. S-51 is not substituted for the S-72 pages here."
+    },
+    {
+      "source_id": "S-130",
+      "issuer": "W.D. Wis.",
+      "read_extent": "not_read",
+      "note": "Separately listed Western fee application. The register counts one fallback PDF page and records a later display of three XFA form pages. The fee request in S-72 occupies PDF pp. 19 to 22. Their contents were not compared for this inventory."
+    },
+    {
+      "source_id": "S-127",
+      "issuer": "W.D. Wis.",
+      "read_extent": "not_read",
+      "note": "A Western form on new case party information. Not part of S-72."
+    },
+    {
+      "source_id": "S-37",
+      "issuer": "E.D. Wis.",
+      "read_extent": "full",
+      "note": "The Eastern electronic-notice consent web form. S-76 is a separate PDF. Neither is compared with S-71 PDF pp. 15 to 16 here."
+    },
+    {
+      "source_id": "S-52",
+      "issuer": "U.S. Courts",
+      "read_extent": "full",
+      "note": "The national form page for Pro Se 1, Complaint for a Civil Case. This is a page-level lead. No national form is compared with either district package here."
+    }
+  ],
+  "not_established": [
+    "Whether either file is what its court's site serves today. Both were retrieved on 2026-11-14.",
+    "What either court requires. A printed prompt, box, label or example is recorded as printed.",
+    "Which court or which form fits any person's matter.",
+    "How any form field behaves in a PDF reader.",
+    "Any fee amount, court address or telephone number.",
+    "The county names on the maps and which callout points to which phrase on the example pages.",
+    "Whether the separately listed files match the package pages. This inventory reports no new comparison of those files."
+  ]
+}

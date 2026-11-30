@@ -1,0 +1,1 @@
+I can't determine whether you have standing in your case. This draft has no general standing explanation available yet. If you want to keep a factual note about the expense you mentioned, I can use your own words.

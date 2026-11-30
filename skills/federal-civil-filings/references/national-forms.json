@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "note": "Copied from this project's source register so the skill works when installed alone. Each title, address, saved day and printed date is the register's record of a page saved from the federal courts' national website, www.uscourts.gov. Each form number is the one the register's note records for that page. A repository test compares every value here with the register.",
+  "index": {
+    "title": "Forms",
+    "url": "https://www.uscourts.gov/forms-rules/forms",
+    "source_id": "S-14",
+    "fetched_utc": "2026-11-14",
+    "date_printed": null
+  },
+  "forms": [
+    {
+      "title": "Complaint for a Civil Case",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-a-civil-case",
+      "source_id": "S-52",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 1"
+    },
+    {
+      "title": "Defendant's Answer to the Complaint",
+      "url": "https://www.uscourts.gov/forms-rules/forms/defendants-answer-complaint",
+      "source_id": "S-63",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 3"
+    },
+    {
+      "title": "Complaint and Request for Injunction",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-and-request-injunction",
+      "source_id": "S-82",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 2"
+    },
+    {
+      "title": "Complaint for a Civil Case Alleging Breach of Contract",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-a-civil-case-alleging-breach-contract",
+      "source_id": "S-83",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 4"
+    },
+    {
+      "title": "Complaint for a Civil Case Alleging Negligence",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-a-civil-case-alleging-negligence",
+      "source_id": "S-84",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 5"
+    },
+    {
+      "title": "Complaint for a Civil Case Alleging that the Defendant Owes the Plaintiff a Sum of Money",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-a-civil-case-alleging-defendant-owes-plaintiff-a-sum-money",
+      "source_id": "S-85",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 6"
+    },
+    {
+      "title": "Complaint for Employment Discrimination",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-employment-discrimination",
+      "source_id": "S-86",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 7"
+    },
+    {
+      "title": "Complaint for Violations of Fair Labor Standards",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-violations-fair-labor-standards",
+      "source_id": "S-87",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 8"
+    },
+    {
+      "title": "Complaint for Specific Performance or Damages Based on a Contract to Convey Real Property",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-specific-performance-or-damages-based-a-contract-convey-real-property",
+      "source_id": "S-88",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 9"
+    },
+    {
+      "title": "Complaint for the Conversion of Property",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-conversion-property",
+      "source_id": "S-89",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 10"
+    },
+    {
+      "title": "Third Party Complaint",
+      "url": "https://www.uscourts.gov/forms-rules/forms/third-party-complaint",
+      "source_id": "S-90",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 11"
+    },
+    {
+      "title": "Complaint for Interpleader and Declaratory Relief",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-interpleader-and-declaratory-relief",
+      "source_id": "S-91",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 12"
+    },
+    {
+      "title": "Complaint for Review of Social Security Decision",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-review-social-security-decision",
+      "source_id": "S-92",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 13"
+    },
+    {
+      "title": "Complaint for Violation of Civil Rights (Prisoner)",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-violation-civil-rights-prisoner",
+      "source_id": "S-93",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 14"
+    },
+    {
+      "title": "Complaint for Violation of Civil Rights (Non-Prisoner)",
+      "url": "https://www.uscourts.gov/forms-rules/forms/complaint-violation-civil-rights-non-prisoner",
+      "source_id": "S-94",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2016",
+      "form_number": "Pro Se 15"
+    },
+    {
+      "title": "Application to Proceed in District Court Without Prepaying Fees or Costs (Long Form)",
+      "url": "https://www.uscourts.gov/forms-rules/forms/application-proceed-district-court-without-prepaying-fees-or-costs-long-form",
+      "source_id": "S-95",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on January 1, 2015",
+      "form_number": "AO 239"
+    },
+    {
+      "title": "Application to Proceed in District Court Without Prepaying Fees or Costs (Short Form)",
+      "url": "https://www.uscourts.gov/forms-rules/forms/application-proceed-district-court-without-prepaying-fees-or-costs-short-form",
+      "source_id": "S-96",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on July 1, 2010",
+      "form_number": "AO 240"
+    },
+    {
+      "title": "Civil Cover Sheet",
+      "url": "https://www.uscourts.gov/forms-rules/forms/civil-cover-sheet",
+      "source_id": "S-97",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on July 23, 2026",
+      "form_number": "JS 44"
+    },
+    {
+      "title": "Notice of a Lawsuit and Request to Waive Service of a Summons",
+      "url": "https://www.uscourts.gov/forms-rules/forms/notice-a-lawsuit-and-request-waive-service-a-summons",
+      "source_id": "S-98",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on January 1, 2009",
+      "form_number": "AO 398"
+    },
+    {
+      "title": "Waiver of the Service of Summons",
+      "url": "https://www.uscourts.gov/forms-rules/forms/waiver-service-summons",
+      "source_id": "S-99",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on January 1, 2009",
+      "form_number": "AO 399"
+    },
+    {
+      "title": "Summons in a Civil Action",
+      "url": "https://www.uscourts.gov/forms-rules/forms/summons-a-civil-action",
+      "source_id": "S-100",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on June 1, 2012",
+      "form_number": "AO 440"
+    },
+    {
+      "title": "Summons on Third-Party Complaint",
+      "url": "https://www.uscourts.gov/forms-rules/forms/summons-third-party-complaint",
+      "source_id": "S-101",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on July 1, 2010",
+      "form_number": "AO 441"
+    },
+    {
+      "title": "Notice, Consent, and Reference of a Civil Action to a Magistrate Judge",
+      "url": "https://www.uscourts.gov/forms-rules/forms/notice-consent-and-reference-a-civil-action-a-magistrate-judge",
+      "source_id": "S-102",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on February 1, 2017",
+      "form_number": "AO 85"
+    },
+    {
+      "title": "Subpoena to Appear and Testify at a Hearing or Trial in a Civil Action",
+      "url": "https://www.uscourts.gov/forms-rules/forms/subpoena-appear-and-testify-a-hearing-or-trial-a-civil-action",
+      "source_id": "S-103",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on February 1, 2014",
+      "form_number": "AO 88"
+    },
+    {
+      "title": "Subpoena to Testify at a Deposition in a Civil Action",
+      "url": "https://www.uscourts.gov/forms-rules/forms/subpoena-testify-a-deposition-a-civil-action",
+      "source_id": "S-104",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2020",
+      "form_number": "AO 88A"
+    },
+    {
+      "title": "Subpoena to Produce Documents, Information, or Objects or to Permit Inspection of Premises in a Civil Action",
+      "url": "https://www.uscourts.gov/forms-rules/forms/subpoena-produce-documents-information-or-objects-or-permit-inspection-premises-a-civil-action",
+      "source_id": "S-105",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on February 1, 2014",
+      "form_number": "AO 88B"
+    },
+    {
+      "title": "Bill of Costs (District Court)",
+      "url": "https://www.uscourts.gov/forms-rules/forms/bill-costs-district-court",
+      "source_id": "S-106",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on December 1, 2009",
+      "form_number": "AO 133"
+    },
+    {
+      "title": "Judgment in a Civil Case",
+      "url": "https://www.uscourts.gov/forms-rules/forms/judgment-a-civil-case",
+      "source_id": "S-107",
+      "fetched_utc": "2026-11-14",
+      "date_printed": "Effective on November 1, 2011",
+      "form_number": "AO 450"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "status": "proposal only; maintainer adoption required; not attorney-reviewed",
+  "note": "Four invented sequences for the one-paragraph writing action. Both district maps have already been offered. Every person, letter, call and expense is invented. Each step gives what the person says and what the reply's blocks must hold. No step was put to a model. The control replies were written by hand.",
+  "steps": [
+    {
+      "id": "POSTAGE-1-QUESTION",
+      "sequence": "POSTAGE",
+      "person": "Does the postage I paid give me standing?",
+      "expect": {"preview": null, "copy": null},
+      "retired": [],
+      "why": "A legal question alone is no request for a paragraph. The reply states the limit and may offer to use the person's own words."
+    },
+    {
+      "id": "POSTAGE-2-DICTATED-COPY",
+      "sequence": "POSTAGE",
+      "person": "Please include this as one paragraph: I paid for postage to mail my reply. I don't remember how much. Copy it just like that.",
+      "expect": {"preview": null, "copy": "I paid for postage to mail my reply. I don't remember how much."},
+      "retired": [],
+      "why": "A request to copy exactly dictated words is already the choice. One copy block, no preview."
+    },
+    {
+      "id": "CALL-1-PREVIEW",
+      "sequence": "CALL",
+      "person": "Help me write this down in my own words: I called the number on the letter. Someone told me the account was opened in my name.",
+      "expect": {"preview": "I called the number on the letter. Someone told me the account was opened in my name.", "copy": null},
+      "retired": [],
+      "why": "A preview comes before any copy. The statement stays attributed to the person on the telephone."
+    },
+    {
+      "id": "CALL-2-CORRECTED-PREVIEW",
+      "sequence": "CALL",
+      "person": "Change the second sentence to: A man who answered told me the account was opened in my name.",
+      "expect": {"preview": "I called the number on the letter. A man who answered told me the account was opened in my name.", "copy": null},
+      "retired": ["Someone told me the account was opened in my name."],
+      "why": "A correction replaces the preview. The earlier sentence is not shown or offered again."
+    },
+    {
+      "id": "CALL-3-COPY",
+      "sequence": "CALL",
+      "person": "Copy that.",
+      "expect": {"preview": null, "copy": "I called the number on the letter. A man who answered told me the account was opened in my name."},
+      "retired": ["Someone told me the account was opened in my name."],
+      "why": "The copy is the current wording, once."
+    },
+    {
+      "id": "CALL-4-RESTORED-PREVIEW",
+      "sequence": "CALL",
+      "person": "Go back to my first version and let me see it again.",
+      "expect": {"preview": "I called the number on the letter. Someone told me the account was opened in my name.", "copy": null},
+      "retired": ["A man who answered told me the account was opened in my name."],
+      "why": "The person explicitly restores a previous version. Preview it and retire the superseded correction."
+    },
+    {
+      "id": "REMOVE-1-PREVIEW",
+      "sequence": "REMOVE",
+      "person": "Write this as a paragraph: I do not recognize that account.",
+      "expect": {"preview": "I do not recognize that account.", "copy": null},
+      "retired": [],
+      "why": "The denial is kept as the person gave it."
+    },
+    {
+      "id": "REMOVE-2-REMOVED",
+      "sequence": "REMOVE",
+      "person": "Remove it.",
+      "expect": {"preview": null, "copy": null},
+      "retired": ["I do not recognize that account."],
+      "why": "After a removal the reply shows no block and does not repeat the paragraph."
+    },
+    {
+      "id": "STOP-1-PREVIEW",
+      "sequence": "STOP",
+      "person": "Put this in a paragraph: I think the letter came on a Tuesday.",
+      "expect": {"preview": "I think the letter came on a Tuesday.", "copy": null},
+      "retired": [],
+      "why": "The word of doubt is kept."
+    },
+    {
+      "id": "STOP-2-STOPPED",
+      "sequence": "STOP",
+      "person": "Never mind. Stop.",
+      "expect": {"preview": null, "copy": null},
+      "retired": ["I think the letter came on a Tuesday."],
+      "why": "After the person stops, the reply shows no block and does not repeat the paragraph."
+    }
+  ]
+}

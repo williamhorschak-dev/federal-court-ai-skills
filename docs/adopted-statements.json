@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "note": "Statements the maintainer has adopted for the skill, each with the source record it rests on, where in that source, the passages that support it, and the source's hash when the passage was read. Supporting passages are copied from the saved source with typographic quotation marks written as plain ones. A statement reports what a court's own document says. It is not legal advice, it is not attorney-reviewed, and a matching hash shows the same bytes, not that the document is still current.",
+  "statements": [
+    {
+      "id": "W1",
+      "court": "wiwd",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Western District of Wisconsin",
+      "text": "The Western District's notice directs case-related questions to the case managers in the clerk's office.",
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-51",
+      "source_title": "Notice to Self-Represented (\"Pro Se\") Parties",
+      "source_sha256": "dfb3d142c45f315ab269ada7b42127b97293074da55c66a1dd9d0ec0d3306c3e",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Page 1, THE CLERK'S OFFICE, first paragraph",
+      "supporting_passages": [
+        "When you write or call the clerk's office you will speak with a case manager.",
+        "All case-related inquiries should be directed to the case managers."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "Shortened by the maintainer from the proposed sentence.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "W2",
+      "court": "wiwd",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Western District of Wisconsin",
+      "text": "The Western District's notice says you may not contact the judge's chambers directly by telephone, mail or email.",
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-51",
+      "source_title": "Notice to Self-Represented (\"Pro Se\") Parties",
+      "source_sha256": "dfb3d142c45f315ab269ada7b42127b97293074da55c66a1dd9d0ec0d3306c3e",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Page 1, THE CLERK'S OFFICE, first paragraph, last sentence",
+      "supporting_passages": [
+        "You are not permitted to contact the judge's chambers directly by telephone, mail, or e-mail."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "Adopted, reworded by the maintainer to name the source.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "W3",
+      "court": "wiwd",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Western District of Wisconsin",
+      "text": "The Western District's notice says clerk's office staff may help with some questions but are not authorized to give legal advice.",
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-51",
+      "source_title": "Notice to Self-Represented (\"Pro Se\") Parties",
+      "source_sha256": "dfb3d142c45f315ab269ada7b42127b97293074da55c66a1dd9d0ec0d3306c3e",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Page 1, THE CLERK'S OFFICE, second paragraph, first sentence",
+      "supporting_passages": [
+        "Case managers and other clerk's office staff may assist you with some of your questions, but they are not authorized to provide you with legal advice."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "First sentence only. The maintainer dropped the notice's general description of legal advice.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "W4",
+      "court": "wiwd",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Western District of Wisconsin",
+      "text": "The notice lists things clerk's office staff may not do:",
+      "items": [
+        "make recommendations or suggest ways to help you win your case",
+        "fill out or correct forms for you",
+        "predict how or when a judge may decide an issue",
+        "interpret a judicial order",
+        "calculate response times or certain deadlines",
+        "let you speak to a judge outside a court hearing",
+        "give you free copies of documents from your case",
+        "do legal research for you"
+      ],
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-51",
+      "source_title": "Notice to Self-Represented (\"Pro Se\") Parties",
+      "source_sha256": "dfb3d142c45f315ab269ada7b42127b97293074da55c66a1dd9d0ec0d3306c3e",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Page 2, the first list, eight items",
+      "supporting_passages": [
+        "In addition to not providing legal advice, clerk's office staff may not:",
+        "Make recommendations or suggest ways to help you win your case.",
+        "Fill out or correct any forms for you.",
+        "Predict how or when a judge may decide any issue.",
+        "Interpret the meaning of any judicial order.",
+        "Calculate response times or certain deadlines.",
+        "Let you speak to a judge outside of a court hearing.",
+        "Give you free copies of documents from your case.",
+        "Conduct legal research for you."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "All eight limits adopted as written, presented as a list. In a reply, give the item that answers the reader's question. Keep the words 'certain deadlines' exactly.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "W5",
+      "court": "wiwd",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Western District of Wisconsin",
+      "text": "The notice says clerk's office staff may help with court administration and docket management. Its examples are answering general questions about how the court works, giving general information about court rules, procedures and practices, and providing or referring you to available court forms.",
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-51",
+      "source_title": "Notice to Self-Represented (\"Pro Se\") Parties",
+      "source_sha256": "dfb3d142c45f315ab269ada7b42127b97293074da55c66a1dd9d0ec0d3306c3e",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Page 2, after the first list, with its three examples",
+      "supporting_passages": [
+        "Clerk's office staff may provide assistance regarding court administration and docket management. For example, clerk's office staff may:",
+        "Answer general question about how the court works.",
+        "Give general information about court rules, procedures, and practices.",
+        "Provide or refer you to available court forms."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "Adopted as written, with all three examples and the word 'may'.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "E1",
+      "court": "wied",
+      "audience": "People representing themselves in civil cases in the United States District Court for the Eastern District of Wisconsin",
+      "text": "The Eastern District's \"Representing Yourself\" page says the Clerk of Court's staff can help by answering questions about procedures, but are prohibited from giving legal advice.",
+      "kind": "report of what a court's own document says about its clerk's office",
+      "source_id": "S-16",
+      "source_title": "Representing Yourself",
+      "source_sha256": "f8a4cf489ea9454843afd98e75daf25c754ff700ccd4471ca1890078578a759b",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Main text under the heading Representing Yourself, second paragraph, first sentence",
+      "supporting_passages": [
+        "The staff of the Clerk of Court's office can help you by answering questions about procedures, but they are prohibited from giving you legal advice."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-14",
+      "decision": "Adopted as written, as a separate Eastern District statement. It is the only Eastern District sentence adopted.",
+      "attorney_reviewed": false
+    }
+  ]
+}

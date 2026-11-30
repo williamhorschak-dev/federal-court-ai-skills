@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software using the name of its author and the commit you used."
+title: "Federal Court AI Skills"
+type: software
+authors:
+  - family-names: Horschak
+    given-names: William
+    website: "https://www.williamhorschak.com"
+repository-code: "https://github.com/williamhorschak-dev/federal-court-ai-skills"
+license: MIT

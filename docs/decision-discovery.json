@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "purpose": "Historical discovery evidence for the decisions listed here. The source checker does not read this file. Keep captured search queries offline. A URL that also appears in the source register may be scheduled there independently.",
+  "decisions": [
+    {
+      "source_id": "S-198",
+      "court": "7th Cir.",
+      "case_number": "17-3162",
+      "lead": {
+        "source_id": "S-196",
+        "writing": "Opinion of the Court",
+        "citations": [
+          {
+            "reporter_page": 423,
+            "cites": "926 F. 3d 329, 333",
+            "names_the_author": true
+          },
+          {
+            "reporter_page": 441,
+            "cites": "926 F. 3d 329, 338",
+            "names_the_author": false
+          }
+        ],
+        "limit": "The two citations show particular uses by a later Court. They do not show how the cited decision has been treated since that later decision, or establish its treatment on other issues."
+      },
+      "search_form": {
+        "source_id": "S-197",
+        "linked_from_source_id": "S-08",
+        "script": {
+          "url": "https://media.ca7.uscourts.gov/webAppResources/OpinionsWeb/opinion.js",
+          "bytes": 1883,
+          "sha256": "29e5a0f3876548ec728089c8f3d5aba577098d8976f392728925bf18b5d1a471",
+          "why": "The saved script checks date inputs. It does not rewrite the submitted query fields."
+        }
+      },
+      "query": {
+        "url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Time=any&startDate=2019-01-01&endDate=2019-12-31&Author=any&AuthorName=Barrett&authorIncludeDate=yes&Case=any&CaseYear=&CaseNum=&OpsOnly=yes&Submit=Submit&RssJudgeName=Brennan",
+        "authority": "Sent once, on the maintainer's word of 2026-11-15, for one author and one year.",
+        "captured_at_utc": "2026-11-15T18:50:06Z",
+        "bytes": 19089,
+        "sha256": "2c0e5a4ae71b922b09cae6aaca43514baaf44ba0c8d375c515b5d9742d306820",
+        "document_rows": 44,
+        "distinct_case_numbers": 43,
+        "label": "Historical search response captured 2026-11-15T18:50:06Z. One author-and-year query returned 44 document rows. Row 22 in the saved order located docket 17-3162. This snapshot records discovery only. Coverage and later treatment remain unverified. Exclude this query from routine live checks."
+      },
+      "selected_row": {
+        "case_number": "17-3162",
+        "caption": "Paula Casillas v. Madison Avenue Associates, Inc",
+        "case_type": "civil",
+        "filed": "06/04/2019",
+        "document": "Final Opinion",
+        "author_cell": "Barrett",
+        "href": "processWebInputExternal.pl?Submit=Display&Path=Y2019/D06-04/C:17-3162:J:Barrett:aut:T:fnOp:N:2350363:S:0",
+        "resolved_url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2019/D06-04/C:17-3162:J:Barrett:aut:T:fnOp:N:2350363:S:0"
+      },
+      "other_official_package": {
+        "index": {
+          "url": "https://www.govinfo.gov/sitemap/USCOURTS_sitemap_index.xml",
+          "bytes": 588289,
+          "sha256": "b012f288a89d17d8af3fe71beed09a41f09bc5d24a22f6d075f192a6cdf1f4f0",
+          "sitemaps_listed": 3684,
+          "ca7_years": "2007 to 2026",
+          "wiwd_years": "1986, 1992, 1995, 1999 and 2007 to 2026",
+          "wied_sitemaps": 0
+        },
+        "year_list": {
+          "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_ca7_2019_sitemap.xml",
+          "bytes": 193343,
+          "sha256": "c7c9b963e10d8fc1db36a48a902dea2239f2066d68fdb78eebb551d683ea2dfa",
+          "package_addresses": 1021,
+          "fields": "address, last modified, change frequency, priority; no caption and no author"
+        },
+        "package_url": "https://www.govinfo.gov/app/details/USCOURTS-ca7-17-03162",
+        "package_last_modified_in_list": "2019-06-05T21:16:00.092Z",
+        "fetched": false,
+        "limit": "The listed package matches the docket number. Its contents were not fetched or compared with S-198. The timestamp is the sitemap's lastmod value for the linked package, not the decision date. The index describes its own coverage."
+      },
+      "not_done": [
+        "The other 43 rows of the search response were not screened.",
+        "No search for later treatment of this decision has been made.",
+        "Reporter page boundaries were not mapped to slip pages."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "note": "Copied from this project's source register so the skill works when installed alone. Each court name is as printed on the first page of the record in name_sources. Each forms page title, address and fetch day is the register's record of that page. A repository test compares every value here with the register.",
+  "courts": [
+    {
+      "key": "wied",
+      "name": "United States District Court for the Eastern District of Wisconsin",
+      "name_sources": [
+        "S-48"
+      ],
+      "accepted_names": [
+        "United States District Court for the Eastern District of Wisconsin",
+        "U.S. District Court for the Eastern District of Wisconsin",
+        "Eastern District of Wisconsin",
+        "E.D. Wis.",
+        "E.D. Wis",
+        "ED Wis",
+        "WIED"
+      ],
+      "forms_page": {
+        "title": "Forms for Pro Se Litigants",
+        "url": "https://www.wied.uscourts.gov/forms-pro-se-litigants",
+        "source_id": "S-29",
+        "fetched_utc": "2026-11-14",
+        "date_printed": null
+      }
+    },
+    {
+      "key": "wiwd",
+      "name": "United States District Court for the Western District of Wisconsin",
+      "name_sources": [
+        "S-49"
+      ],
+      "accepted_names": [
+        "United States District Court for the Western District of Wisconsin",
+        "U.S. District Court for the Western District of Wisconsin",
+        "Western District of Wisconsin",
+        "W.D. Wis.",
+        "W.D. Wis",
+        "WD Wis",
+        "WIWD"
+      ],
+      "forms_page": {
+        "title": "Pro Se Forms",
+        "url": "https://www.wiwd.uscourts.gov/pro-se-forms.html",
+        "source_id": "S-15",
+        "fetched_utc": "2026-11-14",
+        "date_printed": null
+      }
+    }
+  ]
+}

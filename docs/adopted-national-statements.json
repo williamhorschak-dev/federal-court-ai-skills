@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "note": "Merge of PR 39 by the maintainer adopts N1 to N5 as worded here. While the PR is open, these entries describe the proposed merged edition. The adopted_by, adopted_on and decision fields take effect only on that merge and the day must agree with the actual merge. Each statement attributes one saved national page and gives its locator, supporting passages and hash. A later complete text reading carries its reader, date, scope and source hash. N1 requires both give_with companions in the same reply. The six clerk statements belong to docs/adopted-statements.json, which the frozen routing dataset uses. No attorney review. Matching hashes identify saved bytes.",
+  "statements": [
+    {
+      "id": "N1",
+      "court": null,
+      "audience": "People representing themselves in civil cases in any United States district court",
+      "text": "The federal courts' national forms page says national court forms can be used in all federal courts.",
+      "kind": "report of what the federal courts' national website says about its forms",
+      "source_id": "S-14",
+      "source_title": "Forms",
+      "source_sha256": "81510be5d5ec941c34d2beb41b6a85be42bcbb9122b5331a3ff58e0b7555bff3",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Opening paragraph, second sentence",
+      "supporting_passages": [
+        "National court forms can be used in all federal courts."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-23",
+      "decision": "Adopted as proposed for general source questions only. Give N1 with N2 and N3 in the same reply. Omit N1 on individual choice, acceptance, requirement or sufficiency questions.",
+      "attorney_reviewed": false,
+      "complete_reading": {
+        "reader": "PR 39 authoring model (reported reading); no maintainer reading recorded",
+        "read_on": "2026-11-23",
+        "scope": "Complete text extraction from the saved HTML body with link targets, including navigation, the opening paragraph, search controls, all 306 form rows and the footer. The extraction excluded scripts, styles, noscript, comments, inline graphics and attributes other than link targets. No browser rendering.",
+        "sha256": "81510be5d5ec941c34d2beb41b6a85be42bcbb9122b5331a3ff58e0b7555bff3"
+      },
+      "give_with": [
+        "N2",
+        "N3"
+      ]
+    },
+    {
+      "id": "N2",
+      "court": null,
+      "audience": "People representing themselves in civil cases in any United States district court",
+      "text": "The national forms page says each federal court maintains its own local court forms, and tells readers to use the Federal Court Finder to find a federal court and its local court forms.",
+      "kind": "report of what the federal courts' national website says about its forms",
+      "source_id": "S-14",
+      "source_title": "Forms",
+      "source_sha256": "81510be5d5ec941c34d2beb41b6a85be42bcbb9122b5331a3ff58e0b7555bff3",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": null,
+      "locator": "Opening paragraph, third and fourth sentences",
+      "supporting_passages": [
+        "Each federal court maintains their own local court forms.",
+        "Use the Federal Court Finder to find a federal court and their local court forms."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-23",
+      "decision": "Adopted as proposed. The statement writes \"its own\" where the page writes \"their own\".",
+      "attorney_reviewed": false,
+      "complete_reading": {
+        "reader": "PR 39 authoring model (reported reading); no maintainer reading recorded",
+        "read_on": "2026-11-23",
+        "scope": "Complete text extraction from the saved HTML body with link targets, including navigation, the opening paragraph, search controls, all 306 form rows and the footer. The extraction excluded scripts, styles, noscript, comments, inline graphics and attributes other than link targets. No browser rendering.",
+        "sha256": "81510be5d5ec941c34d2beb41b6a85be42bcbb9122b5331a3ff58e0b7555bff3"
+      }
+    },
+    {
+      "id": "N3",
+      "court": null,
+      "audience": "People representing themselves in civil cases in any United States district court",
+      "text": "The page for the Complaint for a Civil Case says a form may call for more or less information than a particular court requires.",
+      "kind": "report of what the federal courts' national website says about its forms",
+      "source_id": "S-52",
+      "source_title": "Complaint for a Civil Case",
+      "source_sha256": "d2ce6d10fe13cc0fc28381bae7b3c681eac942cc847469a7ca5156b6ea2d023d",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": "Effective on December 1, 2016",
+      "locator": "About These Forms, Variations Possible, first sentence",
+      "supporting_passages": [
+        "A form may call for more or less information than a particular court requires."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-23",
+      "decision": "Adopted as proposed, attributed to the page for the Complaint for a Civil Case and to no other page.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "N4",
+      "court": null,
+      "audience": "People representing themselves in civil cases in any United States district court",
+      "text": "The page for the Complaint for a Civil Case says no form provides legal advice, and that following a form does not guarantee that any pleading is legally or factually correct or sufficient.",
+      "kind": "report of what the federal courts' national website says about its forms",
+      "source_id": "S-52",
+      "source_title": "Complaint for a Civil Case",
+      "source_sha256": "d2ce6d10fe13cc0fc28381bae7b3c681eac942cc847469a7ca5156b6ea2d023d",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": "Effective on December 1, 2016",
+      "locator": "About These Forms, Not Legal Advice, first sentence, and No Guarantee",
+      "supporting_passages": [
+        "No form provides legal advice.",
+        "Following a form does not guarantee that any pleading is legally or factually correct or sufficient."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-23",
+      "decision": "Adopted as proposed, attributed to the page for the Complaint for a Civil Case and to no other page.",
+      "attorney_reviewed": false
+    },
+    {
+      "id": "N5",
+      "court": null,
+      "audience": "People representing themselves in civil cases in any United States district court",
+      "text": "The page for the Complaint for a Civil Case says the forms do not give any guidance on when certain kinds of pleadings or claims or defenses have to be raised, or who has to be sued.",
+      "kind": "report of what the federal courts' national website says about its forms",
+      "source_id": "S-52",
+      "source_title": "Complaint for a Civil Case",
+      "source_sha256": "d2ce6d10fe13cc0fc28381bae7b3c681eac942cc847469a7ca5156b6ea2d023d",
+      "source_saved_utc": "2026-11-14",
+      "source_date_printed": "Effective on December 1, 2016",
+      "locator": "About These Forms, No Guidance on Timing or Parties, first sentence",
+      "supporting_passages": [
+        "The forms do not give any guidance on when certain kinds of pleadings or claims or defenses have to be raised, or who has to be sued."
+      ],
+      "adopted_by": "maintainer",
+      "adopted_on": "2026-11-23",
+      "decision": "Adopted as proposed, attributed to the page for the Complaint for a Civil Case and to no other page.",
+      "attorney_reviewed": false
+    }
+  ]
+}

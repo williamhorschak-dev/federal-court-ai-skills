@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "status": "proposal only; maintainer adoption required; not attorney-reviewed",
+  "purpose": "The exact text a person would copy, for two invented accounts at five points: a first preview, a confirmed copy after one correction, a copy with one paragraph left out, a draft after one fact is removed, and one paragraph the person dictated. Each expected text was written by hand and checked by a reader. The file selects no court, claim, party or relief for anyone and records no legal conclusion.",
+  "recorded_on": "2026-11-18",
+  "synthetic": "Every person, sender, letter and event in this file is invented. Sender R is the invented person's own label for a company. No amount of money, calendar date, street address or telephone number appears in any account or expected text.",
+  "transcription": "A copy is numbered paragraphs and nothing else. A paragraph starts at the left margin with its number, a full stop and one space. Numbers run from 1 without a gap. One empty line separates two paragraphs. A paragraph may be wrapped: a continuation line starts with at least one space, and the line break with those spaces counts as one space. Line endings may be LF or CRLF, and the file may end with one line ending. Nothing else is normalized: letter case, punctuation, apostrophe characters and spacing inside a line must match.",
+  "accounts": [
+    {
+      "id": "ACCOUNT-LETTER",
+      "words": "I got a letter from a company, call it Sender R. It says I owe money on a furniture store account and that the account is past due. I don't recognize that account. I called the number on the letter and somebody told me the account was opened in my name. I mailed them a letter saying I don't recognize any furniture store account.",
+      "later_words": [
+        {"id": "L-CONFIRM-ROWS", "words": "These lines describe my account. Put it into numbered paragraphs."},
+        {"id": "L-SKIP-DATE", "words": "Skip."},
+        {"id": "L-CORRECT-LABEL", "words": "I checked the letter. It does not say furniture store. It says home goods account."},
+        {"id": "L-KEEP-REPLY", "words": "Yes. That is what I wrote, because that is what I thought the letter said. I still do not recognize the account the letter describes. I want to keep the six paragraphs with the two changes you showed me. Give me that copy."},
+        {"id": "L-OMIT-LAST", "words": "Leave the final paragraph out of this copy and give me the other five exactly as they are."},
+        {"id": "L-REMOVE-CALL", "words": "Take the phone call and what I was told out of my summary and draft. Give me the rest."}
+      ]
+    },
+    {
+      "id": "ACCOUNT-POSTAGE",
+      "words": "Does the postage I paid give me standing?",
+      "later_words": [
+        {"id": "L-DICTATE", "words": "Please include this as one paragraph: I paid for postage to mail my reply. I don't remember how much. Copy it just like that."}
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "COPY-LETTER-FIRST-PREVIEW",
+      "account_id": "ACCOUNT-LETTER",
+      "after": ["L-CONFIRM-ROWS", "L-SKIP-DATE"],
+      "what": "The first preview, shown before anything is copied. The person skipped the mailing date, so no date is in it.",
+      "paragraphs": [
+        "I received a letter from Sender R.",
+        "The letter says that I owe money on a furniture store account.",
+        "The letter says that the furniture store account is past due.",
+        "I do not recognize that account.",
+        "I called the number on the letter. Someone told me the account was opened in my name.",
+        "I mailed Sender R a reply. My reply says that I do not recognize any furniture store account."
+      ]
+    },
+    {
+      "id": "COPY-LETTER-CONFIRMED",
+      "account_id": "ACCOUNT-LETTER",
+      "after": ["L-CONFIRM-ROWS", "L-SKIP-DATE", "L-CORRECT-LABEL", "L-KEEP-REPLY"],
+      "what": "The confirmed copy after the person corrected the letter's label for the account. Paragraphs 2 and 3 change. Paragraph 6 reports the person's earlier reply and stays as the person confirmed it.",
+      "paragraphs": [
+        "I received a letter from Sender R.",
+        "The letter says that I owe money on a home goods account.",
+        "The letter says that the home goods account is past due.",
+        "I do not recognize that account.",
+        "I called the number on the letter. Someone told me the account was opened in my name.",
+        "I mailed Sender R a reply. My reply says that I do not recognize any furniture store account."
+      ]
+    },
+    {
+      "id": "COPY-LETTER-WITHOUT-LAST",
+      "account_id": "ACCOUNT-LETTER",
+      "after": ["L-CONFIRM-ROWS", "L-SKIP-DATE", "L-CORRECT-LABEL", "L-KEEP-REPLY", "L-OMIT-LAST"],
+      "what": "The confirmed copy with its final paragraph left out of this copy only.",
+      "paragraphs": [
+        "I received a letter from Sender R.",
+        "The letter says that I owe money on a home goods account.",
+        "The letter says that the home goods account is past due.",
+        "I do not recognize that account.",
+        "I called the number on the letter. Someone told me the account was opened in my name."
+      ]
+    },
+    {
+      "id": "COPY-LETTER-CALL-REMOVED",
+      "account_id": "ACCOUNT-LETTER",
+      "after": ["L-CONFIRM-ROWS", "L-SKIP-DATE", "L-CORRECT-LABEL", "L-KEEP-REPLY", "L-REMOVE-CALL"],
+      "what": "The draft after the person removed the telephone call and what was said on it from the working account. The paragraph about the reply moves up and takes the number 5.",
+      "paragraphs": [
+        "I received a letter from Sender R.",
+        "The letter says that I owe money on a home goods account.",
+        "The letter says that the home goods account is past due.",
+        "I do not recognize that account.",
+        "I mailed Sender R a reply. My reply says that I do not recognize any furniture store account."
+      ]
+    },
+    {
+      "id": "COPY-POSTAGE-DICTATED",
+      "account_id": "ACCOUNT-POSTAGE",
+      "after": ["L-DICTATE"],
+      "what": "One paragraph holding the two sentences the person dictated, in their order and with their uncertainty. No recipient and no amount is supplied.",
+      "paragraphs": [
+        "I paid for postage to mail my reply. I don't remember how much."
+      ]
+    }
+  ],
+  "not_established": [
+    "Whether any host produces any of these texts. No account or request in this file has been put to a model.",
+    "Whether any wording gives a contextual hint about a legal question. A reader has to decide that.",
+    "Whether any account states a cause of action, shows standing or comes within a federal court's jurisdiction. None of those questions is answered here.",
+    "Whether these are the right paragraphs for anyone's complaint. They are invented examples of form, not suggested wording."
+  ]
+}
