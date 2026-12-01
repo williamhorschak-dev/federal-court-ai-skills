@@ -37,7 +37,9 @@ S-100. It matched the number you gave. It does not say which form, if any, fits 
 | Referral services by location | [Find a service](skills/federal-complaint-wi/references/find-a-lawyer.md) in any of the 50 states, D.C. or five territories. |
 | Eastern and Western Districts of Wisconsin only | Each district's own forms page, what its clerk's office offers, the complaint packet maps, and writing help for one paragraph in your own words. |
 
-For source files and any separately posted packages, see [Download](docs/DOWNLOADS.md). The packet maps describe two files saved on
+You can read the maps and referral directory here on GitHub. To use a skill in your own AI tool, open **Code** above the file list, choose **Download ZIP**, and extract the archive. [Choose the skill folder to copy](docs/DOWNLOADS.md).
+
+The packet maps describe two files saved on
 November 14, 2026 (UTC). A court can replace its file.
 
 ## Start with your task

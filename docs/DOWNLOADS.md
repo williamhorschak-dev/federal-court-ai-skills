@@ -1,6 +1,10 @@
 # Get one preview skill
 
-From a copy of the repository, open `skills/` and copy the entire folder for the skill you want. Each folder contains its own SKILL.md, references, license, notice and file manifest. Follow your host's instructions to load a local skill. The printed examples are expected results. Host performance has not been measured.
+For the preview published on November 30, 2026, you can read the [two Wisconsin complaint packet maps](../skills/federal-complaint-wi/references/complaint-outline.md) and [lawyer referral directory](../skills/federal-complaint-wi/references/find-a-lawyer.md) directly on GitHub. You can do both without installing a skill or sharing case details.
+
+1. To get the files, open the [repository home page](https://github.com/williamhorschak-dev/federal-court-ai-skills). Above the file list, choose **Code**, then **Download ZIP**. This downloads the whole current `main` branch. You can also [download the November 30 source ZIP](https://github.com/williamhorschak-dev/federal-court-ai-skills/archive/1cc4776d8a2a0bf5ab4a93ef57baea3d4fa91858.zip) for that exact edition.
+2. Extract the archive, open the repository folder inside it, then open `skills/`. Choose one of the three folders below. Copy the entire chosen folder, including `SKILL.md`, its references, license, notice and file manifest.
+3. Follow your AI host's instructions for loading a local skill folder. If you use the examples as a check, compare the answer with the expected text. The one-paragraph writing example has no real-host performance measurement.
 
 - **federal-civil-filings** has the national forms lookup and the two Wisconsin districts' forms and clerk information.
 - **federal-civil-filings-wi** has the Wisconsin forms lookup and clerk information.
