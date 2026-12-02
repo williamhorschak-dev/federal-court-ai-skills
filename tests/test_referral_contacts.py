@@ -31,7 +31,7 @@ SKILL = ROOT / "skills" / "federal-complaint-wi"
 REFERENCE = SKILL / "references" / "find-a-lawyer.md"
 
 # A pin moves only in a change that says what moved it and why.
-DATA_PIN = "b60dd6808fa9ee34681e0cec702fc32175a1348c52823f3aad2c7e8b70ed8a3d"
+DATA_PIN = "2ad2aade3aa3476b75ff6e62ab5165b17916bda696c4d33fb1a32497c7b64f5c"
 
 FIND = """\
 When a person asks how to find a lawyer, read [find-a-lawyer.md](references/find-a-lawyer.md).
@@ -227,6 +227,36 @@ class RecordedContacts(unittest.TestCase):
         self.assertEqual((option["phone"], option["option"]), ("8009320311", "option 2"))
         self.assertIn("Phone: [800-932-0311](tel:+18009320311), option 2.", self.reference)
 
+    def test_kansas_help_includes_people_without_internet(self):
+        section = place_section(self.reference, "Kansas")
+        self.assertIn("**Help with the service:**", section)
+        intake, help_line = section.split("**Help with the service:**")
+        self.assertIn("online form", intake)
+        self.assertNotIn("7858618826", intake)
+        self.assertIn("[785-861-8826](tel:+17858618826)", help_line)
+        self.assertIn("without internet service", help_line)
+        self.assertNotIn("does not take referral requests", self.reference)
+        self.assertIn("For questions only", place_section(self.reference, "New York"))
+
+    def test_kansas_and_ocean_county_costs_apply_to_the_referral(self):
+        kansas = self.places["Kansas"]
+        ocean = next(e for e in self.places["New Jersey"]["lines"] if e["phone"] == "7322403666")
+        for entry in (kansas["first"], ocean):
+            self.assertEqual(entry["costs"], [{"for": "the referral", "amount": "free"}])
+            self.assertIn("Cost, as the operator states it: the referral: free.",
+                          "\n".join(tool.detail_lines(entry, self.data, "")))
+        self.assertEqual(kansas["help_lines"][0]["costs"], [])
+        self.assertIn("consultation fees", kansas["first"]["note"])
+
+    def test_clark_county_office_and_unconfirmed_route_stay_out_of_the_guide(self):
+        washington = self.places["Washington"]
+        section = place_section(self.reference, "Washington")
+        self.assertIn(washington["first"]["url"], section)
+        self.assertIn("county-bar-associations", washington["first"]["url"])
+        self.assertNotIn("southwest-washington-lawyer-referral", section)
+        self.assertIn("3606955975", {entry["phone"] for entry in washington["held"]})
+        self.assertNotIn("tel:+13606955975", section)
+
     def test_a_help_line_is_labeled_and_never_the_first_route(self):
         helps = [(place["name"], entry) for place in self.places.values() for entry in place["help_lines"]]
         self.assertEqual(sorted(name for name, _ in helps),
@@ -236,7 +266,7 @@ class RecordedContacts(unittest.TestCase):
             text = place_section(self.reference, name)
             with self.subTest(place=name):
                 self.assertIsNone(self.places[name]["first"]["phone"])
-                before, after = text.split("**For questions only:**", 1)
+                before, after = text.split("**Help with the service:**", 1)
                 self.assertNotIn(entry["phone"], before.replace("-", ""))
                 self.assertIn("tel:+1" + entry["phone"], after)
                 self.assertIn(tool.sentence(entry["note"]), after)
@@ -283,7 +313,7 @@ class RecordedContacts(unittest.TestCase):
                 section = place_section(self.reference, "New York")
                 item = section.split("- " + name + ".\n", 1)[1].split("\n- ", 1)[0]
                 self.assertIn("Cost, as the operator states it: %s: %s." % (reason, amount), item)
-        self.assertEqual(self.reference.count("Cost, as the operator states it:"), 27)
+        self.assertEqual(self.reference.count("Cost, as the operator states it:"), 29)
 
     def test_reread_contacts_keep_their_intake_channels_and_fee_conditions(self):
         expected = [
@@ -426,7 +456,7 @@ class RecordedContacts(unittest.TestCase):
         self.assertEqual(route["costs"], [{"for": "a first 30-minute office consultation, paid to the attorney",
                                           "amount": "often $40"}])
         section = place_section(self.reference, "Ohio")
-        before, help_section = section.split("**For questions only:**")
+        before, help_section = section.split("**Help with the service:**")
         self.assertNotIn("4192429363", before)
         self.assertIn("because of a disability", help_section)
         self.assertEqual(help_section.count("[419-242-9363](tel:+14192429363)"), 1)

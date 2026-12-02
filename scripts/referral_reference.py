@@ -273,7 +273,7 @@ def render(data):
         "",
         "How to read an entry: **Start with** gives a first contact. Check its coverage before calling.",
         "**More referral lines** are additional numbers. **Local referral lines** serve the area named. **Other",
-        "routes** are online. A line **for questions only** does not take referral requests.",
+        "routes** are online. Under **Help with the service**, each number lists the help its operator offers.",
         "",
     ]
     order = {name: position for position, name in enumerate(STATES + DISTRICT + TERRITORIES)}
@@ -294,7 +294,7 @@ def place_lines(place, data):
         ("More referral lines", [e for e in place["lines"] if e["kind"] != "local_referral_line"]),
         ("Local referral lines", [e for e in place["lines"] if e["kind"] == "local_referral_line"]),
         ("Other routes", place["routes"]),
-        ("For questions only", place["help_lines"]),
+        ("Help with the service", place["help_lines"]),
     )
     for title, entries in groups:
         if not entries:

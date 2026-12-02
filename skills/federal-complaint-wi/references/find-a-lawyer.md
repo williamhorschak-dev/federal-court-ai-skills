@@ -15,7 +15,7 @@ If an entry does not help: American Bar Association, Lawyer Referral Directory, 
 
 How to read an entry: **Start with** gives a first contact. Check its coverage before calling.
 **More referral lines** are additional numbers. **Local referral lines** serve the area named. **Other
-routes** are online. A line **for questions only** does not take referral requests.
+routes** are online. Under **Help with the service**, each number lists the help its operator offers.
 
 ## Alabama
 
@@ -228,17 +228,18 @@ routes** are online. A line **for questions only** does not take referral reques
 
 **Start with:** Kansas Bar Association, Lawyer Referral Service online request.
 
-- Requests are made online. The bar says this service is for hiring a lawyer who charges fees.
-- Page: <https://www.ksbar.org/?pg=lrs_public>
-- Official source: <http://ksbar.org/?pg=lrs_public>
+- Use the online form to request a referral. Participating lawyers charge for their work. Ask the lawyer about consultation fees.
+- Cost, as the operator states it: the referral: free.
+- Page: <https://ksbar.org/?pg=lrs_public>
+- Read on 2026-12-01.
 
-**For questions only:**
+**Help with the service:**
 
 - Kansas Bar Association, Lawyer Referral Service.
   - Phone: [785-861-8826](tel:+17858618826).
   - For people without internet service or who need help with the online form.
-  - Page: <https://www.ksbar.org/?pg=lrs_public>
-  - Official source: <http://ksbar.org/?pg=lrs_public>
+  - Page: <https://ksbar.org/?pg=lrs_public>
+  - Read on 2026-12-01.
 
 ## Kentucky
 
@@ -270,7 +271,7 @@ routes** are online. A line **for questions only** does not take referral reques
   - The state bar lists Boone, Campbell, Carroll, Gallatin, Grant, Kenton, Owen and Pendleton counties. The operator directs people to its online referral.
   - Page: <https://nkybar.com/lawyer-referral>
 
-**For questions only:**
+**Help with the service:**
 
 - Northern Kentucky Bar Association, Lawyer Referral Service.
   - Phone: [859-781-1525](tel:+18597811525).
@@ -314,7 +315,7 @@ routes** are online. A line **for questions only** does not take referral reques
 - Bar Association of Baltimore City, Lawyer Referral & Information Service online request.
   - Page: <https://www.baltimorebar.org/?pg=clientreferrals>
 
-**For questions only:**
+**Help with the service:**
 
 - Bar Association of Baltimore City, Lawyer Referral & Information Service.
   - Phone: [410-539-5936](tel:+14105395936).
@@ -460,8 +461,9 @@ routes** are online. A line **for questions only** does not take referral reques
 - Ocean County Bar Association, Referral Service.
   - Phone: [732-240-3666](tel:+17322403666).
   - Ocean County.
+  - Cost, as the operator states it: the referral: free.
   - Page: <https://www.oceancountybar.org/>
-  - Official source: <http://www.oceancountybar.org/>
+  - Read on 2026-12-01.
 - Middlesex County Bar Association, telephone referrals.
   - Operator: Middlesex County Bar Association.
   - Phone: [732-828-0053](tel:+17328280053), extension 100.
@@ -497,7 +499,7 @@ routes** are online. A line **for questions only** does not take referral reques
   - Page: <https://hcbalaw.com/lawyers-referral/>
   - Read on 2026-11-20.
 
-**For questions only:**
+**Help with the service:**
 
 - Hudson County Bar Association, questions about the referral service.
   - Operator: Hudson County Bar Association.
@@ -555,7 +557,7 @@ routes** are online. A line **for questions only** does not take referral reques
 - Westchester County Bar Association, lawyer referral page.
   - Page: <https://www.wcbany.org/?pg=LawyerReferral>
 
-**For questions only:**
+**Help with the service:**
 
 - New York State Bar Association, Lawyer Referral and Information Service.
   - Phone: [800-342-3661](tel:+18003423661).
@@ -639,7 +641,7 @@ routes** are online. A line **for questions only** does not take referral reques
   - Cost, as the operator states it: a first 30-minute office consultation, paid to the attorney: often $40.
   - Page: <https://www.toledobar.org/?pg=Lawyer-Referral>
 
-**For questions only:**
+**Help with the service:**
 
 - Toledo Bar Association, help completing the referral form.
   - Operator: Toledo Bar Association.
@@ -702,7 +704,7 @@ routes** are online. A line **for questions only** does not take referral reques
 - Requests are made online.
 - Page: <https://ribar.com/?pg=ClientReferrals>
 
-**For questions only:**
+**Help with the service:**
 
 - Rhode Island Bar Association, Lawyer Referral Service.
   - Phone: [401-421-7799](tel:+14014217799).
@@ -759,7 +761,7 @@ routes** are online. A line **for questions only** does not take referral reques
   - The Chattanooga bar publishes an attorney list. The bar says the listed lawyers require a retainer.
   - Page: <https://www.chattanoogabar.org/how-do-i-find-a-lawyer>
 
-**For questions only:**
+**Help with the service:**
 
 - Chattanooga Bar Association, Lawyer Referral Service.
   - Phone: [423-602-9430](tel:+14236029430).
@@ -898,9 +900,6 @@ routes** are online. A line **for questions only** does not take referral reques
 - Snohomish County Bar Association, Lawyer Referral Service request page.
   - Snohomish County. Requests are made on this page.
   - Page: <https://www.snobar.org/lawyer-referral-service/>
-- Clark County Bar Association, Southwest Washington Lawyer Referral.
-  - Clark County Bar Association's Southwest Washington referral page.
-  - Page: <http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral>
 
 ## West Virginia
 
@@ -934,7 +933,7 @@ routes** are online. A line **for questions only** does not take referral reques
 
 - Page: <https://www.wyomingbar.org/for-the-public/hire-a-lawyer/request-a-referral-online/>
 
-**For questions only:**
+**Help with the service:**
 
 - Wyoming State Bar, Lawyer Referral Service.
   - Phone: [307-432-2107](tel:+13074322107).

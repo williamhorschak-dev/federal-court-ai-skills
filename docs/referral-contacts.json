@@ -902,17 +902,23 @@
         "phone": null,
         "option": null,
         "hours": null,
-        "note": "Requests are made online. The bar says this service is for hiring a lawyer who charges fees.",
-        "costs": [],
-        "url": "https://www.ksbar.org/?pg=lrs_public",
+        "note": "Use the online form to request a referral. Participating lawyers charge for their work. Ask the lawyer about consultation fees.",
+        "costs": [
+          {
+            "for": "the referral",
+            "amount": "free"
+          }
+        ],
+        "url": "https://ksbar.org/?pg=lrs_public",
         "sources": [
-          "http://ksbar.org/?pg=lrs_public"
+          "http://ksbar.org/?pg=lrs_public",
+          "https://ksbar.org/?pg=lrs_public"
         ],
         "read_by": [
-          "independent reviewer"
+          "independent reviewer",
+          "address reviewer (operator page over https)"
         ],
-        "read_on": "2026-11-18",
-        "operator_url": "http://ksbar.org/?pg=lrs_public"
+        "read_on": "2026-12-01"
       },
       "lines": [],
       "routes": [],
@@ -925,15 +931,16 @@
           "hours": null,
           "note": "For people without internet service or who need help with the online form.",
           "costs": [],
-          "url": "https://www.ksbar.org/?pg=lrs_public",
+          "url": "https://ksbar.org/?pg=lrs_public",
           "sources": [
-            "http://ksbar.org/?pg=lrs_public"
+            "http://ksbar.org/?pg=lrs_public",
+            "https://ksbar.org/?pg=lrs_public"
           ],
           "read_by": [
-            "independent reviewer"
+            "independent reviewer",
+            "address reviewer (operator page over https)"
           ],
-          "read_on": "2026-11-18",
-          "operator_url": "http://ksbar.org/?pg=lrs_public"
+          "read_on": "2026-12-01"
         }
       ],
       "held": [
@@ -1771,17 +1778,23 @@
           "option": null,
           "hours": null,
           "note": "Ocean County.",
-          "costs": [],
+          "costs": [
+            {
+              "for": "the referral",
+              "amount": "free"
+            }
+          ],
           "url": "https://www.oceancountybar.org/",
           "sources": [
             "http://www.oceancountybar.org/",
-            "https://njsba.com/county-bar-associations-for-the-public/"
+            "https://njsba.com/county-bar-associations-for-the-public/",
+            "https://www.oceancountybar.org/"
           ],
           "read_by": [
-            "independent reviewer"
+            "independent reviewer",
+            "address reviewer (operator page over https)"
           ],
-          "read_on": "2026-11-18",
-          "operator_url": "http://www.oceancountybar.org/"
+          "read_on": "2026-12-01"
         },
         {
           "name": "Middlesex County Bar Association, telephone referrals",
@@ -3547,24 +3560,6 @@
           "url": "https://www.snobar.org/lawyer-referral-service/",
           "sources": [
             "https://www.snobar.org/lawyer-referral-service/",
-            "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
-          ],
-          "read_by": [
-            "independent reviewer"
-          ],
-          "read_on": "2026-11-18"
-        },
-        {
-          "name": "Clark County Bar Association, Southwest Washington Lawyer Referral",
-          "kind": "service_page",
-          "phone": null,
-          "option": null,
-          "hours": null,
-          "note": "Clark County Bar Association's Southwest Washington referral page.",
-          "costs": [],
-          "url": "http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral",
-          "sources": [
-            "http://www.ccbawashington.org/community-resources/southwest-washington-lawyer-referral",
             "https://www.wsba.org/connect-serve/other-bars/county-bar-associations"
           ],
           "read_by": [
