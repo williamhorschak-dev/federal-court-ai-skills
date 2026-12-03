@@ -129,12 +129,15 @@ It lists a starting point in each state, the District of Columbia and five terri
   search. They can use the American Bar Association's directory without answering.
 - Do not ask for the story, a name, an address or a case number. Send nothing about the
   person anywhere. If they also ask for a form map, handle that request separately.
-- Start with the recorded service or directory and its page. If the person asks about a
-  named local program or one of the recorded access options, give the matching entry. Keep
-  its purpose, geographic limits, hours, menu option, extension and any stated caller
-  restriction with the number. Make the readable phone number the text of one telephone
-  link. Label an office line, a locator or a questions line by its actual purpose. A
-  questions line never substitutes for referral intake.
+- For a general request, start with the place's recorded service or directory and its page.
+  For a named local program that is listed, start with its own entry. If the person asks
+  for an access option or says why they cannot use the usual route, give the matching
+  option first when the reference lists one. Keep the purpose, geographic limits, hours,
+  menu option, extension and any stated caller restriction with the number. Make the readable phone
+  number the text of one telephone link. Describe office and locator lines by their purpose.
+  For a number under "Help with the service", say what the operator offers by phone. If the
+  entry directs people elsewhere to request a referral, give that same service's stated
+  route. Say whether the line takes referral requests only when the entry tells you.
 - If the starting route is online, identify it as a directory, form or service page as
   listed. A missing intake number means the file has no number to give for that route.
   Use only numbers offered for that purpose in the reference. For county-dependent or
@@ -149,8 +152,9 @@ It lists a starting point in each state, the District of Columbia and five terri
   readers to an outside directory or intake form, label the destination and also give the
   bar's own page when available. State the recorded read date once for contacts sharing
   a date. Operators can change their details. If giving a phone, say no one here called it.
-- If the place is outside the file, the listing does not serve the area, or the route
-  does not work, give the American Bar Association directory listed in the reference.
+- If the place is outside the file, the listing does not serve the area, or a route fails
+  and the reference lists no usable alternative, give the American Bar Association
+  directory listed in the reference.
   Do not promise that it lists a service for that place.
 - Give referrals on request. A declined assessment alone is no reason to offer one.
   Name a service, never an individual lawyer. Do not tell a person they need a lawyer,

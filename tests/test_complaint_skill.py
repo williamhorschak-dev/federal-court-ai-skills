@@ -25,7 +25,7 @@ SOURCE = {"e": "S-71", "w": "S-72"}
 SIDE = {"e": "eastern", "w": "western"}
 
 PINS = {
-    "SKILL.md": "599e1b4edcd100b53097fd34ebbe93bb44426162cee3327ab2a3ab5692619831",
+    "SKILL.md": "c65c11c514f9f2e19d67f0fb88d543ae9a05384d894b306508577a6f172a589f",
     "references/complaint-outline.md": "6cfe7853bb23c595890cf0cce50cca55d430049ed273a5e900d1f1359fe75838",
 }
 

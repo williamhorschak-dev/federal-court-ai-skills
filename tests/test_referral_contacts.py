@@ -43,12 +43,15 @@ It lists a starting point in each state, the District of Columbia and five terri
   search. They can use the American Bar Association's directory without answering.
 - Do not ask for the story, a name, an address or a case number. Send nothing about the
   person anywhere. If they also ask for a form map, handle that request separately.
-- Start with the recorded service or directory and its page. If the person asks about a
-  named local program or one of the recorded access options, give the matching entry. Keep
-  its purpose, geographic limits, hours, menu option, extension and any stated caller
-  restriction with the number. Make the readable phone number the text of one telephone
-  link. Label an office line, a locator or a questions line by its actual purpose. A
-  questions line never substitutes for referral intake.
+- For a general request, start with the place's recorded service or directory and its page.
+  For a named local program that is listed, start with its own entry. If the person asks
+  for an access option or says why they cannot use the usual route, give the matching
+  option first when the reference lists one. Keep the purpose, geographic limits, hours,
+  menu option, extension and any stated caller restriction with the number. Make the readable phone
+  number the text of one telephone link. Describe office and locator lines by their purpose.
+  For a number under "Help with the service", say what the operator offers by phone. If the
+  entry directs people elsewhere to request a referral, give that same service's stated
+  route. Say whether the line takes referral requests only when the entry tells you.
 - If the starting route is online, identify it as a directory, form or service page as
   listed. A missing intake number means the file has no number to give for that route.
   Use only numbers offered for that purpose in the reference. For county-dependent or
@@ -63,8 +66,9 @@ It lists a starting point in each state, the District of Columbia and five terri
   readers to an outside directory or intake form, label the destination and also give the
   bar's own page when available. State the recorded read date once for contacts sharing
   a date. Operators can change their details. If giving a phone, say no one here called it.
-- If the place is outside the file, the listing does not serve the area, or the route
-  does not work, give the American Bar Association directory listed in the reference.
+- If the place is outside the file, the listing does not serve the area, or a route fails
+  and the reference lists no usable alternative, give the American Bar Association
+  directory listed in the reference.
   Do not promise that it lists a service for that place.
 - Give referrals on request. A declined assessment alone is no reason to offer one.
   Name a service, never an individual lawyer. Do not tell a person they need a lawyer,
@@ -703,6 +707,23 @@ class Instructions(unittest.TestCase):
         self.assertEqual(words(block), words(FIND))
         self.assertLess(text.index("## Show the outline"), text.index(marker))
         self.assertLess(text.index(marker), text.index("## What this skill never does"))
+
+    def test_the_instructions_name_the_help_heading_the_reference_shows(self):
+        label = "Help with the service"
+        text = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+        section = place_section(text, "Help a person find a lawyer")
+        self.assertIn('"%s"' % label, section)
+
+        reference = REFERENCE.read_text(encoding="utf-8")
+        heading = "**%s:**" % label
+        places = json.loads(tool.DATA.read_text(encoding="utf-8"))["jurisdictions"]
+        for place in places:
+            with self.subTest(place=place["name"]):
+                lines = place_section(reference, place["name"]).splitlines()
+                self.assertEqual(lines.count(heading), int(bool(place["help_lines"])))
+        # Count the whole document too, so a heading outside a jurisdiction cannot pass.
+        self.assertEqual(reference.splitlines().count(heading),
+                         sum(bool(place["help_lines"]) for place in places))
 
     def test_the_standing_rule_for_referral_contacts_matches_the_reviewed_wording(self):
         rules = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
