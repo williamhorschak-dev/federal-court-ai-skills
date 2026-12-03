@@ -25,7 +25,7 @@ SOURCE = {"e": "S-71", "w": "S-72"}
 SIDE = {"e": "eastern", "w": "western"}
 
 PINS = {
-    "SKILL.md": "c65c11c514f9f2e19d67f0fb88d543ae9a05384d894b306508577a6f172a589f",
+    "SKILL.md": "5ccd7a3f789af19a9f2f61a27c5f0e873b25485799125b40c61871faf3cd4c58",
     "references/complaint-outline.md": "6cfe7853bb23c595890cf0cce50cca55d430049ed273a5e900d1f1359fe75838",
 }
 
@@ -113,8 +113,9 @@ invite them to give their preferred wording. Do not add or drop a fact on your o
   to take out particular words or a sentence, keep the remaining wording in order and
   show the revised preview. If no words remain, say there is no current paragraph and show no block.
 - If the words to change or remove are unclear, keep the current version and ask which
-  words they mean. Use sentence positions when that helps. Do not repeat either sentence
-  just to ask the question. Show a new preview only after the edit is clear.
+  words they mean. Use sentence positions when that helps. Do not repeat any sentence of
+  the paragraph just to ask which words the person means. Show a new preview only after
+  the edit is clear.
 - Do not repeat superseded words. If the person explicitly asks to restore an identifiable
   earlier version of an active paragraph, preview it. If the version is unclear, ask for
   their chosen wording. Restoring a preview is separate from copying it.

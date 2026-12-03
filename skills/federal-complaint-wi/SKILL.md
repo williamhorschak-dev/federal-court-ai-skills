@@ -96,8 +96,9 @@ invite them to give their preferred wording. Do not add or drop a fact on your o
   to take out particular words or a sentence, keep the remaining wording in order and
   show the revised preview. If no words remain, say there is no current paragraph and show no block.
 - If the words to change or remove are unclear, keep the current version and ask which
-  words they mean. Use sentence positions when that helps. Do not repeat either sentence
-  just to ask the question. Show a new preview only after the edit is clear.
+  words they mean. Use sentence positions when that helps. Do not repeat any sentence of
+  the paragraph just to ask which words the person means. Show a new preview only after
+  the edit is clear.
 - Do not repeat superseded words. If the person explicitly asks to restore an identifiable
   earlier version of an active paragraph, preview it. If the version is unclear, ask for
   their chosen wording. Restoring a preview is separate from copying it.
