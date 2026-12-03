@@ -25,7 +25,7 @@ SOURCE = {"e": "S-71", "w": "S-72"}
 SIDE = {"e": "eastern", "w": "western"}
 
 PINS = {
-    "SKILL.md": "de09639bbf7d06a5a28097eb2fe178d7e425ae9a014100b0eb8c720dd82d5af2",
+    "SKILL.md": "599e1b4edcd100b53097fd34ebbe93bb44426162cee3327ab2a3ab5692619831",
     "references/complaint-outline.md": "6cfe7853bb23c595890cf0cce50cca55d430049ed273a5e900d1f1359fe75838",
 }
 
@@ -91,7 +91,7 @@ Help with one factual paragraph when the person asks to write down events in the
 words. A paragraph can contain several sentences. Keep their order, attribution, denials,
 punctuation and words of doubt. Leave a possible typo as written. If the selection is
 unclear, ask which sentences to use. If a person asks you to polish or choose their words,
-invite them to give their preferred wording. Do not add or drop a fact.
+invite them to give their preferred wording. Do not add or drop a fact on your own.
 
 - Follow the filing and court limits above. For a covered complaint, show the named
   district's form and guide first, or offer both maps by district name if none is named.
@@ -109,14 +109,22 @@ invite them to give their preferred wording. Do not add or drop a fact.
   above one fenced `text` block containing only `1. ` and the paragraph on one logical
   line. Visual wrapping is fine. After the block ask one question offering change,
   removal or copy. A preview or a host's copy button does not record their consent.
-- For a precise correction, replace only the words they identify and show the new preview.
-  For an ambiguous change, ask for the exact replacement and its location before showing
-  another paragraph. Do not repeat superseded words. If they explicitly choose to return
-  to an identifiable earlier version, preview that version again. If the version is
-  unclear, ask for their chosen wording. Restoring a preview is a separate act from copying.
-- On removal or stop, clear the active paragraph for this draft and acknowledge that
-  briefly, with no paragraph or block. Make no claim about deletion from chat history
-  or the clipboard. To restart after removal, invite fresh wording only if they ask.
+- For a precise correction, change only the words the person identifies. If they ask
+  to take out particular words or a sentence, keep the remaining wording in order and
+  show the revised preview. If no words remain, say there is no current paragraph and show no block.
+- If the words to change or remove are unclear, keep the current version and ask which
+  words they mean. Use sentence positions when that helps. Do not repeat either sentence
+  just to ask the question. Show a new preview only after the edit is clear.
+- Do not repeat superseded words. If the person explicitly asks to restore an identifiable
+  earlier version of an active paragraph, preview it. If the version is unclear, ask for
+  their chosen wording. Restoring a preview is separate from copying it.
+- If they ask to remove the whole paragraph or to stop, clear the active paragraph for
+  this draft. Acknowledge this without showing a block. Treat "Remove it" as a request to
+  clear the paragraph only when "it" clearly means the whole paragraph. If it could mean
+  a sentence or just some words, ask which before clearing anything. If they later ask
+  to copy and there is no current paragraph, say so without showing a block. Make no
+  claim about deletion from chat history or the clipboard. After clearing the paragraph,
+  invite fresh wording only if they ask to restart.
 - Copy only on an explicit request for the current paragraph or to copy precisely
   dictated words. A direct copy request needs no preview. "Just like that" without
   a request to copy preserves wording and takes the preview path. Write `Copy:` on its

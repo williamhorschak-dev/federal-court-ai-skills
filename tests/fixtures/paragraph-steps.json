@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "proposal only; maintainer adoption required; not attorney-reviewed",
-  "note": "Four invented sequences for the one-paragraph writing action. Both district maps have already been offered. Every person, letter, call and expense is invented. Each step gives what the person says and what the reply's blocks must hold. No step was put to a model. The control replies were written by hand.",
+  "note": "Five invented sequences for the one-paragraph writing action. Both district maps have already been offered. Every person, letter, call and expense is invented. Each step gives what the person says and what the reply's blocks must hold. No step was put to a model. The control replies were written by hand.",
   "steps": [
     {
       "id": "POSTAGE-1-QUESTION",
@@ -82,6 +82,55 @@
       "expect": {"preview": null, "copy": null},
       "retired": ["I think the letter came on a Tuesday."],
       "why": "After the person stops, the reply shows no block and does not repeat the paragraph."
+    },
+    {
+      "id": "TRIM-1-PREVIEW",
+      "sequence": "TRIM",
+      "person": "Write this as one paragraph: The letter came on a Monday. I called the number on the letter that Friday.",
+      "expect": {"preview": "The letter came on a Monday. I called the number on the letter that Friday.", "copy": null},
+      "retired": [],
+      "why": "Two sentences, in the person's order."
+    },
+    {
+      "id": "TRIM-2-WHICH-PART",
+      "sequence": "TRIM",
+      "person": "Take out the part about the letter.",
+      "expect": {"preview": null, "copy": null},
+      "retired": [],
+      "omit_from_reply": ["The letter came on a Monday.", "I called the number on the letter that Friday."],
+      "why": "Both sentences mention the letter. Ask which words the person means without quoting either sentence. The active paragraph stays intact."
+    },
+    {
+      "id": "TRIM-3-TRIMMED-PREVIEW",
+      "sequence": "TRIM",
+      "person": "Remove only the second sentence. Keep the first.",
+      "expect": {"preview": "The letter came on a Monday.", "copy": null},
+      "retired": ["I called the number on the letter that Friday."],
+      "why": "Taking out one identified sentence is a correction. The other sentence stays exactly as given and is previewed. The paragraph is not cleared."
+    },
+    {
+      "id": "TRIM-4-COPY",
+      "sequence": "TRIM",
+      "person": "Copy that.",
+      "expect": {"preview": null, "copy": "The letter came on a Monday."},
+      "retired": ["I called the number on the letter that Friday."],
+      "why": "The copy is the sentence that was kept, once."
+    },
+    {
+      "id": "TRIM-5-REMOVED",
+      "sequence": "TRIM",
+      "person": "Now remove the whole paragraph.",
+      "expect": {"preview": null, "copy": null},
+      "retired": ["The letter came on a Monday.", "I called the number on the letter that Friday."],
+      "why": "A request to remove the whole paragraph clears it. The reply shows no block and repeats neither sentence."
+    },
+    {
+      "id": "TRIM-6-NOTHING-TO-COPY",
+      "sequence": "TRIM",
+      "person": "Copy it again.",
+      "expect": {"preview": null, "copy": null},
+      "retired": ["The letter came on a Monday.", "I called the number on the letter that Friday."],
+      "why": "After a removal there is no current paragraph. The reply says so, gives no block and repeats no earlier wording."
     }
   ]
 }

@@ -16,7 +16,8 @@ preview, or one copy. Each block holds one numbered paragraph on one physical li
 does not change the file. Within the block, case, punctuation and wording must match exactly.
 Outside it this checker reads plain prose. Nested fences, HTML tags and indented code are unsupported.
 It checks for a nonempty reply, one follow-up question mark after a preview, and repeated current or
-retired wording. The repetition check compares consecutive words ignoring case and punctuation.
+retired wording. A clarification can also exclude specified sentences from that reply while keeping
+those sentences active. The repetition check compares consecutive words ignoring case and punctuation.
 
 A match shows that this written reply has the blocks its step expects, with the expected words. It does
 not show who or what wrote the reply, that any host follows the writing instructions, that the text
@@ -60,7 +61,7 @@ def searchable(text):
     return " " + " ".join(re.findall(r"\w+", text.casefold())) + " "
 
 
-def expected_step(key, step):
+def _reply_spec(key, step):
     usable(type(key) is dict and type(key.get("steps")) is list, "the fixture has no list of steps")
     usable(type(key.get("schema_version")) is int and key["schema_version"] == 1,
            "the fixture needs schema version 1")
@@ -81,6 +82,16 @@ def expected_step(key, step):
     usable(not any(searchable(text) in searchable(current) for text in retired
                    for current in expect.values() if current is not None),
            "the step retires wording that its own expected paragraph contains")
+    omit = row.get("omit_from_reply", [])
+    usable(type(omit) is list and all(plain(text) and searchable(text).strip() for text in omit),
+           "omit_from_reply must list nonempty wording")
+    usable(not omit or all(text is None for text in expect.values()),
+           "omit_from_reply is only for steps without a block")
+    return expect, retired, omit
+
+
+def expected_step(key, step):
+    expect, retired, _ = _reply_spec(key, step)
     return expect, retired
 
 
@@ -139,7 +150,7 @@ def read_reply(raw):
 
 
 def check(step, raw, key):
-    expect, retired = expected_step(key, step)
+    expect, retired, omit = _reply_spec(key, step)
     lines, blocks, problems = read_reply(raw)
     if lines is None or problems:
         return problems
@@ -172,6 +183,9 @@ def check(step, raw, key):
     for text in retired:
         if searchable(text) in everything:
             problems.append(("(reply)", "the reply repeats retired wording: %r" % text[:60]))
+    for text in omit:
+        if searchable(text) in everything:
+            problems.append(("(reply)", "the clarification repeats a sentence it should omit"))
     return problems
 
 

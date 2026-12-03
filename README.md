@@ -34,7 +34,7 @@ S-100. It matched the number you gave. It does not say which form, if any, fits 
 | Coverage | What you get |
 | --- | --- |
 | National forms | The federal courts' national forms page and 28 named national form pages for use as references in any federal district court. Each has a source record. |
-| Referral services by location | [Find a service](skills/federal-complaint-wi/references/find-a-lawyer.md) in any of the 50 states, D.C. or five territories. |
+| Referral services or lawyer directories by location | [Find a starting point](skills/federal-complaint-wi/references/find-a-lawyer.md) in any of the 50 states, D.C. or five territories. In some places it is a referral service. Other entries link to a lawyer directory, a member list, or a list of local bars or referral programs. |
 | Eastern and Western Districts of Wisconsin only | Each district's own forms page, what its clerk's office offers, the complaint packet maps, and writing help for one paragraph in your own words. |
 
 You can read the maps and referral directory here on GitHub. To use a skill in your own AI tool, open **Code** above the file list, choose **Download ZIP**, and extract the archive. [Choose the skill folder to copy](docs/DOWNLOADS.md).
@@ -50,7 +50,7 @@ November 14, 2026 (UTC). A court can replace its file.
 | Find a Wisconsin district's forms page or see what its clerk's office offers | [Federal civil filings for Wisconsin](skills/federal-civil-filings-wi/README.md). Name the district. A forms pointer includes the court's link and the source record. |
 | See the layout of a blank non-prisoner civil complaint | [Complaint packet maps](skills/federal-complaint-wi/references/complaint-outline.md). Jump to either district without sharing a case history. |
 | Preview, correct, remove or copy one paragraph in your own words | [Federal complaint skill](skills/federal-complaint-wi/README.md). You choose the sentences and decide when to copy. |
-| Find a lawyer referral service in the place you choose | [Referral directory](skills/federal-complaint-wi/references/find-a-lawyer.md). It covers all 50 states, D.C. and five territories. Entries describe referral services by location. |
+| Find a lawyer referral service or a lawyer directory in the place you choose | [Lawyer referral services and directories](skills/federal-complaint-wi/references/find-a-lawyer.md). It covers all 50 states, D.C. and five territories. Each entry tells you whether to request a referral, look up a lawyer or find a local organization. |
 
 ## Try the examples
 
@@ -84,6 +84,9 @@ For a correction, the next example shows a person replacing what someone on the 
 said. Compare the [first preview](tests/fixtures/paragraph-step-controls/call-1-preview.md),
 [corrected preview](tests/fixtures/paragraph-step-controls/call-2-corrected-preview.md)
 and [final copy](tests/fixtures/paragraph-step-controls/call-3-copy.md).
+For taking out one sentence and keeping the other, compare the
+[two-sentence preview](tests/fixtures/paragraph-step-controls/trim-1-preview.md) with the
+[preview after the second sentence is removed](tests/fixtures/paragraph-step-controls/trim-3-trimmed-preview.md).
 You can also open the [plain-text postage example](tests/fixtures/complaint-copy-controls/copy-postage-dictated.txt).
 
 ### Try it from a clone
@@ -111,6 +114,12 @@ to read the same entry without Python.
 The Wisconsin civil filings skill asks which district you mean. It can report five adopted
 statements about the Western District clerk's office and one about the Eastern District.
 It states no filing rule, page limit or deadline. [Read the six statements and their sources](skills/federal-civil-filings-wi/references/clerks-office.md).
+The court documents they report are the Western District's
+[Notice to Self-Represented ("Pro Se") Parties](https://www.wiwd.uscourts.gov/sites/default/files/Pro_Se_Handout.pdf)
+(source record S-51, a four-page PDF) and the Eastern District's
+[Representing Yourself](https://www.wied.uscourts.gov/representing-yourself) page (source record S-16).
+Both addresses were recorded on 2026-11-14 (UTC). A court can move or replace a page.
+The national skill's copy of the statements gives the same two addresses.
 
 The national civil filings draft asks which federal district court you mean. It points to
 the federal courts' national forms page and to 28 national form pages held in the source
@@ -175,7 +184,7 @@ None of the three general explanations has been adopted. See [AGENTS.md](AGENTS.
 - `docs/adopted-national-statements.json`: the wording, evidence, conditions of use and adoption fields for N1 to N5. It is a separate file so that the frozen skill's record does not change.
 - `scripts/`: the register validator, the source checker, the skill checker,
   the referral contact tool, an offline checker for five fixed complaint previews or copies,
-  and an offline checker for hand-written replies in four one-paragraph writing sequences.
+  and an offline checker for hand-written replies in five one-paragraph writing sequences.
   The copy checker allows indented continuation lines. The reply checker requires a single logical
   line for the numbered paragraph. Its structural match still needs a person to read the whole reply.
 

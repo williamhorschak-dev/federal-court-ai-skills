@@ -153,10 +153,11 @@ review.
   `tests/fixtures/paragraph-steps.json`. It requires a nonempty reply, one logical line
   per numbered paragraph and the exact expected text inside the block. It counts question
   marks after a preview and checks outside prose for a second occurrence of that paragraph.
-  It checks retired word sequences across the reply, ignoring case and punctuation.
+  It checks retired word sequences across the reply, ignoring case and punctuation. A clarification
+  can name sentences in `omit_from_reply` to suppress an echo for that reply while keeping the draft intact.
   Use plain commentary for these offline specimens. HTML, other code blocks and
   nonprinting characters fall outside the format. Review markup and any paraphrase by eye.
-  The ten controls in `tests/fixtures/paragraph-step-controls/` are hand-authored.
+  The sixteen controls in `tests/fixtures/paragraph-step-controls/` are hand-authored.
   On an instruction change, compare each control with its user's request and with the
   current step of the conversation. Read the full reply for form routing, privacy, the
   actual question, restored or removed wording, and any implied legal assessment. A match

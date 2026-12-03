@@ -1,4 +1,4 @@
-# Find a lawyer through a bar referral service
+# Find a lawyer through a referral service or directory
 
 This file lists where a person can start looking for a lawyer in each state, the District of Columbia
 and five territories. Use the link or number for the named service and area. The recorded source

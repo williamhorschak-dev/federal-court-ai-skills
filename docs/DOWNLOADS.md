@@ -1,6 +1,6 @@
 # Get one preview skill
 
-For the preview published on November 30, 2026, you can read the [two Wisconsin complaint packet maps](../skills/federal-complaint-wi/references/complaint-outline.md) and [lawyer referral directory](../skills/federal-complaint-wi/references/find-a-lawyer.md) directly on GitHub. You can do both without installing a skill or sharing case details.
+For the preview published on November 30, 2026, you can read the [two Wisconsin complaint packet maps](../skills/federal-complaint-wi/references/complaint-outline.md) and [lawyer referral services and directories](../skills/federal-complaint-wi/references/find-a-lawyer.md) directly on GitHub. You can do both without installing a skill or sharing case details.
 
 1. To get the files, open the [repository home page](https://github.com/williamhorschak-dev/federal-court-ai-skills). Above the file list, choose **Code**, then **Download ZIP**. This downloads the whole current `main` branch. You can also [download the November 30 source ZIP](https://github.com/williamhorschak-dev/federal-court-ai-skills/archive/1cc4776d8a2a0bf5ab4a93ef57baea3d4fa91858.zip) for that exact edition.
 2. Extract the archive, open the repository folder inside it, then open `skills/`. Choose one of the three folders below. Copy the entire chosen folder, including `SKILL.md`, its references, license, notice and file manifest.
@@ -8,7 +8,7 @@ For the preview published on November 30, 2026, you can read the [two Wisconsin 
 
 - **federal-civil-filings** has the national forms lookup and the two Wisconsin districts' forms and clerk information.
 - **federal-civil-filings-wi** has the Wisconsin forms lookup and clerk information.
-- **federal-complaint-wi** has the two Wisconsin packet maps, the location-based referral directory and instructions for copying one paragraph in the reader's words.
+- **federal-complaint-wi** has the two Wisconsin packet maps, lawyer referral services and directories by location and instructions for copying one paragraph in the reader's words.
 
 If the maintainer posts a preview on this repository's Releases page, choose the ZIP for one skill and the matching SHA256SUMS.txt from that same preview. GitHub's automatic source archives contain the whole repository. A validation run produces three separate workflow artifacts. Each wraps a skill ZIP and a one-file checksum list. An artifact is a different download from a posted preview.
 

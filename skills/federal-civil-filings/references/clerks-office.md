@@ -14,6 +14,9 @@ today unless you open the page in this session.
 - Say whose document it comes from, and give the source the first time: the document's
   title, this project's record number, the day the record was saved, and that the document
   prints no date.
+- With the source, give the document's address below as a link the person can open. For
+  the Western District's notice, keep the page number with it. A link to a PDF may open at
+  its first page.
 - Keep the court's words where a statement quotes or closely follows them. In particular,
   the Western District's list says "certain deadlines"; do not say which, and do not turn
   it into "all deadlines" or "deadlines".
@@ -29,6 +32,9 @@ the Western District of Wisconsin. Not for any other court, and not for criminal
 
 Source: "Notice to Self-Represented ("Pro Se") Parties", the Western District's notice (project record S-51),
 four pages, saved 2026-11-14 (UTC). The notice prints no date.
+
+Address recorded that day: <https://www.wiwd.uscourts.gov/sites/default/files/Pro_Se_Handout.pdf>.
+The same file at page 2: <https://www.wiwd.uscourts.gov/sites/default/files/Pro_Se_Handout.pdf#page=2>.
 
 - **W1.** The Western District's notice directs case-related questions to the case managers in the clerk's office. (Page 1, THE CLERK'S OFFICE.)
 - **W2.** The Western District's notice says you may not contact the judge's chambers directly by telephone, mail or email. (Page 1, THE CLERK'S OFFICE.)
@@ -54,6 +60,8 @@ the Eastern District of Wisconsin. Not for any other court, and not for criminal
 
 Source: the Eastern District's web page "Representing Yourself" (project record S-16), saved
 2026-11-14 (UTC). The page prints no date.
+
+Address recorded that day: <https://www.wied.uscourts.gov/representing-yourself>.
 
 - **E1.** The Eastern District's "Representing Yourself" page says the Clerk of Court's staff can help by answering questions about procedures, but are prohibited from giving legal advice. (Second paragraph of the page's main text.)
 

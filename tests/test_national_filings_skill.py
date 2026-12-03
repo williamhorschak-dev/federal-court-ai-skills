@@ -140,11 +140,45 @@ class Folder(unittest.TestCase):
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn(expected, result.stdout)
 
-    def test_the_frozen_folder_is_a_different_folder_and_the_two_copies_are_its_files(self):
+    def test_the_frozen_folder_is_a_different_folder_and_the_court_data_is_its_file(self):
         self.assertTrue((FROZEN / "SKILL.md").is_file())
-        for name in ("courts.json", "clerks-office.md"):
-            with self.subTest(file=name):
-                self.assertEqual((SKILL / "references" / name).read_bytes(), (FROZEN / "references" / name).read_bytes())
+        self.assertEqual((SKILL / "references" / "courts.json").read_bytes(),
+                         (FROZEN / "references" / "courts.json").read_bytes())
+
+    def test_the_clerk_reference_is_the_frozen_file_plus_the_two_registered_addresses(self):
+        # The frozen file names each court's document and gives no address, so a reader of that skill
+        # alone cannot open the document. This copy adds the address the register holds for each, an
+        # instruction to give it, and nothing else. Every other line is the frozen file's.
+        rows = {row["id"]: row for row in json.loads(fs.REGISTER.read_text(encoding="utf-8"))["sources"]}
+        west, east = rows["S-51"], rows["S-16"]
+        self.assertEqual((west["issuer"], west["format"], west["pages"], west["retrieved_at_utc"][:10]),
+                         ("W.D. Wis.", "pdf", 4, "2026-11-14"))
+        self.assertEqual((east["issuer"], east["format"], east["retrieved_at_utc"][:10]),
+                         ("E.D. Wis.", "html", "2026-11-14"))
+        self.assertRegex(west["url"], r"^https://www\.wiwd\.uscourts\.gov/[^\s<>#]+\.pdf$")
+        self.assertRegex(east["url"], r"^https://www\.wied\.uscourts\.gov/[^\s<>#]+$")
+        added = (
+            ("  title, this project's record number, the day the record was saved, and that the document\n"
+             "  prints no date.\n",
+             "- With the source, give the document's address below as a link the person can open. For\n"
+             "  the Western District's notice, keep the page number with it. A link to a PDF may open at\n"
+             "  its first page.\n"),
+            ("four pages, saved 2026-11-14 (UTC). The notice prints no date.\n",
+             "\nAddress recorded that day: <%s>.\nThe same file at page 2: <%s#page=2>.\n" % (west["url"], west["url"])),
+            ("2026-11-14 (UTC). The page prints no date.\n",
+             "\nAddress recorded that day: <%s>.\n" % east["url"]),
+        )
+        expected = (FROZEN / "references" / "clerks-office.md").read_bytes().replace(b"\r\n", b"\n").decode("utf-8")
+        for after, lines in added:
+            self.assertEqual(expected.count(after), 1, after)
+            expected = expected.replace(after, after + lines)
+        self.maxDiff = None
+        mine = (SKILL / "references" / "clerks-office.md").read_bytes().replace(b"\r\n", b"\n").decode("utf-8")
+        self.assertEqual(mine, expected)
+        western = mine.split("\n## Western District of Wisconsin\n", 1)[1].split("\n## ", 1)[0]
+        eastern = mine.split("\n## Eastern District of Wisconsin\n", 1)[1]
+        self.assertEqual((western.count("https://"), eastern.count("https://")), (2, 1))
+        self.assertIn("(Page 2.)", western)
 
 
 class DataAgainstTheRegister(unittest.TestCase):
