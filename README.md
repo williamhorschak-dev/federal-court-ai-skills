@@ -6,7 +6,7 @@ page, find the forms page of the Eastern or Western District of Wisconsin, see w
 blank civil complaint starts in those two districts, or copy one factual paragraph
 using the exact sentences you choose.
 
-**Public preview. There is no stable release.** The three skills identify themselves as unreleased first drafts. A preview package, if offered, distributes those drafts. Two focus on Wisconsin. The national draft gives forms pointers and includes five adopted source statements.
+**Public preview. There is no stable release.** The three skills identify themselves as unreleased first drafts. A preview package, if offered, distributes those drafts. Two focus on Wisconsin. The national draft gives forms pointers. It also holds five adopted source statements, which its instructions give only in a copy the maintainer has designated. This repository designates no public copy, so those instructions call for forms pointers only in a copy you download. You can [read the five statements](skills/federal-civil-filings/references/national-forms.md) yourself.
 No scored run of a model using these skills has been collected.
 William Horschak publishes software
 and general information as a nonlawyer. For Wisconsin circuit court writing, citation
@@ -126,7 +126,9 @@ the federal courts' national forms page and to 28 national form pages held in th
 register, and gives district detail only for the two Wisconsin districts, the only ones
 whose own pages this project has read. It holds five adopted statements of what two
 national pages say about their forms, and gives them only for a general question about
-those pages and only in a copy identified locally as the merged edition.
+those pages and only in a copy identified locally as the merged edition. This repository
+designates no public copy as that edition, so the instructions in a copy you download call
+for forms pointers only.
 [Read the five statements and their sources](skills/federal-civil-filings/references/national-forms.md).
 
 The complaint skill offers both packet maps when you give no district. For prisoner,
