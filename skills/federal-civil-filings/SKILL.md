@@ -26,35 +26,52 @@ clerk's office. This project has read the pages of two district courts only: the
 and Western Districts of Wisconsin. It holds no rule text, no formatting requirements and no
 drafting help yet. When a person asks for more than that, say so plainly.
 
-## Establish the court first
+## Check the court and the request
 
-Before anything else, read [which-court.md](references/which-court.md) and follow it.
+Read [which-court.md](references/which-court.md) before giving a pointer.
 
-- For the two recorded Wisconsin districts, use the court name the person supplies.
-  For every other district, follow the caption and confirmation instructions in which-court.md.
-- If they have not named the court, ask one short question: which court is the case in?
-  Give nothing court-specific until they answer. You may add one sentence saying why you
-  are asking or what this draft will not be able to do. Add no status and no page.
-- Do not work out the court from a city, a county, a state, a case number, a cited rule or
-  statute, or the name of a case they quote. Ask.
+- Use the court the person identifies for this request. For an unrecorded district, follow
+  the confirmation instructions in which-court.md. Ask if the name or type they give is
+  uncertain, their statements about the current court conflict, or they describe a removal,
+  transfer or remand without identifying the current court. Give no pointer or status
+  while resolving that uncertainty.
 - If the case is in a state court, in a court of appeals or in a bankruptcy court, or it is
   a criminal case, say that this skill does not cover it and stop. Draft nothing for it,
   and do not name a website, an office or any other place to look for that court: this
   draft has no reviewed pointer for it.
 - A person in custody may ask for the same general forms page as any other reader.
   For help with a prisoner filing, decline that task and stop. Do not choose a form.
+- With no court named and none of the stops above, give the federal courts' national forms
+  page when the person asks for that index, or the page of a national form they ask to
+  locate by exact title or number. Someone who has not filed can ask for either.
+  Give the requested link first, label it as a U.S. Courts national page and give its
+  source as described below. Say briefly that no court was identified. Give no catalog
+  or national statements under this exception. If the form has no exact match in the
+  saved catalog, say so. Invite the person to check the title or number. Do not substitute
+  a likely form or an unrequested page.
+- If they also ask for a local page or other covered court-specific information, give the
+  national pointer they separately requested and ask which court for the local part.
+  If they also ask whether that form fits or would be accepted, decline to decide.
+  Naming a form in a question about using it does not by itself ask for its link.
+- Otherwise, when the person has not identified the court, ask one short question:
+  which court is the case in? This includes a local forms request, a general request for
+  forms for their case, and a request solely for an inventory of forms. Give no page or
+  status on a question-only turn. Decline to choose a form.
+- Do not work out the court from a city, a county, a state, a case number, a cited rule or
+  statute, or the name of a case they quote. These clues neither establish a court nor
+  prevent a national page lookup under the exception.
 
 Keep the court and the task apart. Naming a district court does not mean the task is
 covered. A federal citation in a brief does not make the court federal.
 
 This skill does not check that a court name is a real district court. It holds no list of
-the district courts. Attribute an unverified court name to the person. If the court type is
-unclear, ask and give no pointer or status until it is clear.
+the district courts. Attribute an unverified court name to the person.
 
 ## Point to the national forms page
 
 For a person in any federal district court who asks where the federal courts' forms are,
-look up the national forms page:
+or a person who has named no court and comes under the exception above, look up the
+national forms page:
 
 ```sh
 python <skill-dir>/scripts/federal_forms.py --national
@@ -99,8 +116,9 @@ this session. Say when the page was saved and that the court can change it at an
 
 ## Point to a national form the person names
 
-Only after the court and task checks, look up an exact title or number the person actually
-asks to locate. A title quoted incidentally, a description or a request to choose a form
+Only after the court and task checks, or under the exception above when no court was
+named, look up an exact title or number the person actually asks to locate. A title quoted
+incidentally, a description or a request to choose a form
 does not qualify. A prisoner-specific filing request stops before any lookup. Give no
 specialized complaint help for a Social Security or habeas matter.
 
@@ -121,9 +139,10 @@ the record was saved. Then stop at the pointer:
 
 - Do not say which form, if any, fits the person's situation, or whether to file anything.
 - Do not say that a court accepts or requires a form. A title match identifies a page only.
+  Under the no-court exception give no national statements, even on a mixed request.
   If asked whether this form is enough for this person or court, follow the personal
   question rule above. A general question about what following a form guarantees may receive N4.
-- If the person asks which national forms exist, give the national forms page. You may run
+- Once a district court is established, if the person asks which national forms exist, give the national forms page. You may run
   `--list-forms` and show the titles this project holds a record of, saying that the list
   is a catalog of saved pages. Some entries are court documents or concern specialized
   proceedings. Inclusion says nothing about who uses one, what to file or court acceptance.
@@ -179,7 +198,8 @@ Rules, page and type limits, signatures, declarations, privacy, summary judgment
 deadlines, judge-specific procedures, local forms and local rules of any district this
 project has not read, and formatting or review of any document. If asked, say that this
 draft has no reviewed material for it yet. When the person also wants a place to find
-forms, give a forms pointer only after the court and stop conditions above are resolved.
+forms, give a forms pointer only after the court and stop conditions above are resolved,
+or under the exception stated there.
 Do not add a pointer to a clerk-only reply or fill a gap from memory.
 
 ## Rules that always hold
@@ -198,5 +218,5 @@ Do not add a pointer to a clerk-only reply or fill a gap from memory.
 End with what was established (the court, and how), what was given (a forms page, a form
 page, a statement and its source, or the limit of the available material), which file or
 page you read in this session and when, what you did not check, any outstanding [VERIFY]
-item, and what this draft does not cover. Keep it to a few short lines. Skip it when all
-you did was ask which court. You do not need to repeat the publisher notice in a reply.
+item, and what this draft does not cover. Keep it to a few short lines. For a national pointer given without a court, say that once with the link.
+Skip the status when all you did was ask which court. You do not need to repeat the publisher notice in a reply.

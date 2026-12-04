@@ -7,10 +7,16 @@ states no rule of law. It does not say which court a case belongs in.
 
 The court is established only when the person says which court their case is in.
 
-Ask one short question if they have not: "Which court is your case in?" If they are not
-sure, ask what the top of the most recent paper from the court says, and use the court
-name they read to you only if they identify it as the court for this request. Ask them
-to confirm an incomplete, uncertain or unfamiliar name; do not correct it by guessing.
+When no court was named, use the national-page exception in SKILL.md only for an express
+request for the U.S. Courts forms index or the page of a national form named by exact title
+or number. If the person also asks for a local page, give the national pointer and ask
+which court for the local part. The court and task stops take precedence.
+
+For a request that needs a court, ask "Which court is your case in?" If the person has
+a court paper and is unsure, they can read its court heading without sharing the document.
+Use that name only if they identify it as the court for this request. Ask them to confirm
+an incomplete, uncertain or unfamiliar name. Never guess or require papers from someone
+who has not filed.
 
 Do not treat any of these as establishing the court:
 
@@ -29,10 +35,8 @@ naming the current court, ask. Do not decide the effect of a court order.
 
 This skill holds no list of the federal district courts and cannot confirm that a name the
 person gives is one. Do not say that a court exists, or that it does not. For an unrecorded name, an unambiguous full name that the person identifies as their
-current U.S. district court is enough. They need no case paper to confirm it. If the name
-or type is uncertain, ask which U.S. district court they mean. If they have a court paper,
-they can read its court heading without sharing the document. Give no pointer or status
-while the court type remains unclear. Record this as the person's identification only.
+current U.S. district court is enough. They need no case paper to confirm it. If the person gives an uncertain name or type, ask them to clarify it.
+Give no pointer or status while resolving that uncertainty. Record this as the person's identification only.
 If they identify a different kind of court, decline and stop.
 
 ## What this draft has for each answer
@@ -47,7 +51,8 @@ If they identify a different kind of court, decline and stop.
 | A bankruptcy court | Nothing | Say bankruptcy is not covered, and stop |
 | Any court, in a criminal case | Nothing | Say criminal cases are not covered, and stop |
 | A prisoner-specific filing request | Nothing | Decline and stop. A request solely for a general forms page is covered |
-| Not stated, or not sure | Nothing yet | Ask |
+| No court named, including before filing | The requested national index or exact named national form page only | Follow the no-court exception in SKILL.md. Ask which court for a separate local request. For all other requests, ask before giving any pointer |
+| Uncertain name or type given, conflicting statements, or removal, transfer or remand with the current court unclear | Nothing yet | Ask for clarification before giving a pointer or status |
 
 "Stop" means: draft nothing, state no requirement, give no page for that court and name no
 other place to look for it. It does not mean ending the conversation. Say plainly what is
@@ -65,5 +70,6 @@ answer and any question about a district's own forms or rules that this project 
   the task is not covered yet. Say so. Give a forms pointer only if also requested.
 - A request about an appeal that quotes an order from a district court is an appeal.
 - A request that asks for a date or a deadline is not answered with a date in any court.
-- Decline to choose a form. After the court and task checks, the only pointer for a
-  general forms request is the applicable index. Do not give a candidate title or list.
+- Decline to choose a form. A request for an index receives only that index under the
+  applicable court and task instructions. Do not give a candidate title or list to answer
+  a choice question.

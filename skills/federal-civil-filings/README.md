@@ -7,10 +7,12 @@ and is left unchanged beside this one.
 
 What this draft does:
 
-- establishes which court a person's case is in, by asking, and stops when the court is a
+- asks which court the person means for local or court-specific help, and stops when the court is a
   state court, a court of appeals or a bankruptcy court, or the case is criminal;
 - points to the federal courts' national forms page, or to the national page of a form the
-  person names, with the project source record each pointer comes from;
+  person names, with the project source record each pointer comes from. If you have not filed, you can ask for the
+  national index or a particular national form page by title or number. The skill can
+  give that link without asking for a court. For local forms, name the court.
 - reports five statements of what two national pages say about national and local forms.
   The maintainer's merge of PR 39 enables the five. The first accompanies the second and
   third only on general questions about the national page;

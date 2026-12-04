@@ -46,7 +46,7 @@ November 14, 2026 (UTC). A court can replace its file.
 
 | What you want to do | Where to start |
 | --- | --- |
-| Find the federal courts' national forms page, or the page of a national form you name, for any federal district court | [Federal civil filings, the national draft](skills/federal-civil-filings/README.md). Name the court. It points to a page and its source record. It chooses no form and says nothing about what a court accepts. |
+| Find the federal courts' national forms page, or the page of a national form you name, for any federal district court | [Federal civil filings, the national draft](skills/federal-civil-filings/README.md). You can ask for the national index or a named national form page before filing, without naming a court. It points to a page and its source record. It chooses no form and says nothing about what a court accepts. |
 | Find a Wisconsin district's forms page or see what its clerk's office offers | [Federal civil filings for Wisconsin](skills/federal-civil-filings-wi/README.md). Name the district. A forms pointer includes the court's link and the source record. |
 | See the layout of a blank non-prisoner civil complaint | [Complaint packet maps](skills/federal-complaint-wi/references/complaint-outline.md). Jump to either district without sharing a case history. |
 | Preview, correct, remove or copy one paragraph in your own words | [Federal complaint skill](skills/federal-complaint-wi/README.md). You choose the sentences and decide when to copy. |
@@ -121,7 +121,8 @@ The court documents they report are the Western District's
 Both addresses were recorded on 2026-11-14 (UTC). A court can move or replace a page.
 The national skill's copy of the statements gives the same two addresses.
 
-The national civil filings draft asks which federal district court you mean. It points to
+For local information, the national civil filings draft asks which federal district court you mean.
+For the national index or the page of a form you name, you can ask for the link without a court. It points to
 the federal courts' national forms page and to 28 national form pages held in the source
 register, and gives district detail only for the two Wisconsin districts, the only ones
 whose own pages this project has read. It holds five adopted statements of what two
