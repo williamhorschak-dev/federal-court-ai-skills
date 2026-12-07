@@ -20,20 +20,25 @@ You do not need to share anything about a case to use these two lookups.
 non-prisoner civil complaint starts on PDF page 6. In the Western District's packet it starts on
 PDF page 14. [Open the two packet maps](skills/federal-complaint-wi/references/complaint-outline.md).
 
-**A national form you name.** From a copy of this repository, with Python 3.10 or later (use `python3` if that is the command on your system):
+**Looking for a national form?** [Browse 28 national form pages](docs/NATIONAL-FORMS.md)
+by number or title. You can open the links without Python, an AI tool or case details.
+
+For example, [AO 440. Summons in a Civil Action](https://www.uscourts.gov/forms-rules/forms/summons-a-civil-action)
+is the link saved in S-100 on November 14, 2026 (UTC). The example shows a number lookup.
+It makes no recommendation about which form fits a case.
+
+To reproduce that lookup in a downloaded copy with Python 3.10 or later, run this command.
+Use `python3` if that is the command on your system.
 
 ```sh
 python skills/federal-civil-filings/scripts/federal_forms.py --form "AO 440"
 ```
 
-It prints the national page for the Summons in a Civil Action, form AO 440, and source record
-S-100. It matched the number you gave. It does not say which form, if any, fits a case.
-
 **What is covered.**
 
 | Coverage | What you get |
 | --- | --- |
-| National forms | The federal courts' national forms page and 28 named national form pages for use as references in any federal district court. Each has a source record. |
+| National forms | The federal courts' national forms page and 28 named national form pages for use as references in any federal district court. Each has a source record. [Browse national form pages](docs/NATIONAL-FORMS.md). |
 | Referral services or lawyer directories by location | [Find a starting point](skills/federal-complaint-wi/references/find-a-lawyer.md) in any of the 50 states, D.C. or five territories. In some places it is a referral service. Other entries link to a lawyer directory, a member list, or a list of local bars or referral programs. |
 | Eastern and Western Districts of Wisconsin only | Each district's own forms page, what its clerk's office offers, the complaint packet maps, and writing help for one paragraph in your own words. |
 
@@ -185,8 +190,11 @@ None of the three general explanations has been adopted. See [AGENTS.md](AGENTS.
 - `docs/adopted-statements.json`: the clerk statements adopted for the frozen information skill,
   each with its source record, where in that source, and the passages that support it.
 - `docs/adopted-national-statements.json`: the wording, evidence, conditions of use and adoption fields for N1 to N5. It is a separate file so that the frozen skill's record does not change.
+- `docs/NATIONAL-FORMS.md` lists the 28 national form pages and the national index.
+  After a catalog change, run `python scripts/national_forms_page.py write`, review the links
+  and dates, then run `python scripts/national_forms_page.py check`.
 - `scripts/`: the register validator, the source checker, the skill checker,
-  the referral contact tool, an offline checker for five fixed complaint previews or copies,
+  the referral contact tool, the national forms page tool, an offline checker for five fixed complaint previews or copies,
   and an offline checker for hand-written replies in five one-paragraph writing sequences.
   The copy checker allows indented continuation lines. The reply checker requires a single logical
   line for the numbered paragraph. Its structural match still needs a person to read the whole reply.
